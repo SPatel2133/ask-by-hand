@@ -30,7 +30,9 @@
    "I expect extra money back after a correction, should I wait for my first check before sending it?",
    "I added wrong on my tax form, do I have to send a new one?",
    "What is Form 1040-X for?"
-  ]
+  ],
+  "topic": "file",
+  "place": 8
  },
  {
   "id": "ls1TvywJgps",
@@ -79,7 +81,9 @@
    "I agree with the changes the auditor wants, what do I sign and send back?",
    "Can I fight the result if I disagree with the IRS after they check my return by mail?",
    "What happens after I mail my proof to the IRS for the audit?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 10
  },
  {
   "id": "GdC19D_Jzb0",
@@ -105,7 +109,9 @@
    "What papers do I need to show my name legally changed?",
    "I got divorced and went back to my old name, what do I need to do for taxes?",
    "Can I send the name change for my Social Security card by mail?"
-  ]
+  ],
+  "topic": "family",
+  "place": 1
  },
  {
   "id": "YyS9mxUdG_U",
@@ -147,7 +153,9 @@
    "If someone else fills out my taxes and gets it wrong, am I still responsible?",
    "Should the preparer be allowed to put my money back into their own bank account?",
    "What is the difference between an enrolled agent and a preparer without a license?"
-  ]
+  ],
+  "topic": "file",
+  "place": 11
  },
  {
   "id": "TxgNzyfxCzI",
@@ -174,7 +182,9 @@
    "What decides how much of my child care cost comes back to me?",
    "School is out and I pay for someone to watch my children, does that help on taxes?",
    "How do I check if I can get the child and dependent care credit?"
-  ]
+  ],
+  "topic": "family",
+  "place": 3
  },
  {
   "id": "13D9CrREenc",
@@ -204,7 +214,9 @@
    "How many refunds can go into the same bank account?",
    "Does it cost anything to get my money back sent electronically to my bank?",
    "What numbers do I need to enter correctly to get direct deposit?"
-  ]
+  ],
+  "topic": "refund",
+  "place": 2
  },
  {
   "id": "3m00utYuncs",
@@ -225,7 +237,9 @@
    "Can just reading an email or answering a video call put me at risk of a tax trick?",
    "Where can I see the top twelve tax scams this year?",
    "What kinds of tricks are on the IRS list of 12 to watch out for?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 5
  },
  {
   "id": "yLjisqkknHA",
@@ -257,7 +271,9 @@
    "When is the best time of year to change the tax taken from my paycheck?",
    "My family income changed during the year, how do I check my tax taken out is still right?",
    "Where can I get a new W-4 form?"
-  ]
+  ],
+  "topic": "income",
+  "place": 2
  },
  {
   "id": "PB7CPE6UkPE",
@@ -290,7 +306,9 @@
    "I want to e-file but I'm not sure I can do it by myself, is there help?",
    "How do I find a place that offers self-preparation?",
    "If I try doing it myself and can't, will the volunteer do it for me?"
-  ]
+  ],
+  "topic": "file",
+  "place": 10
  },
  {
   "id": "ve4zhoij3S8",
@@ -311,7 +329,9 @@
    "Someone says my company qualifies for pandemic employee money and wants a fee, should I trust them?",
    "What can happen if I get tricked into asking for the employee retention credit when I don't qualify?",
    "Where can I find official information about the employee retention tax credit?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 6
  },
  {
   "id": "gbd0gNTpExk",
@@ -340,7 +360,9 @@
    "Are thieves using the child tax payments to trick people?",
    "Which year's tax return is used to enroll me for advance child payments?"
   ],
-  "dated": "2021"
+  "dated": "2021",
+  "topic": "letter",
+  "place": 7
  },
  {
   "id": "hJagjLycxoI",
@@ -377,7 +399,9 @@
    "How can I check if I qualify for the EITC?",
    "I'm a low-pay worker with kids, how much extra money could come with my refund?",
    "Does free tax software help me get the worker's credit right?"
-  ]
+  ],
+  "topic": "family",
+  "place": 2
  },
  {
   "id": "wlSmZ-cTIFI",
@@ -415,7 +439,9 @@
    "I paid tuition last year for classes, which year's payments can I count?",
    "Do I need the school's ID number to get the college credit?",
    "When should my college send me the tuition paper?"
-  ]
+  ],
+  "topic": "family",
+  "place": 5
  },
  {
   "id": "7oGic9zIlhY",
@@ -442,7 +468,9 @@
    "What kinds of prizes to employees can't be left out of their pay?",
    "What counts as non-tangible personal property for employee awards?",
    "Did the Tax Cuts and Jobs Act change the rules for rewarding staff?"
-  ]
+  ],
+  "topic": "business",
+  "place": 5
  },
  {
   "id": "lcCWObnwMJI",
@@ -482,7 +510,9 @@
    "How can I pay my estimated taxes electronically?",
    "I have rental and interest income, does that mean I pay tax four times a year?",
    "What does pay as you go mean for income tax?"
-  ]
+  ],
+  "topic": "pay",
+  "place": 6
  },
  {
   "id": "ndhqb8KbY3k",
@@ -522,7 +552,9 @@
    "What is Form 4868?",
    "I was hit by a natural disaster, do I still have to request extra time to file?",
    "I want more time to file, how do I pay what I expect to owe in the meantime?"
-  ]
+  ],
+  "topic": "file",
+  "place": 6
  },
  {
   "id": "P3uqyCO0P_8",
@@ -560,7 +592,9 @@
    "How do I choose which Free File software company to use?",
    "Will the fillable forms walk me through my taxes?",
    "I went directly to a tax software website, will it still be free?"
-  ]
+  ],
+  "topic": "file",
+  "place": 1
  },
  {
   "id": "byptBf2ve78",
@@ -608,7 +642,9 @@
    "As a beginner, what is the best way to file so there are fewer mistakes?",
    "After filing my first return, how will the IRS contact me if there is a question?",
    "Is there a simple overview of filing taxes for someone who has never done it?"
-  ]
+  ],
+  "topic": "file",
+  "place": 0
  },
  {
   "id": "zAUWcZqY8sg",
@@ -643,7 +679,9 @@
    "How long do I have to report a new business address to the IRS?",
    "Can a trust or charity get an employer ID number online right away?",
    "What is Form 8822-B used for?"
-  ]
+  ],
+  "topic": "business",
+  "place": 1
  },
  {
   "id": "CFoRU7NH-o0",
@@ -669,7 +707,9 @@
    "Is there a TTY number for the IRS?",
    "Can I use a captioned phone to get help from the IRS?",
    "How can a hard of hearing person talk to the IRS by phone?"
-  ]
+  ],
+  "topic": "file",
+  "place": 13
  },
  {
   "id": "_6pU04V9n0M",
@@ -692,7 +732,9 @@
    "How can my small group get 501(c)(3) status faster?",
    "How do I know if my charity can use the simple application?",
    "Can I apply online for my nonprofit to not pay taxes?"
-  ]
+  ],
+  "topic": "business",
+  "place": 12
  },
  {
   "id": "YRI30K2uwgc",
@@ -723,7 +765,9 @@
    "Are the free tax volunteers trained?",
    "Will the free volunteer check if I can get credits and subtractions?",
    "Is there a place in my community that fills out tax returns for people with lower income?"
-  ]
+  ],
+  "topic": "file",
+  "place": 9
  },
  {
   "id": "yU501EkNmTo",
@@ -755,7 +799,9 @@
    "Can my gambling losses be more than my winnings on my taxes?",
    "Can I count travel to the racetrack as a gambling expense?",
    "What is Form W-2G?"
-  ]
+  ],
+  "topic": "income",
+  "place": 6
  },
  {
   "id": "wOwlx__5HsM",
@@ -795,7 +841,9 @@
    "Do newlyweds need to change how much tax comes out of their paychecks?",
    "What do I lose if I file separately from my husband or wife?",
    "I'm planning a wedding, what tax things should I take care of?"
-  ]
+  ],
+  "topic": "family",
+  "place": 0
  },
  {
   "id": "01AoqUoiDgI",
@@ -824,7 +872,9 @@
    "I paid a friend's hospital bill, do I need to file anything?",
    "If I file a gift tax return, will I for sure owe tax?",
    "What is Form 709 for?"
-  ]
+  ],
+  "topic": "family",
+  "place": 8
  },
  {
   "id": "xC_8qnRrUxg",
@@ -859,7 +909,9 @@
    "I own several small businesses together, do we combine the employees?",
    "How do I figure out the size of my workforce for health care rules?",
    "Can a company with fewer than 50 workers still be treated as large?"
-  ]
+  ],
+  "topic": "business",
+  "place": 7
  },
  {
   "id": "M1ifBCyBUCg",
@@ -888,7 +940,9 @@
    "We offered insurance but it was too expensive for workers, could we owe money?",
    "How does the IRS figure out what my business owes for health coverage?",
    "Does one worker getting the premium tax credit make my company pay?"
-  ]
+  ],
+  "topic": "business",
+  "place": 8
  },
  {
   "id": "Fjmp3Fs9UJA",
@@ -922,7 +976,9 @@
    "What form tells employees about the health coverage a large company offered or didn't offer?",
    "Can you give a summary of both reporting and possible payments for big employers under the health law?",
    "Do large employers have to report even if they chose not to offer insurance?"
-  ]
+  ],
+  "topic": "business",
+  "place": 9
  },
  {
   "id": "RKujnzb39Rs",
@@ -953,7 +1009,9 @@
    "Why would a self-insured company use Form 1095-C?",
    "When do self-insured employers send health coverage forms to workers and the IRS?",
    "Does workforce size change the form a self-insured plan uses?"
-  ]
+  ],
+  "topic": "business",
+  "place": 10
  },
  {
   "id": "iSjW_68up0w",
@@ -994,7 +1052,9 @@
    "What are Forms 1094-B and 1094-C?",
    "Do insurance companies and government agencies also report who they cover?",
    "What is the AIR system on IRS.gov used for?"
-  ]
+  ],
+  "topic": "business",
+  "place": 11
  },
  {
   "id": "m0jA-EfaA60",
@@ -1027,7 +1087,9 @@
    "Is there an online tool that answers questions and tells me what income is taxed, plus other free help?",
    "Where can I start if I'm lost about my taxes, refund or payments?",
    "Can you tell me the different free ways to get tax help and prepare my return?"
-  ]
+  ],
+  "topic": "file",
+  "place": 15
  },
  {
   "id": "YUgzqbRqbwA",
@@ -1066,7 +1128,9 @@
    "Will clicking a link in a tax text put a virus on my phone?",
    "Does the IRS send text messages asking for my personal information?",
    "I got a text offering government aid money, can I trust it?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 2
  },
  {
   "id": "d24jXiOmsss",
@@ -1092,7 +1156,9 @@
    "My business failed and I can't pay all its taxes, what should I do?",
    "Is there a checklist for closing a company with the IRS?",
    "When are the last tax returns for a closed business due?"
-  ]
+  ],
+  "topic": "business",
+  "place": 3
  },
  {
   "id": "f1Uh4vgHTno",
@@ -1114,7 +1180,9 @@
    "How can paying part now lower my extra charges?",
    "If I can't pay everything by April, can I pay the rest a little at a time?",
    "What should I do if my tax bill is more than I have?"
-  ]
+  ],
+  "topic": "pay",
+  "place": 1
  },
  {
   "id": "abj5oDhyRUU",
@@ -1147,7 +1215,9 @@
    "Does the IRS contact people through social media?",
    "How do I turn in a tax scammer?",
    "How does the IRS usually reach people first?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 1
  },
  {
   "id": "LnWdvyujiUs",
@@ -1183,7 +1253,9 @@
    "Can I see how much I owe and my past payments online?",
    "Can I pay taxes with a money order?",
    "If I use my IRS online account to pay, do I need to sign up and show photo ID, and can I see my history?"
-  ]
+  ],
+  "topic": "pay",
+  "place": 3
  },
  {
   "id": "SipLW4fO0Ro",
@@ -1213,7 +1285,9 @@
    "How do I search for a topic in the ITA?",
    "While on IRS.gov, can I get tax law answers, file for free and then check my refund?",
    "How does the i-t-a tool work?"
-  ]
+  ],
+  "topic": "file",
+  "place": 14
  },
  {
   "id": "3Am0dTvWsTc",
@@ -1236,7 +1310,9 @@
    "My retirement check got lost and was never cashed, is there relief from the 60-day rule?",
    "Is there a sample letter for a late retirement plan rollover?",
    "My retirement money went into the wrong account by accident, can I still roll it over?"
-  ]
+  ],
+  "topic": "income",
+  "place": 7
  },
  {
   "id": "nAQi-k1pPYA",
@@ -1284,7 +1360,9 @@
    "I made the same mistake in other years as the one in the proposed changes letter, what should I do?",
    "I only agree with part of the CP2000 changes, what do I send?",
    "What happens if I ignore the letter proposing changes to my return?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 8
  },
  {
   "id": "aBReSfGiJq8",
@@ -1326,7 +1404,9 @@
    "Does sending the IRS more documents give me more time to go to court?",
    "Where do I file a petition to challenge a tax increase, with the IRS or the court?",
    "What happens if I never answer the deficiency notice?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 9
  },
  {
   "id": "v2DyeW1-5Dg",
@@ -1350,7 +1430,9 @@
    "What should I do after a suspicious phone call about taxes?",
    "How can I spot a fake IRS phone call?",
    "Does the IRS usually send a letter before anything else, or call?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 3
  },
  {
   "id": "FoXltBZhZQo",
@@ -1395,7 +1477,9 @@
    "Is there a checklist for starting a business?",
    "Where can I find Publication 4591 about small business federal tax duties?",
    "How can I get news about upcoming tax dates for small businesses by signing up?"
-  ]
+  ],
+  "topic": "business",
+  "place": 0
  },
  {
   "id": "JRTW5gXnyg8",
@@ -1423,7 +1507,9 @@
    "What is the IRS Tax Calendar?",
    "Does the downloaded tax calendar update by itself?",
    "I'm self-employed and keep forgetting when to send deposits, is there a tool?"
-  ]
+  ],
+  "topic": "business",
+  "place": 2
  },
  {
   "id": "RYQmG46ZBtM",
@@ -1457,7 +1543,9 @@
    "Is there tax information for veterans with disabilities?",
    "What accessible formats does the IRS website offer?",
    "Where is the accessibility page for people with disabilities?"
-  ]
+  ],
+  "topic": "file",
+  "place": 12
  },
  {
   "id": "YM8T7p2Cwe0",
@@ -1491,7 +1579,9 @@
    "How do I quickly estimate if my Social Security counts as income?",
    "Are Railroad Retirement Tier One benefits taxable?",
    "I'm retired and also work, will that make my Social Security taxable?"
-  ]
+  ],
+  "topic": "income",
+  "place": 1
  },
  {
   "id": "PNEp-vwPW8I",
@@ -1517,7 +1607,10 @@
    "Is it safe to send my tax return over the internet?",
    "What is it like to e-file, do I just answer questions?",
    "Will the computer do the math for me if I file online instead of on paper?"
-  ]
+  ],
+  "topic": "file",
+  "place": 3,
+  "outside": true
  },
  {
   "id": "1goXXX6GIqg",
@@ -1550,7 +1643,9 @@
    "If I swap services instead of paying money, what value do I report?",
    "Do small gambling winnings like a poker tournament need to be reported no matter the amount?",
    "What is miscellaneous income?"
-  ]
+  ],
+  "topic": "income",
+  "place": 5
  },
  {
   "id": "p2bQ1zNGo0A",
@@ -1584,7 +1679,9 @@
    "I moved and didn't get my wage form, who should I check with?",
    "Can the IRS contact my employer to get my W-2?",
    "Can I use my last pay stub to file taxes?"
-  ]
+  ],
+  "topic": "file",
+  "place": 5
  },
  {
   "id": "QF4TY7JVfbM",
@@ -1619,7 +1716,10 @@
    "How did tax reform change the rules for home loan interest?",
    "Does interest on a loan for a second home count?"
   ],
-  "dated": "2018"
+  "dated": "2018",
+  "topic": "family",
+  "place": 6,
+  "picture": "hq2"
  },
  {
   "id": "AI-8QWh5WfM",
@@ -1657,7 +1757,9 @@
    "Do I have to let the IRS take the monthly payment from my bank, or can I mail a check?",
    "What do I need ready before applying for an installment plan on the website?",
    "Will I know right away if my payment plan is approved?"
-  ]
+  ],
+  "topic": "pay",
+  "place": 2
  },
  {
   "id": "i6JWKxnoWR8",
@@ -1689,7 +1791,9 @@
    "Can I schedule a tax payment for a future date from my bank with Direct Pay?",
    "Can I use a digital wallet to pay what I owe?",
    "Can I make a same-day payment through my online account?"
-  ]
+  ],
+  "topic": "pay",
+  "place": 4
  },
  {
   "id": "-s7VtdIV3L4",
@@ -1731,7 +1835,10 @@
    "What should my receipts show so the IRS will accept them?",
    "How can I get through a correspondence audit faster?",
    "The audit letter came with a questionnaire, do I need to fill it out and send it back?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 11,
+  "picture": "hq1"
  },
  {
   "id": "cMYuiPjkaT0",
@@ -1765,7 +1872,9 @@
    "If I get an extension until October, do I still owe interest on unpaid tax?",
    "I'm broke and have a tax bill, can the IRS help me?",
    "What is the failure-to-file penalty and how can I avoid it?"
-  ]
+  ],
+  "topic": "pay",
+  "place": 0
  },
  {
   "id": "oN5G-J_DVnM",
@@ -1801,7 +1910,9 @@
    "My seasonal job took tax from my pay, can I get that money back?",
    "I earn extra cash as an independent contractor for a short time, are the tax rules different from an employee?",
    "Do teenagers working for the holidays need to file a tax return?"
-  ]
+  ],
+  "topic": "income",
+  "place": 3
  },
  {
   "id": "B75k7KeHN2Q",
@@ -1837,7 +1948,9 @@
    "Do I need to keep the receipt from the store after paying taxes?",
    "How long until my cash payment shows on my tax account?",
    "How long does it take to verify my information before I can pay at a shop?"
-  ]
+  ],
+  "topic": "pay",
+  "place": 5
  },
  {
   "id": "hVb-nlii6ho",
@@ -1866,7 +1979,9 @@
    "What life changes should I report to the Health Insurance Marketplace?",
    "Where does the advance payment of the premium tax credit go?",
    "Could I owe money at tax time because my family size changed and I didn't update my health plan?"
-  ]
+  ],
+  "topic": "family",
+  "place": 9
  },
  {
   "id": "6ZrIfFp98Hc",
@@ -1892,7 +2007,9 @@
    "Is there a workbook to list what I own in case a tornado destroys it?",
    "How should a business get ready for a disaster?",
    "Where should I keep copies of important tax documents?"
-  ]
+  ],
+  "topic": "family",
+  "place": 10
  },
  {
   "id": "hLImhh11q8E",
@@ -1917,7 +2034,9 @@
    "An email from my bank asks for my password, should I be careful?",
    "How can I protect my identity and data online?",
    "Who are the Security Summit partners warning me about?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 4
  },
  {
   "id": "c7wESjXziUw",
@@ -1949,7 +2068,9 @@
    "I think my business sent the wrong employment tax form, will the IRS write me?",
    "Which tax year is my employment tax letter about?",
    "Who do I call about a letter on my employer's annual tax return?"
-  ]
+  ],
+  "topic": "business",
+  "place": 4
  },
  {
   "id": "UuOMnw4w3aU",
@@ -1989,7 +2110,9 @@
    "Where can I get tax forms for past years?",
    "Can volunteers help me file old tax returns?",
    "Is the government holding money for me if tax was taken from my pay and I never filed?"
-  ]
+  ],
+  "topic": "refund",
+  "place": 3
  },
  {
   "id": "cgzB_KdqWgc",
@@ -2021,7 +2144,9 @@
    "How does using my beach house myself affect what rental costs I can subtract?",
    "I rented my second home for more than 15 days, is that income taxed?",
    "Where can I find a worksheet about renting a vacation home?"
-  ]
+  ],
+  "topic": "family",
+  "place": 7
  },
  {
   "id": "bVfRAUYKusg",
@@ -2056,7 +2181,9 @@
    "Is e-filing protected with encryption against identity theft?",
    "Why is e-file better than mailing a paper return?",
    "Can my tax preparer file electronically for me?"
-  ]
+  ],
+  "topic": "file",
+  "place": 2
  },
  {
   "id": "aKNX2yigVvo",
@@ -2096,7 +2223,9 @@
    "Do I have to buy insurance through the SHOP Marketplace to get the credit?",
    "Can I also subtract the rest of the premiums as a business expense?"
   ],
-  "dated": "2014"
+  "dated": "2014",
+  "topic": "business",
+  "place": 6
  },
  {
   "id": "4bQuygyHrXM",
@@ -2124,7 +2253,10 @@
    "Do older children count for the Child Tax Credit in 2021?",
    "Where can parents get help filing to get these family credits?"
   ],
-  "dated": "2021"
+  "dated": "2021",
+  "topic": "family",
+  "place": 4,
+  "gone": "2026-12-24"
  },
  {
   "id": "mIDxyMHfWtk",
@@ -2149,7 +2281,10 @@
    "What is the Tax Exempt Organization Search?",
    "How do I find the IRS letter that approved a charity?",
    "Can I look up information about charities on my phone?"
-  ]
+  ],
+  "topic": "business",
+  "place": 13,
+  "gone": "2026-12-24"
  },
  {
   "id": "2N8uqag9kcI",
@@ -2191,7 +2326,9 @@
    "I'm legally separated at the end of the year, am I single for taxes?",
    "Which date decides if I count as married or single?",
    "What is head of household?"
-  ]
+  ],
+  "topic": "file",
+  "place": 4
  },
  {
   "id": "hvq-NobNHOI",
@@ -2233,7 +2370,9 @@
    "How can I avoid errors when doing my taxes?",
    "Which credits and subtractions do people often get wrong?",
    "What should I double check before mailing my tax form?"
-  ]
+  ],
+  "topic": "file",
+  "place": 7
  },
  {
   "id": "LHYB-g-pTTc",
@@ -2271,7 +2410,9 @@
    "The caller on relay said police will arrest me if I don't pay, what is that?",
    "Does the real IRS let me question or appeal what they say I owe?",
    "Should I give personal information to a stranger who calls through video relay?"
-  ]
+  ],
+  "topic": "letter",
+  "place": 0
  },
  {
   "id": "lIY_WrGoLYc",
@@ -2310,7 +2451,9 @@
    "Are welfare benefits counted as income?",
    "If someone gives me a gift, do I owe tax on it?",
    "Is there a penalty for taking retirement money out early?"
-  ]
+  ],
+  "topic": "income",
+  "place": 0
  },
  {
   "id": "pjhkIb6FuBE",
@@ -2426,7 +2569,7 @@
  },
  {
   "id": "LstwbSg2eaY",
-  "title": "When will i get my refund?",
+  "title": "When will I get my refund?",
   "seconds": 255,
   "reviewed": "25-Sep-2026",
   "script": "https://www.irs.gov/newsroom/when-will-i-get-my-refund-asl-youtube-video-text-script",
@@ -2462,7 +2605,9 @@
    "I sent my taxes by mail six weeks ago and have no money yet, can I call?",
    "What things can slow down the money the government owes me?",
    "Will the IRS tell me if it needs more information to process my return?"
-  ]
+  ],
+  "topic": "refund",
+  "place": 0
  },
  {
   "id": "tMZ5T5ILq1o",
@@ -2492,7 +2637,9 @@
    "Why is my whole refund held until February because of the child or earned income credit?",
    "After the IRS sends my refund, why might it still take time to show up in my bank?",
    "How do I track my tax refund online?"
-  ]
+  ],
+  "topic": "refund",
+  "place": 1
  },
  {
   "id": "3eGvT-BvvFA",
@@ -2528,6 +2675,8 @@
    "I find short jobs through a phone app, am I an employee or a contractor and where can I learn?",
    "I make websites for local businesses as a side gig, is that income taxable?",
    "Where is the Sharing Economy Tax Center?"
-  ]
+  ],
+  "topic": "income",
+  "place": 4
  }
 ]

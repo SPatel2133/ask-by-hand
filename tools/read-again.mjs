@@ -1,7 +1,7 @@
 // Reads the clips that sign-questions.mjs made once more, with another model or a hint about the topic.
 // node tools/read-again.mjs LIMIT_IN_DOLLARS MODEL NAME [--hint]
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
-import { HINT } from "../src/hint.js";
+import { HINT } from "./hint.js";
 import { RATE, call, finish } from "./sign-speak.mjs";
 
 const [limit, model, name, flag] = process.argv.slice(2);

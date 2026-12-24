@@ -23,8 +23,12 @@ export const SESSION = {
   },
 };
 
-export async function openSession({ who, key = process.env.SIGN_SPEAK_API_KEY, fetch: get = fetch }) {
-  if (!key) return { status: 503, body: { reason: "no-key" } };
+// Live signing stays off until someone turns it on. Sign-Speak's terms ask for its written approval of the page first.
+export const isOpen = (env = process.env) => env.SIGNING_OPEN === "1" && Boolean(env.SIGN_SPEAK_API_KEY);
+
+export async function openSession({ who, env = process.env, fetch: get = fetch }) {
+  if (!isOpen(env)) return { status: 503, body: { reason: "not-open" } };
+  const key = env.SIGN_SPEAK_API_KEY;
   if (!allowed(who)) return { status: 429, body: { reason: "too-many" } };
   let res;
   try {
@@ -46,8 +50,10 @@ export async function openSession({ who, key = process.env.SIGN_SPEAK_API_KEY, f
 }
 
 export default async function handler(req, res) {
-  if (req.method !== "POST") return res.writeHead(405, { Allow: "POST" }).end();
+  const reply = (status, body) => res.writeHead(status, { "Content-Type": "application/json", "Cache-Control": "no-store" }).end(JSON.stringify(body));
+  if (req.method === "GET") return reply(200, { open: isOpen() });
+  if (req.method !== "POST") return res.writeHead(405, { Allow: "GET, POST" }).end();
   const who = String(req.headers["x-forwarded-for"] ?? req.socket?.remoteAddress ?? "").split(",")[0].trim();
   const { status, body } = await openSession({ who });
-  res.writeHead(status, { "Content-Type": "application/json", "Cache-Control": "no-store" }).end(JSON.stringify(body));
+  reply(status, body);
 }

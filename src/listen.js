@@ -5,7 +5,7 @@
 const API = "https://api.sign-speak.com";
 
 // on: { ready, waiting(position), signing, reading, partial(text), heard({ text, confidence }), failed(reason) }
-export async function listen(stream, on, { session = "/api/session", signal } = {}) {
+export async function listen(stream, on, { session = "api/session", signal } = {}) {
   const res = await fetch(session, { method: "POST", signal });
   if (!res.ok) throw new Error((await res.json().catch(() => ({}))).reason ?? "session");
   const { secret, iceServers } = await res.json();

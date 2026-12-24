@@ -13,9 +13,12 @@ if (!process.env.SIGN_SPEAK_API_KEY && existsSync(saved)) {
   process.env.SIGN_SPEAK_API_KEY = readFileSync(saved, "utf8").match(/^SIGN_SPEAK_API_KEY=(\S+)/m)?.[1];
 }
 
+// This server only answers this computer, so signing is on by default here. SIGNING_OPEN=0 shows the public version.
+process.env.SIGNING_OPEN ??= "1";
+
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".txt": "text/plain; charset=utf-8", ".bin": "application/octet-stream", ".mp4": "video/mp4", ".svg": "image/svg+xml", ".png": "image/png" };
 // Only what the page needs. Nothing else in the folder can be read from outside.
-const PUBLIC = /^(index\.html|style\.css|app\.js|src\/[\w-]+\.js|data\/(videos\.json|words\.(bin|txt))|media\/[\w-]+\.(mp4|png|svg))$/;
+const PUBLIC = /^(index\.html|style\.css|app\.js|src\/[\w-]+\.js|data\/(videos\.json|words\.(bin|txt))|media\/[\w-]+\.(mp4|png|svg|json))$/;
 
 const server = createServer(async (req, res) => {
   const path = new URL(req.url, "http://x").pathname;
