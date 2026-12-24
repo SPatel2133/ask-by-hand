@@ -1,0 +1,182 @@
+{
+ "new-3": {
+  "asked": "How to file for a tax extension",
+  "heard": "How do you file for a tax extension?",
+  "confidence": 0.9259055194892666,
+  "clip": "slggen_989369d9911b4ae385790b0abc1cb6b0"
+ },
+ "new-4": {
+  "asked": "How to pay taxes in installments",
+  "heard": "How do you pay your taxes in the store?",
+  "confidence": 0.9545584286580298,
+  "clip": "slggen_88b447fcf5e54f4c828695f34aaba111"
+ },
+ "new-1": {
+  "asked": "How to check and change your tax withholding",
+  "heard": "How do you check and change your taxes?",
+  "confidence": 0.9897800528536744,
+  "clip": "slggen_dd21d90bf220455ab60d4195bee57537"
+ },
+ "new-2": {
+  "asked": "Who is eligible for the Earned Income Tax Credit?",
+  "heard": "Who is eligible for the Earned Income Tax Credit?",
+  "confidence": 0.9311344309643518,
+  "clip": "slggen_269fb2f6de784ba49478e282466c7523"
+ },
+ "new-6": {
+  "asked": "How to file your federal income tax return",
+  "heard": "How do you calculate your federal income tax?",
+  "confidence": 0.9766613578959468,
+  "clip": "slggen_9aab0160088048a981e0b6f02680eb75"
+ },
+ "new-9": {
+  "asked": "Where to find free tax preparation services and advice",
+  "heard": "Where can I find free tax preparation services and counseling?",
+  "confidence": 0.9945767506252275,
+  "clip": "slggen_1b03ae74533947debf1ab4407a3f9ee9"
+ },
+ "new-8": {
+  "asked": "What to do if your W-2 form is incorrect, stolen, or you never received it",
+  "heard": "What if your W-2 form is filled out incorrectly, or you never received it?",
+  "confidence": 0.9708196007955724,
+  "clip": "slggen_b4f6a86466af4f2c9e241441a5d76fe6"
+ },
+ "new-13": {
+  "asked": "How to set up a direct deposit for your tax refund",
+  "heard": "How do you set up a direct deposit for a BTS refund?",
+  "confidence": 0.9804419521431922,
+  "clip": "slggen_39f88f612a7445a7be22c6cdc8f7638b"
+ },
+ "new-17": {
+  "asked": "If you cannot get your refund status after checking online",
+  "heard": "If you can't get your refund status, go ahead and check online.",
+  "confidence": 0.991692275422434,
+  "clip": "slggen_3c88c53578de41f4b09179f3b55b16dc"
+ },
+ "new-18": {
+  "asked": "If you moved after filing your return",
+  "heard": "If you move after you study",
+  "confidence": 0.9992403096816218,
+  "clip": "slggen_199075af580646dcac0af6fa0962126c"
+ },
+ "new-16": {
+  "asked": "If you never received your tax refund",
+  "heard": "If you never get your tax refund,",
+  "confidence": 0.9951789921256874,
+  "clip": "slggen_a0e4be3800fd4efea02ef5ddffe94f94"
+ },
+ "new-20": {
+  "asked": "How to get your W-2 if you did not receive one",
+  "heard": "How do you get your W-2 if you didn't get one?",
+  "confidence": 0.9433676396658136,
+  "clip": "slggen_a081a9d39bed403889d4b78e09dc96a9"
+ },
+ "new-35": {
+  "asked": "How to minimize over-withholding of taxes",
+  "heard": "How can we reduce the overhang of taxes?",
+  "confidence": 0.8407356690927817,
+  "clip": "slggen_52c92427fda74c4a9f7653558d0ca9a6"
+ },
+ "new-31": {
+  "asked": "Is my tax return refund unsually late?",
+  "heard": "My tax refund hasn't come yet.",
+  "confidence": 0.9119928747589208,
+  "clip": "slggen_31065919c5544dbb84f241527bd37720"
+ },
+ "new-34": {
+  "asked": "I messed up on my tax return... what do I do now?",
+  "heard": "I messed up on my tax return. What do I do now?",
+  "confidence": 0.9158547084631156,
+  "clip": "slggen_5aabbc8536f94b968f1bf87c301fa75d"
+ },
+ "new-38": {
+  "asked": "What happens if the IRS owe me refund, but I file my taxes after the extension deadline of Oct 15?",
+  "heard": "What happens if the IRS owes me a refund, but I file my taxes after the extended deadline?",
+  "confidence": 0.9954547858979246,
+  "clip": "slggen_521fe86ebedf47b982f931aad7ea2707"
+ },
+ "new-60": {
+  "asked": "Why pay estimated taxes?",
+  "heard": "Why do you have to pay taxes?",
+  "confidence": 0.712886296062612,
+  "clip": "slggen_bdd46c749e1f4da5911263584ee3d1ef"
+ },
+ "new-46": {
+  "asked": "In what circumstances, if any, is it advisable to file 1040-X before the original return is processed?",
+  "heard": "In what circumstances is it advisable to file a LOB before initiating proceedings?",
+  "confidence": 0.958843206352886,
+  "clip": "slggen_aaa513e2bb5d4333933cf61c4cb4b835"
+ },
+ "new-40": {
+  "asked": "When will I get my Federal refund if I file today, given the deadline has been extended to July 15th?",
+  "heard": "When will my father be watching me if I file today? The deadline has been extended.",
+  "confidence": 0.9953258677408806,
+  "clip": "slggen_d5cf71acc33744a9af7a6458641e1b86"
+ },
+ "new-45": {
+  "asked": "I need to amend my return but I already received check from IRS with my refund. Should I cash it out now or wait until I amend my return?",
+  "heard": "I need to amend my tax return, but I already got a check from the IRS with my refund. Should I cash it now or wait until I amend the return?",
+  "confidence": 0.9836859741334458,
+  "clip": "slggen_4129fc4fd35a4a06a33f8bcf253edbd7"
+ },
+ "new-72": {
+  "asked": "Can you pay \"taxes as you go\" in the US?",
+  "heard": "You can pay the price if you go to the United States.",
+  "confidence": 0.9136664530792225,
+  "clip": "slggen_7a6f4095210f4b0d99ea6de160f48a81"
+ },
+ "new-69": {
+  "asked": "I missed the last estimated tax for 2020, where to pay then?",
+  "heard": "I missed the last estimated tax payment for 2020. Where do I pay it, then?",
+  "confidence": 0.984530508838632,
+  "clip": "slggen_22e1639fc41549dd829b151cb0000244"
+ },
+ "new-76": {
+  "asked": "Do I pay gift taxes in US, if I send money (>$15000) to my father in India?",
+  "heard": "So, do I have to pay gift tax in the U.S. if I send money, up to $10,000, to my father in India?",
+  "confidence": 0.9923978871132536,
+  "clip": "slggen_c1e2d9daa9b7473e994688af09e2069b"
+ },
+ "new-90": {
+  "asked": "How much in gifts can I receive per year in the US?",
+  "heard": "How much in gifts can I receive per year in the United States?",
+  "confidence": 0.99669711355296,
+  "clip": "slggen_a13346309590496b8d68c303c1487e54"
+ },
+ "new-94": {
+  "asked": "Can I use a Mortgage Interest Statement Form 1098 to reduce my taxes?",
+  "heard": "Can I use the knowledge of interest from Form 198 to reduce my taxes?",
+  "confidence": 0.9962728621641066,
+  "clip": "slggen_a90a57033486460ea7893d764f660b70"
+ },
+ "new-134": {
+  "asked": "Freelancers in the US: pay estimated quarterly taxes or pay when you file?",
+  "heard": "Freelancers in the U.S. pay estimated quarterly taxes, or they pay when they file.",
+  "confidence": 0.998876412255578,
+  "clip": "slggen_c02ebecdf90b4a3ba82ec452e17f781f"
+ },
+ "new-142": {
+  "asked": "Robocall claiming to be IRS saying they are about to sue - Is it legit?",
+  "heard": "They probably told them to sue him.",
+  "confidence": 0.8983898799947465,
+  "clip": "slggen_cc484d0a023b46d98ba69956cbbb1307"
+ },
+ "new-140": {
+  "asked": "How to handle the Equifax Breach this tax season?",
+  "heard": "How do you handle the Equifax breach this tax season?",
+  "confidence": 0.9955116558119836,
+  "clip": "slggen_fe7f15235b5848018a67ba9b7bccada0"
+ },
+ "new-146": {
+  "asked": "What is the best way to pay large tax amount owed to IRS?",
+  "heard": "What is the best way to pay a large tax amount owed to the IRS?",
+  "confidence": 0.9921128639162295,
+  "clip": "slggen_02f2bb02c5b441b29e579f9cef7dbfdf"
+ },
+ "new-144": {
+  "asked": "What do I do if my income is just a little too high for \"free file\"?",
+  "heard": "What do I do if my income is too high for Free File?",
+  "confidence": 0.9963996699507048,
+  "clip": "slggen_a17fedc460e740e78434a7856bb05310"
+ }
+}
