@@ -1,9 +1,10 @@
 // Finds the video that answers a question, or says that none does.
 // Works the same in a browser and in Node.
+import { plain } from "./plain.js";
 
-// Below this, the best match is more likely to be wrong than right. Set on half of the labelled
-// questions (tools/evaluate.mjs) and then left alone.
-export const ENOUGH = 0.482;
+// Set on half of the labelled questions (tools/fit.mjs) and then left alone.
+export const SURE = 0.48;   // from here up, no wrong video came first
+export const MAYBE = 0.4;   // from here up, the right video is usually among the first three
 
 // How much the list of questions a video answers counts, against its script.
 export const ASKS = 0.5;
@@ -33,11 +34,12 @@ const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] 
 export function createSearch(videos, meaning) {
   const vectors = new Map();
   const vector = (w) => vectors.get(w) ?? (vectors.set(w, meaning.vector(w)), vectors.get(w));
-  const docs = videos.map((video) => ({
+  // Three videos teach interpreters how to sign tax words. They would only confuse someone with a tax question.
+  const docs = videos.filter((v) => v.audience !== "interpreters").map((video) => ({
     video,
     title: new Set(words(video.title)),
     script: new Set(words(`${video.title} ${video.sentences.join(" ")}`)),
-    asks: (video.asks ?? []).map((q) => new Set(words(q))).filter((q) => q.size),
+    asks: (video.asks ?? []).map((q) => new Set(words(plain(q)))).filter((q) => q.size),
     spots: passages(video).map((p) => ({ ...p, words: new Set(words(p.text)) })),
   }));
   const seen = new Map();
@@ -46,9 +48,9 @@ export function createSearch(videos, meaning) {
   const weight = (w) => { const n = seen.get(w) ?? 0; return Math.log(1 + (docs.length - n + 0.5) / (n + 0.5)); };
 
   return function search(question) {
-    const asked = [...new Set(words(question))];
+    const asked = [...new Set(words(plain(question)))];
     const all = asked.reduce((sum, w) => sum + weight(w), 0);
-    if (!all) return { answered: false, results: [] };
+    if (!all) return { answer: "none", results: [] };
 
     // How close each script word comes to each asked word: 1 for the same word, less for a related one.
     const close = new Map();
@@ -79,6 +81,7 @@ export function createSearch(videos, meaning) {
       for (const ask of asks) { const a = share(ask), b = back(ask); if (a + b) same = Math.max(same, (2 * a * b) / (a + b)); }
       return { video, score: asks.length ? (1 - ASKS) * text + ASKS * same : text, at: best.at, passage: best.passage };
     }).sort((a, b) => b.score - a.score);
-    return { answered: results[0].score >= ENOUGH, results };
+    const top = results[0].score;
+    return { answer: top >= SURE ? "sure" : top >= MAYBE ? "maybe" : "none", results };
   };
 }

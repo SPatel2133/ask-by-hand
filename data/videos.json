@@ -20,6 +20,16 @@
    "Finally, don't amend your return just because of math errors.",
    "We'll check your math and fix the error for you.",
    "You can learn more at IRS.gov/1040x."
+  ],
+  "asks": [
+   "I sent in my taxes and then found a mistake, how do I fix it?",
+   "I forgot to subtract something on an old tax form, can I go back and change it?",
+   "How many years back can I correct a tax return?",
+   "Can I send my corrected return online or do I have to mail it?",
+   "I need to fix two different years, can I put them in one envelope?",
+   "I expect extra money back after a correction, should I wait for my first check before sending it?",
+   "I added wrong on my tax form, do I have to send a new one?",
+   "What is Form 1040-X for?"
   ]
  },
  {
@@ -58,6 +68,17 @@
    "Meanwhile, our website has information about what to do if you owe additional taxes, such as paying your tax bill or applying for an online payment plan.",
    "Remember, if you pay your bill in full, you'll reduce the amount of interest and penalties you will owe.",
    "For more information about audits, go to IRS.gov and type \"audit\" in the search field."
+  ],
+  "asks": [
+   "I got a letter saying the IRS is checking my tax return by mail, what do I do?",
+   "How long do I have to send the papers the audit letter asks for?",
+   "I need more time to gather proof for my audit, who do I call?",
+   "What if I have no proof for an amount the IRS is questioning?",
+   "Can I fax my audit papers?",
+   "What are Form 4549 and Form 886-A that came with my letter?",
+   "I agree with the changes the auditor wants, what do I sign and send back?",
+   "Can I fight the result if I disagree with the IRS after they check my return by mail?",
+   "What happens after I mail my proof to the IRS for the audit?"
   ]
  },
  {
@@ -75,6 +96,15 @@
    "You can get it from the Social Security Administration's website at SSA.gov.",
    "Whether you file Form SS-5 at your local Social Security office or by mail, you'll need to provide documents to support your legal name change, such as an original or certified copy of your marriage certificate.",
    "For more information, go to IRS.gov."
+  ],
+  "asks": [
+   "I changed my last name, who do I have to tell before filing taxes?",
+   "What form do I use to get a new Social Security card with my new name?",
+   "My name on my tax form doesn't match my Social Security card, is that a problem?",
+   "Can a new name slow down the money the government owes me?",
+   "What papers do I need to show my name legally changed?",
+   "I got divorced and went back to my old name, what do I need to do for taxes?",
+   "Can I send the name change for my Social Security card by mail?"
   ]
  },
  {
@@ -106,6 +136,17 @@
    "In general, tax return preparers not listed in the IRS directory may prepare your tax return, but will not be able to represent you with the IRS if there are problems after your return is filed.",
    "No matter who you choose to help with your tax return, remember, you are legally responsible for all the information on your tax return.",
    "To find out more, go to irs.gov/chooseataxpro."
+  ],
+  "asks": [
+   "How do I pick a good person to do my taxes?",
+   "What warning signs show a tax preparer might be cheating me?",
+   "The person doing my taxes asked me to sign an empty form, is that okay?",
+   "My tax preparer won't put their name on my return, should I worry?",
+   "Which tax helpers can speak for me if the IRS checks my return later?",
+   "Is there a list where I can check if a tax preparer is qualified?",
+   "If someone else fills out my taxes and gets it wrong, am I still responsible?",
+   "Should the preparer be allowed to put my money back into their own bank account?",
+   "What is the difference between an enrolled agent and a preparer without a license?"
   ]
  },
  {
@@ -125,6 +166,14 @@
    "The percentage you can claim as a credit is based on factors like your income, number of qualifying dependents and filing status.",
    "Use the Interactive Tax Assistant at IRS.gov/ita to see if you can claim this credit and how much you may get.",
    "Once there, click on \"Am I eligible to claim the child and dependent care credit?\""
+  ],
+  "asks": [
+   "Can I get some money back for sending my kids to day camp?",
+   "Does overnight summer camp count on my taxes?",
+   "I pay a babysitter at home while I work, can I get a tax break?",
+   "What decides how much of my child care cost comes back to me?",
+   "School is out and I pay for someone to watch my children, does that help on taxes?",
+   "How do I check if I can get the child and dependent care credit?"
   ]
  },
  {
@@ -146,6 +195,15 @@
    "It's simple, safe and secure.",
    "Combining direct deposit with IRS e-file is the fastest way to receive your refund.",
    "Learn more at irs.gov/directdeposit."
+  ],
+  "asks": [
+   "Can the government put my tax money straight into my bank account?",
+   "Can I split my tax refund between more than one account?",
+   "Can I send my refund into my retirement savings account?",
+   "Can I use my tax refund to buy savings bonds?",
+   "How many refunds can go into the same bank account?",
+   "Does it cost anything to get my money back sent electronically to my bank?",
+   "What numbers do I need to enter correctly to get direct deposit?"
   ]
  },
  {
@@ -160,6 +218,13 @@
    "Each year we release a top-12 list of schemes better known as the dirty dozen.",
    "Identity theft phone scams and return preparer fraud are just a few of the ways you could be affected.",
    "Learn what to watch out for by going to i-r-s-dot-gov and entering keywords \"dirty dozen\" in the search box."
+  ],
+  "asks": [
+   "What is the IRS Dirty Dozen?",
+   "Does the IRS have a yearly list of the worst tax cheating schemes?",
+   "Can just reading an email or answering a video call put me at risk of a tax trick?",
+   "Where can I see the top twelve tax scams this year?",
+   "What kinds of tricks are on the IRS list of 12 to watch out for?"
   ]
  },
  {
@@ -182,6 +247,16 @@
    "Or you can download a Form W-4 from the estimator results page or from irs.gov/w-4 The earlier you change your withholding, the more time there is for tax withholding to take place evenly during the rest of the year.",
    "Waiting means there are fewer pay periods to make the tax changes, which could have a bigger impact on each paycheck.",
    "So get started at irs.gov/withholding."
+  ],
+  "asks": [
+   "I had a big surprise tax bill, how do I stop that from happening next year?",
+   "Can I get bigger paychecks now and less money back later?",
+   "How do I change how much tax my job takes out of my pay?",
+   "Do I need to give my boss a new W-4?",
+   "What do I need to have ready to use the Tax Withholding Estimator?",
+   "When is the best time of year to change the tax taken from my paycheck?",
+   "My family income changed during the year, how do I check my tax taken out is still right?",
+   "Where can I get a new W-4 form?"
   ]
  },
  {
@@ -206,6 +281,15 @@
    "To find a site near you that offers the self-preparation service, just go to irs.gov/vita.",
    "And, if you find this video helpful, please share it.",
    "Thank you."
+  ],
+  "asks": [
+   "Can I do my own taxes at a free site with a volunteer helping me if I get stuck?",
+   "I don't have a computer or internet, where can I file my taxes online myself for free?",
+   "What should I bring if I want to prepare my own return at a VITA site?",
+   "Can someone teach me how to do my taxes so I can do it alone next year?",
+   "I want to e-file but I'm not sure I can do it by myself, is there help?",
+   "How do I find a place that offers self-preparation?",
+   "If I try doing it myself and can't, will the volunteer do it for me?"
   ]
  },
  {
@@ -220,6 +304,13 @@
    "The scammer takes a fee and your personal information.",
    "If you're not eligible for the credit, getting conned by this could cost you a lot.",
    "The IRS doesn't want that to happen to you, so check out the official information at irs.gov/erc."
+  ],
+  "asks": [
+   "I saw an ad promising my business big money for keeping workers during the pandemic, is it real?",
+   "Is the Employee Retention Credit a scam?",
+   "Someone says my company qualifies for pandemic employee money and wants a fee, should I trust them?",
+   "What can happen if I get tricked into asking for the employee retention credit when I don't qualify?",
+   "Where can I find official information about the employee retention tax credit?"
   ]
  },
  {
@@ -239,6 +330,15 @@
    "You do not need to take any additional action to get advance payments of the Child Tax Credit.",
    "If you aren't required to file a tax return and haven't given the IRS your information, you can go to IRS.gov to provide basic information for the Child Tax Credit.",
    "To learn more about the Advance Child Tax Credit, including who is eligible and how to provide your information to the IRS for this valuable credit, and to learn more about protecting yourself against scams, go to IRS.gov/childtaxcredit2021."
+  ],
+  "asks": [
+   "Someone texted me to confirm my information to get early child tax money, is it real?",
+   "Do I need to sign up to get the monthly advance Child Tax Credit payments?",
+   "How does the IRS know to send me advance payments for my kids?",
+   "I don't have to file taxes, how do I give my information to get the child payments?",
+   "I got a voicemail saying I'll be arrested, is that from the IRS?",
+   "Are thieves using the child tax payments to trick people?",
+   "Which year's tax return is used to enroll me for advance child payments?"
   ]
  },
  {
@@ -266,6 +366,16 @@
    "Irs.gov/vita has locator tools where you can find a site near you where volunteers will prepare your taxes for free.",
    "Finally, you can get tips for choosing a tax preparer at irs.gov/chooseataxpro.",
    "If you qualify for the Earned Income Tax Credit, make sure you get it right when claiming it on your tax return."
+  ],
+  "asks": [
+   "I don't earn much from my job, is there a credit that gives me more money back?",
+   "Can I get the Earned Income Tax Credit if I have no children?",
+   "What decides how much EITC I get?",
+   "What mistakes should I avoid when asking for the earned income credit?",
+   "When will the IRS start sending refunds that include the Earned Income Tax Credit?",
+   "How can I check if I qualify for the EITC?",
+   "I'm a low-pay worker with kids, how much extra money could come with my refund?",
+   "Does free tax software help me get the worker's credit right?"
   ]
  },
  {
@@ -294,6 +404,16 @@
    "To make the most of this education tax benefit, check out the details at irs.gov/taxreform.",
    "And if you find this video helpful, please share it.",
    "Thank You."
+  ],
+  "asks": [
+   "I'm paying for college, can I get some money back on taxes?",
+   "How much can I get from the American Opportunity credit or the Lifetime Learning credit?",
+   "What form from my school do I need for the college tax break?",
+   "The amount on my 1098-T doesn't include my books, can I still count them?",
+   "Can I use both college credits for the same student in one year?",
+   "I paid tuition last year for classes, which year's payments can I count?",
+   "Do I need the school's ID number to get the college credit?",
+   "When should my college send me the tuition paper?"
   ]
  },
  {
@@ -313,6 +433,14 @@
    "For more details, go to irs.gov/newsroom/businesses.",
    "Then click \"Employer Deduction for Certain Fringe Benefits.\" And, if you find this video helpful, please share it.",
    "Thank you."
+  ],
+  "asks": [
+   "I own a business, are awards I give my workers taxed as their income?",
+   "If I give an employee a gift card as an achievement award, is it taxable to them?",
+   "Can a vacation or event tickets count as a tax-free work award?",
+   "What kinds of prizes to employees can't be left out of their pay?",
+   "What counts as non-tangible personal property for employee awards?",
+   "Did the Tax Cuts and Jobs Act change the rules for rewarding staff?"
   ]
  },
  {
@@ -342,6 +470,17 @@
    "And, if you pay too little tax during the year, you may have to pay a penalty.",
    "So, if you have taxable income from any payer that doesn't withhold tax for you, check to see if you need to make estimated tax payments.",
    "Go to IRS.gov/payasyougo to learn if you need to set up quarterly estimated tax payments or to see if you should increase your withholding if you have an employer."
+  ],
+  "asks": [
+   "I work for myself and no tax is taken out, do I have to pay during the year?",
+   "How much do I need to owe before I must make quarterly tax payments?",
+   "I drive for an app, do I need to pay tax every few months?",
+   "Will I get a penalty if I pay too little tax during the year?",
+   "I got no W-2 or 1099 for side work, is it still taxed?",
+   "What form do I use to mail a quarterly tax payment by check?",
+   "How can I pay my estimated taxes electronically?",
+   "I have rental and interest income, does that mean I pay tax four times a year?",
+   "What does pay as you go mean for income tax?"
   ]
  },
  {
@@ -372,6 +511,16 @@
    "But pay what you owe or as much as you can by the april due date.",
    "And whatever you do make sure you file your return by the extension due date.",
    "For more information go to irs.gov/freefile or irs.gov/payments or irs.gov/form4868 ."
+  ],
+  "asks": [
+   "I need more time to send my tax return, what do I do?",
+   "How do I get six more months to file?",
+   "If I pay online and mark it for an extension, do I still need Form 4868?",
+   "Do people living in another country or in the military need to ask for more time?",
+   "Can I ask for a filing extension online for free?",
+   "What is Form 4868?",
+   "I was hit by a natural disaster, do I still have to request extra time to file?",
+   "I want more time to file, how do I pay what I expect to owe in the meantime?"
   ]
  },
  {
@@ -400,6 +549,16 @@
    "To prepare and file your return for free, remember you must create an account at the IRS Free File provider's website, after you access it only from IRS.gov.",
    "Remember, you MUST access the provider from IRS.gov, not by going directly to that same provider's website.",
    "To get started, visit IRS.gov/freefile."
+  ],
+  "asks": [
+   "Can I file my federal taxes online without paying anything?",
+   "What is the difference between Free File software and Free File Fillable Forms?",
+   "I make too much for the free software, is there still a free way to file online?",
+   "Why do I have to start at the IRS website to use a free tax company?",
+   "Do I need to make an account to use IRS Free File?",
+   "How do I choose which Free File software company to use?",
+   "Will the fillable forms walk me through my taxes?",
+   "I went directly to a tax software website, will it still be free?"
   ]
  },
  {
@@ -438,6 +597,16 @@
    "If the IRS needs to contact you after you file your tax return, you will probably receive a notice in the mail first.",
    "Scam artists often impersonate the IRS by phone, email and social media to try to steal information such as Social Security numbers, bank account numbers or credit card numbers.",
    "Be careful, and get to know all the resources available to you at IRS.gov."
+  ],
+  "asks": [
+   "This is my first time doing taxes and I'm scared, where do I start?",
+   "I never filed a tax return before, what are my choices for getting it done?",
+   "I'm a new filer and a student, what school forms will the software ask for?",
+   "What do I do with the W-2 or 1099 I got when filing for the first time?",
+   "I'm new to taxes, what should I know about paying and deadlines after I file?",
+   "As a beginner, what is the best way to file so there are fewer mistakes?",
+   "After filing my first return, how will the IRS contact me if there is a question?",
+   "Is there a simple overview of filing taxes for someone who has never done it?"
   ]
  },
  {
@@ -463,6 +632,16 @@
    "If you close your business, write to the IRS to close your tax account.",
    "This is important and will help prevent identity theft.",
    "To learn more visit irs.gov/ein."
+  ],
+  "asks": [
+   "How do I get a tax ID number for my business?",
+   "Does it cost money to get an EIN?",
+   "Who should be listed as the responsible party for my business number?",
+   "The person in charge of our organization changed, how do I tell the IRS?",
+   "I closed my company, does my business tax number get cancelled?",
+   "How long do I have to report a new business address to the IRS?",
+   "Can a trust or charity get an employer ID number online right away?",
+   "What is Form 8822-B used for?"
   ]
  },
  {
@@ -481,6 +660,14 @@
    "The IRS welcomes calls via your choice of relay – whether you use relay through Videophone, AIM, Computer, Captioned Telephone (Captel), or TTY.",
    "Remember for Relay users, our voice number is 800-829-1040. (Graphic: Call IRS via relay: 800-829-1040 voice, Use Federal Relay Service or any relay service provider.) If you prefer not going through relay service, you can call us direct.",
    "Our TTY number is 800-829-4059. (Graphic: Call IRS via TTY: 800-829-4059) Either way we are here for you!"
+  ],
+  "asks": [
+   "I'm deaf, can I call the IRS through video relay?",
+   "Does the IRS only accept the Federal Relay Service?",
+   "What phone number do I call the IRS with through a relay service?",
+   "Is there a TTY number for the IRS?",
+   "Can I use a captioned phone to get help from the IRS?",
+   "How can a hard of hearing person talk to the IRS by phone?"
   ]
  },
  {
@@ -497,6 +684,13 @@
    "There's even a worksheet that will help you see if your organization is eligible to use the 1023-EZ.",
    "The EZ form helps us process your application quickly and efficiently, which means you'll hear back from us sooner than ever before.",
    "For details, go to IRS.gov/charities."
+  ],
+  "asks": [
+   "Is there a short form for a small charity to become tax-exempt?",
+   "What is Form 1023-EZ?",
+   "How can my small group get 501(c)(3) status faster?",
+   "How do I know if my charity can use the simple application?",
+   "Can I apply online for my nonprofit to not pay taxes?"
   ]
  },
  {
@@ -518,6 +712,16 @@
    "These volunteers will not only prepare your tax return, they will also see if you qualify for any tax credits and deductions.",
    "And the best part of all, it's free.",
    "So, check out irs.gov/vita to see if you qualify, and to find a VITA or TCE site near you."
+  ],
+  "asks": [
+   "Can someone do my taxes for me for free?",
+   "Where can a senior citizen get free help with a tax return?",
+   "I don't speak English well, is there free tax help for me?",
+   "What are VITA and TCE?",
+   "I have a disability, can volunteers prepare my taxes at no cost?",
+   "Are the free tax volunteers trained?",
+   "Will the free volunteer check if I can get credits and subtractions?",
+   "Is there a place in my community that fills out tax returns for people with lower income?"
   ]
  },
  {
@@ -540,6 +744,16 @@
    "Remember, you need to report all gambling winnings whether or not you receive a W-2G.",
    "In many cases, you may also need to make quarterly estimated tax payments.",
    "To get more information, go to IRS.gov."
+  ],
+  "asks": [
+   "I won money at the casino, do I have to pay tax on it?",
+   "Can I subtract the money I lost gambling?",
+   "I won a car in a raffle, is that taxed?",
+   "The casino didn't give me a W-2G, do I still report what I won?",
+   "What records should I keep of my bets and losses?",
+   "Can my gambling losses be more than my winnings on my taxes?",
+   "Can I count travel to the racetrack as a gambling expense?",
+   "What is Form W-2G?"
   ]
  },
  {
@@ -571,6 +785,15 @@
    "Use the Tax Withholding Estimator at IRS.gov.",
    "Then, adjust your withholding by filling out a new Form W-4 and give it to your employer.",
    "You'll find all this information and more at IRS.gov."
+  ],
+  "asks": [
+   "I got married this year, does that change my taxes?",
+   "If our wedding is on December 31, are we married for the whole tax year?",
+   "Should my spouse and I file together or separately?",
+   "We just married and moved, how do we tell the IRS our new address?",
+   "Do newlyweds need to change how much tax comes out of their paychecks?",
+   "What do I lose if I file separately from my husband or wife?",
+   "I'm planning a wedding, what tax things should I take care of?"
   ]
  },
  {
@@ -590,6 +813,16 @@
    "You can learn more about this and other details by reading Publication 559, Survivors, Executors, and Administrators.",
    "It has a section on gift taxes.",
    "To find it, go to IRS.gov and search Publication 559."
+  ],
+  "asks": [
+   "I gave my child a lot of money, do I have to tell the IRS?",
+   "Who pays tax on a present, the giver or the one who gets it, and when must the giver file?",
+   "How big can a gift be before I need to file a gift tax return?",
+   "Do I report money I give to my spouse or to charity as a gift?",
+   "If I pay someone's school bill directly to the school, is that a taxable gift?",
+   "I paid a friend's hospital bill, do I need to file anything?",
+   "If I file a gift tax return, will I for sure owe tax?",
+   "What is Form 709 for?"
   ]
  },
  {
@@ -616,6 +849,15 @@
    "To determine the ALE status of the entire group, average all of the full-time employees, including full-time equivalents, for the entire group.",
    "The ALE status of the combined group applies to each employer within the group.",
    "For more information on how to determine your ALE status and what your next steps are, visit irs.gov/aca."
+  ],
+  "asks": [
+   "How do I count my workers to know if I'm an applicable large employer?",
+   "How do part-time hours get turned into full-time equivalent workers?",
+   "How many hours a week makes someone full-time under the health care law?",
+   "Which year's workforce decides if my company is a large employer?",
+   "I own several small businesses together, do we combine the employees?",
+   "How do I figure out the size of my workforce for health care rules?",
+   "Can a company with fewer than 50 workers still be treated as large?"
   ]
  },
  {
@@ -636,6 +878,15 @@
    "Instead, the IRS will figure your potential liability based on information we receive when you and your employees file returns.",
    "We will send you a notice about the amount you appear to owe, and you'll be able to respond before we assess any payment.",
    "For more details on this and any other health care tax provisions, visit irs.gov/aca."
+  ],
+  "asks": [
+   "What happens if a big employer doesn't offer health insurance to full-time workers?",
+   "Do I have to calculate the employer shared responsibility payment myself?",
+   "Will the IRS warn me before charging my company for not giving good health coverage?",
+   "Does the health insurance penalty apply to government agencies, tribes and nonprofits?",
+   "We offered insurance but it was too expensive for workers, could we owe money?",
+   "How does the IRS figure out what my business owes for health coverage?",
+   "Does one worker getting the premium tax credit make my company pay?"
   ]
  },
  {
@@ -662,6 +913,14 @@
    "We’ll contact you if we believe a payment may be due, and you will have a chance to respond before we actually ask for that payment.",
    "You may have questions about these tax requirements and how, or even if, they apply to you.",
    "You can find the answers at irs.gov/aca."
+  ],
+  "asks": [
+   "What are the main health care tax duties for a large employer?",
+   "My company has over 50 workers, what do I have to report and offer for health insurance?",
+   "What is an ALE and why should I check every year?",
+   "What form tells employees about the health coverage a large company offered or didn't offer?",
+   "Can you give a summary of both reporting and possible payments for big employers under the health law?",
+   "Do large employers have to report even if they chose not to offer insurance?"
   ]
  },
  {
@@ -685,6 +944,14 @@
    "Weekends and other factors affect them.",
    "Also, deadlines are different depending on whether you file electronically or on paper.",
    "You can get more details on this and other tax provisions at irs.gov/aca."
+  ],
+  "asks": [
+   "My company pays workers' medical claims itself, which form do I use, 1095-B or 1095-C?",
+   "We are a small self-insured business with under 50 workers, which health form is ours?",
+   "What must self-insured employers give their employees about health coverage?",
+   "Why would a self-insured company use Form 1095-C?",
+   "When do self-insured employers send health coverage forms to workers and the IRS?",
+   "Does workforce size change the form a self-insured plan uses?"
   ]
  },
  {
@@ -717,6 +984,15 @@
    "Even if you already file other year-end documents, you’ll need to apply separately to file these returns electronically.",
    "To apply, use the Affordable Care Act Information Returns, or AIR, page on IRS.gov.",
    "And to learn more about any of these topics, be sure to visit irs.gov/aca."
+  ],
+  "asks": [
+   "What information should I track each month if I run my own employee health plan?",
+   "Do small employers with self-insured coverage still have to report it?",
+   "Do I need to apply separately to send health coverage returns electronically?",
+   "How many health forms mean I must file them online instead of on paper?",
+   "What are Forms 1094-B and 1094-C?",
+   "Do insurance companies and government agencies also report who they cover?",
+   "What is the AIR system on IRS.gov used for?"
   ]
  },
  {
@@ -742,6 +1018,14 @@
    "To see if you are eligible, and to find a location near you, visit irs.gov/vita.",
    "So, let us help you with free tax tools.",
    "Just go to IRS.gov to get started."
+  ],
+  "asks": [
+   "I have a tax question, where do I look for answers?",
+   "Where is the help link on the IRS website?",
+   "What free tools does the IRS have to help taxpayers?",
+   "Is there an online tool that answers questions and tells me what income is taxed, plus other free help?",
+   "Where can I start if I'm lost about my taxes, refund or payments?",
+   "Can you tell me the different free ways to get tax help and prepare my return?"
   ]
  },
  {
@@ -772,6 +1056,15 @@
    "Always verify that contact, content and context with the actual government agency on their actual government website.",
    "Taxpayers should report fake IRS, Treasury and tax-related text messages to phishing@irs.gov.",
    "For more information on how to identify the scams and protect yourself, visit irs.gov/phishing."
+  ],
+  "asks": [
+   "I got a text message saying it's from the IRS, is it real?",
+   "What is smishing?",
+   "Should I call the phone number in a text about my taxes?",
+   "Where do I report a fake IRS text?",
+   "Will clicking a link in a tax text put a virus on my phone?",
+   "Does the IRS send text messages asking for my personal information?",
+   "I got a text offering government aid money, can I trust it?"
   ]
  },
  {
@@ -790,6 +1083,14 @@
    "Also, remember that all business and employment taxes should be paid when they are due.",
    "If you're not able to pay in full, you should contact the IRS right away and discuss your options.",
    "You can find more information about this topic at IRS.gov/closingabiz."
+  ],
+  "asks": [
+   "I'm shutting down my business, what tax steps do I need to take?",
+   "Do I still file taxes if my company has stopped operating?",
+   "Which employment tax forms are due when a business with workers closes?",
+   "My business failed and I can't pay all its taxes, what should I do?",
+   "Is there a checklist for closing a company with the IRS?",
+   "When are the last tax returns for a closed business due?"
   ]
  },
  {
@@ -805,6 +1106,13 @@
    "Pay as much as you can by the original due date - usually in April.",
    "Then you can set up a payment plan to pay the rest of the balance you owe along with the interest and penalties.",
    "Remember, visit irs.gov/payments for more info."
+  ],
+  "asks": [
+   "I owe tax but don't have all the money, should I still file?",
+   "Does getting more time to file also give me more time to pay?",
+   "How can paying part now lower my extra charges?",
+   "If I can't pay everything by April, can I pay the rest a little at a time?",
+   "What should I do if my tax bill is more than I have?"
   ]
  },
  {
@@ -828,6 +1136,16 @@
    "However, there are times when the IRS will call or come to a home or business.",
    "Even then, you'll generally first receive several letters from the IRS in the mail.",
    "If you believe you've been contacted by a scammer, visit irs.gov/scams for details on how to turn them in."
+  ],
+  "asks": [
+   "How can I protect myself from tax scams?",
+   "Would the IRS ever ask me to pay right away with a gift card?",
+   "Someone on the phone said I'll be deported if I don't pay taxes, is that the IRS?",
+   "Will the IRS ever come to my house or call me?",
+   "Why do thieves want my identity at tax time?",
+   "Does the IRS contact people through social media?",
+   "How do I turn in a tax scammer?",
+   "How does the IRS usually reach people first?"
   ]
  },
  {
@@ -855,6 +1173,15 @@
    "Go to IRS.gov/paywithcash for instructions.",
    "Finally, if you pay by check or money order, make sure it's payable to the United States Treasury and be sure you mail it to the correct address.",
    "For more information, go to irs.gov/payments."
+  ],
+  "asks": [
+   "What are all the ways I can pay my taxes, including by phone?",
+   "Can I call and pay my taxes with a card over the phone?",
+   "Who do I make my tax check payable to?",
+   "Can my tax preparer set up my payment when they file for me?",
+   "Can I see how much I owe and my past payments online?",
+   "Can I pay taxes with a money order?",
+   "If I use my IRS online account to pay, do I need to sign up and show photo ID, and can I see my history?"
   ]
  },
  {
@@ -877,6 +1204,14 @@
    "The free file software will help you find all the credits and deductions you are due.",
    "Then after you file your tax return you can come back to our website to check on your refund.",
    "The address for that is i-r-s-dot-gov-slash-refunds."
+  ],
+  "asks": [
+   "What is the Interactive Tax Assistant?",
+   "I'm filling out my tax form and have a question, what online tool can ask me questions and give an answer?",
+   "Can I print the answers from the IRS question tool?",
+   "How do I search for a topic in the ITA?",
+   "While on IRS.gov, can I get tax law answers, file for free and then check my refund?",
+   "How does the i-t-a tool work?"
   ]
  },
  {
@@ -892,6 +1227,14 @@
    "If so, you could be eligible for a waiver of the 60-day rule.",
    "And you can even self-certify that you’re eligible by using a model letter found on our web site.",
    "To learn all the details, go to IRS.gov/rollovers, scroll down to the bottom and click “FAQs relating to waivers of the 60-day rollover requirement.”"
+  ],
+  "asks": [
+   "I missed the 60-day deadline to move my retirement money, can it be forgiven?",
+   "The bank made a mistake and my IRA rollover was late, what can I do?",
+   "Can I certify by myself that I qualify for a rollover waiver?",
+   "My retirement check got lost and was never cashed, is there relief from the 60-day rule?",
+   "Is there a sample letter for a late retirement plan rollover?",
+   "My retirement money went into the wrong account by accident, can I still roll it over?"
   ]
  },
  {
@@ -930,6 +1273,16 @@
    "IRS.gov has information about ways to pay your tax, such as applying for a payment plan and what to do if you owe additional taxes.",
    "Remember, if you pay the proposed amount due in full by the date on your notice, you’ll stop the interest and penalties from growing.",
    "For more information, including appeal rights, see publication 5181 or go to IRS.gov and type CP2000 in the search field."
+  ],
+  "asks": [
+   "I got a CP2000 letter, what does it mean?",
+   "Does a CP2000 mean I'm being audited?",
+   "The IRS says their records don't match my tax form, how do I answer?",
+   "How many days do I have to reply to a CP2000?",
+   "Should I send a corrected return for the year on the CP2000 notice?",
+   "I made the same mistake in other years as the one in the proposed changes letter, what should I do?",
+   "I only agree with part of the CP2000 changes, what do I send?",
+   "What happens if I ignore the letter proposing changes to my return?"
   ]
  },
  {
@@ -962,6 +1315,16 @@
    "The Tax Court cannot consider your case if the petition is filed late.",
    "If we don't hear from you or you don't petition the court, we will send you a bill for the additional tax and applicable penalties and interest.",
    "To learn more, go to IRS.gov and search for CP3219A or Publication 5181."
+  ],
+  "asks": [
+   "What is a statutory notice of deficiency?",
+   "I got a CP3219A letter, what do I do?",
+   "How many days do I have to take my case to Tax Court?",
+   "I live outside the United States, how long do I get to file a petition with the court?",
+   "I agree with the CP3219A, what is Form 5564?",
+   "Does sending the IRS more documents give me more time to go to court?",
+   "Where do I file a petition to challenge a tax increase, with the IRS or the court?",
+   "What happens if I never answer the deficiency notice?"
   ]
  },
  {
@@ -978,6 +1341,14 @@
    "We will never call and demand that you pay right away using a specific payment method, such as credit or pre-paid debit cards, gift cards or wire transfers.",
    "If a caller threatens to arrest, sue or deport you, that's not the IRS and is a clear sign the caller is trying to scam you.",
    "If you receive a suspicious IRS-related phone call, we have information about what to do at irs.gov/phishing."
+  ],
+  "asks": [
+   "Someone called my phone saying they're from the IRS and I must pay now, what is this?",
+   "Will the IRS call and ask for a wire transfer or prepaid card?",
+   "A caller threatened to sue me over taxes, is it a scam?",
+   "What should I do after a suspicious phone call about taxes?",
+   "How can I spot a fake IRS phone call?",
+   "Does the IRS usually send a letter before anything else, or call?"
   ]
  },
  {
@@ -1012,6 +1383,17 @@
    "Type in the keyword \"Tax Centers\" in the search field to see the complete list.",
    "So, whether you're self-employed, or starting or maintaining your own business, the Small Business and Self-Employed Tax Center is the place to start.",
    "Visit it at IRS.gov/smallbiz, with a \"z.\"."
+  ],
+  "asks": [
+   "I want to start my own business, where can I learn about the taxes?",
+   "What is the Small Business and Self-Employed Tax Center?",
+   "How do I know if what I do is a business or just a hobby?",
+   "Is there IRS information for my kind of business, like a restaurant, trucking or day care?",
+   "Are there tax workshops for business owners, and can I get a sign language interpreter there?",
+   "Where can I find videos and classes about taxes for people who work for themselves?",
+   "Is there a checklist for starting a business?",
+   "Where can I find Publication 4591 about small business federal tax duties?",
+   "How can I get news about upcoming tax dates for small businesses by signing up?"
   ]
  },
  {
@@ -1032,6 +1414,14 @@
    "When you use the calendar, you can choose to view all the events or modify it according to your business.",
    "The calendar clearly links dates and events to help you avoid confusion and meet your tax deadlines.",
    "To view, download or subscribe, go to irs.gov/taxcalendar."
+  ],
+  "asks": [
+   "How can I keep track of business tax due dates?",
+   "Can the IRS email me a reminder before a deadline?",
+   "Can I add tax dates to the calendar on my phone?",
+   "What is the IRS Tax Calendar?",
+   "Does the downloaded tax calendar update by itself?",
+   "I'm self-employed and keep forgetting when to send deposits, is there a tool?"
   ]
  },
  {
@@ -1057,6 +1447,15 @@
    "Please allow time to process your request.",
    "Go to IRS.gov/vita to learn what services may be available in your area.",
    "Remember, all this information and more is always available at IRS.gov/accessible."
+  ],
+  "asks": [
+   "Does the IRS have tax information in braille or large print?",
+   "I use a screen reader, can I read IRS forms and guides?",
+   "Where can I find IRS videos in sign language and other accessible material?",
+   "I'm blind, where do I get tax help that works with my devices?",
+   "Is there tax information for veterans with disabilities?",
+   "What accessible formats does the IRS website offer?",
+   "Where is the accessibility page for people with disabilities?"
   ]
  },
  {
@@ -1082,6 +1481,15 @@
    "Learn more by going to irs.gov/ita.",
    "And, if you find this video helpful, please share it.",
    "Thank you."
+  ],
+  "asks": [
+   "Do I have to pay tax on my Social Security checks?",
+   "If Social Security is all the money I get, is it taxed?",
+   "I'm single with a pension and Social Security, at what amount does it become taxable?",
+   "We are married filing together, how much can we make before our retirement benefits are taxed?",
+   "How do I quickly estimate if my Social Security counts as income?",
+   "Are Railroad Retirement Tier One benefits taxable?",
+   "I'm retired and also work, will that make my Social Security taxable?"
   ]
  },
  {
@@ -1100,6 +1508,14 @@
    "Finally, when you file, your information is securely transmitted through an IRS approved electronic channel.",
    "So why not make this the year you, too, file electronically?",
    "To learn more, go to irs.gov/efile."
+  ],
+  "asks": [
+   "Should I switch from paper to filing my taxes on the computer this year?",
+   "Do most people send their taxes in electronically?",
+   "How does tax software help catch my mistakes?",
+   "Is it safe to send my tax return over the internet?",
+   "What is it like to e-file, do I just answer questions?",
+   "Will the computer do the math for me if I file online instead of on paper?"
   ]
  },
  {
@@ -1124,6 +1540,15 @@
    "One more thing, the cash value of awards and prizes is usually taxable.",
    "To find out more, check out IRS Publication 525, Taxable and Nontaxable Income.",
    "You can find it at our website at www.IRS.gov."
+  ],
+  "asks": [
+   "I traded painting work for car repair, is that taxed?",
+   "What is bartering and do both people report it?",
+   "I won a contest prize, do I have to put it on my tax form?",
+   "What other income besides wages and tips do I have to report?",
+   "If I swap services instead of paying money, what value do I report?",
+   "Do small gambling winnings like a poker tournament need to be reported no matter the amount?",
+   "What is miscellaneous income?"
   ]
  },
  {
@@ -1148,6 +1573,16 @@
    "Just keep in mind, your amended return can take up to 16 weeks to process.",
    "Finally, if you tried to get your W-2 from your employer, and you still haven't received it by the end of February, you may call the IRS through video relay service and we'll send a letter to your employer.",
    "You can learn more at IRS.gov and download Form 4852 at irs.gov/form4852."
+  ],
+  "asks": [
+   "My job never sent my W-2, what do I do?",
+   "When should my employer give me my W-2?",
+   "Can I file without the paper from my boss that shows my pay and tax?",
+   "What is Form 4852?",
+   "My W-2 came after I filed and the numbers are different, what now?",
+   "I moved and didn't get my wage form, who should I check with?",
+   "Can the IRS contact my employer to get my W-2?",
+   "Can I use my last pay stub to file taxes?"
   ]
  },
  {
@@ -1173,6 +1608,15 @@
    "To learn more about this and other tax law changes, visit irs.gov/taxreform.",
    "And, if you find this video helpful, please share it.",
    "Thank you."
+  ],
+  "asks": [
+   "Can I subtract the interest on my house loan from my income?",
+   "I used a home equity loan to buy a car, can I deduct the interest?",
+   "What is the biggest home loan amount where interest still counts?",
+   "I refinanced my house, can I still deduct all the interest?",
+   "Do I have to itemize to get the mortgage interest deduction?",
+   "How did tax reform change the rules for home loan interest?",
+   "Does interest on a loan for a second home count?"
   ]
  },
  {
@@ -1202,6 +1646,15 @@
    "Again, your payment amount must pay off what you owe in 72 months or less.",
    "And if you want to set up direct debit, have a check handy with your bank routing and account numbers.",
    "To get started, go to irs.gov/opa."
+  ],
+  "asks": [
+   "How do I set up a payment plan online?",
+   "How much can I owe and still apply online to pay monthly?",
+   "How many months do I get to pay off my tax debt?",
+   "Can my business use the online payment agreement?",
+   "Do I have to let the IRS take the monthly payment from my bank, or can I mail a check?",
+   "What do I need ready before applying for an installment plan on the website?",
+   "Will I know right away if my payment plan is approved?"
   ]
  },
  {
@@ -1225,6 +1678,15 @@
    "At irs.gov/payments, you can pay by debit card, credit card or with a digital wallet online.",
    "With this option the payment service provider will charge an additional fee.",
    "If you file your own tax return online, you can schedule a payment through your tax preparation software."
+  ],
+  "asks": [
+   "What are my options for paying federal taxes?",
+   "Can I pay my taxes from my phone with the IRS app?",
+   "Do I need to register to use IRS Direct Pay?",
+   "Is there an extra fee if I pay taxes with a credit card online?",
+   "Can I schedule a tax payment for a future date from my bank with Direct Pay?",
+   "Can I use a digital wallet to pay what I owe?",
+   "Can I make a same-day payment through my online account?"
   ]
  },
  {
@@ -1257,6 +1719,16 @@
    "For more information on audits in general go to irs-dot-gov-slash-audit.",
    "And if you find this video helpful please share it.",
    "Thank you."
+  ],
+  "asks": [
+   "How should I organize the papers I send for a mail audit?",
+   "Should I number the pages of the documents for the IRS examiner?",
+   "What goes on a summary sheet for an audit reply?",
+   "Where do I find the IRS letter number?",
+   "Can I send my audit documents a few at a time or all together?",
+   "What should my receipts show so the IRS will accept them?",
+   "How can I get through a correspondence audit faster?",
+   "The audit letter came with a questionnaire, do I need to fill it out and send it back?"
   ]
  },
  {
@@ -1282,6 +1754,15 @@
    "So, you want the amount you owe to be as small as possible.",
    "Then check out the different payment options we offer, such as an installment agreement or an offer in compromise.",
    "Go to irs.gov/payments for more details."
+  ],
+  "asks": [
+   "I'm putting off filing because I can't afford to pay, is that a good idea?",
+   "How do I avoid the penalty for filing late if I have no money?",
+   "What is an offer in compromise and where can I learn about options when I can't pay all at once?",
+   "What happens to the part of my tax I don't pay by April?",
+   "If I get an extension until October, do I still owe interest on unpaid tax?",
+   "I'm broke and have a tax bill, can the IRS help me?",
+   "What is the failure-to-file penalty and how can I avoid it?"
   ]
  },
  {
@@ -1309,6 +1790,15 @@
    "And the only way to get your refund is by filing a tax return.",
    "So, make sure you file your tax return by the deadline to claim your money.",
    "To learn more, go to IRS.gov."
+  ],
+  "asks": [
+   "I'm a student with a summer job, do I have to pay taxes?",
+   "I started a part-time job, what form do I fill out for my boss?",
+   "I have two jobs, how do I make sure enough tax is taken out?",
+   "Do I give my W-4 to my employer or to the IRS?",
+   "My seasonal job took tax from my pay, can I get that money back?",
+   "I earn extra cash as an independent contractor for a short time, are the tax rules different from an employee?",
+   "Do teenagers working for the holidays need to file a tax return?"
   ]
  },
  {
@@ -1335,6 +1825,16 @@
    "It's confirmation of your payment.",
    "It usually takes two business days for your payment to post to your account.",
    "Go to IRS.gov/paywithcash for detailed instructions and frequently asked questions."
+  ],
+  "asks": [
+   "Can I pay my taxes in cash?",
+   "What are the steps to pay the IRS with money at a store?",
+   "How early before the deadline should I start a cash payment?",
+   "How long is the payment code good for?",
+   "Why did I get an email from Pay Near Me?",
+   "Do I need to keep the receipt from the store after paying taxes?",
+   "How long until my cash payment shows on my tax account?",
+   "How long does it take to verify my information before I can pay at a shop?"
   ]
  },
  {
@@ -1355,6 +1855,15 @@
    "Remembering to report these life changes in circumstances to the Marketplace as they happen will help you avoid getting a smaller refund than you expect when you file your tax return or even owing money that you did not expect to owe.",
    "For more information about this and other health care tax provisions, visit IRS.gov/aca.",
    "For information about health care coverage and the Marketplace, visit HealthCare.gov"
+  ],
+  "asks": [
+   "I get help paying my Marketplace health insurance and my income went up, who do I tell?",
+   "I had a baby and have Marketplace insurance, do I need to report it?",
+   "What happens if I get too much advance premium tax credit?",
+   "Why is my refund smaller after getting help with health insurance costs?",
+   "What life changes should I report to the Health Insurance Marketplace?",
+   "Where does the advance payment of the premium tax credit go?",
+   "Could I owe money at tax time because my family size changed and I didn't update my health plan?"
   ]
  },
  {
@@ -1373,6 +1882,14 @@
    "Now if you own a business, make sure you create a plan for resuming your operations after a disaster.",
    "Finally, the IRS has disaster loss workbooks for both individual taxpayers and businesses to help you create a record of what you own before disaster strikes.",
    "For more information, check out this page, IRS.gov/disaster."
+  ],
+  "asks": [
+   "How can I protect my tax papers from a hurricane or flood?",
+   "Should I scan my W-2s and old returns?",
+   "What can I do before a disaster to keep my money records safe?",
+   "Is there a workbook to list what I own in case a tornado destroys it?",
+   "How should a business get ready for a disaster?",
+   "Where should I keep copies of important tax documents?"
   ]
  },
  {
@@ -1390,6 +1907,14 @@
    "Finally, prevent thieves from filing a tax return with your Social Security number by getting an Identity Protection PIN at irs.gov/ippin.",
    "Help us to protect your identity.",
    "Learn more at irs.gov/taxessecuritytogether."
+  ],
+  "asks": [
+   "How can I stop someone from filing taxes with my Social Security number?",
+   "What is an Identity Protection PIN and where do I get it?",
+   "How do I keep my phone and computer safe so my tax information isn't stolen?",
+   "An email from my bank asks for my password, should I be careful?",
+   "How can I protect my identity and data online?",
+   "Who are the Security Summit partners warning me about?"
   ]
  },
  {
@@ -1413,6 +1938,15 @@
    "Also, always check which tax year the letter is about since it may not be for your most recent employment tax return.",
    "If you have any questions, just call the phone number in your letter.",
    "For more information, go to IRS.gov/employmenttax."
+  ],
+  "asks": [
+   "I got a letter about Form 944, why?",
+   "Can I switch between filing Form 944 and Form 941 whenever I want?",
+   "Why don't my federal tax deposits match after changing employment tax forms?",
+   "How do I answer an IRS question about my yearly employment tax return?",
+   "I think my business sent the wrong employment tax form, will the IRS write me?",
+   "Which tax year is my employment tax letter about?",
+   "Who do I call about a letter on my employer's annual tax return?"
   ]
  },
  {
@@ -1444,6 +1978,15 @@
    "It's your money, but you have to file a tax return to claim it and you only have three years.",
    "So, get started.",
    "To learn more, go to IRS.gov/unclaimedrefunds."
+  ],
+  "asks": [
+   "I didn't file a few years ago, can I still get my money back?",
+   "How long do I have before I lose a refund I never asked for?",
+   "What happens to refund money nobody collects?",
+   "I made very little and don't have to file, should I file anyway?",
+   "Where can I get tax forms for past years?",
+   "Can volunteers help me file old tax returns?",
+   "Is the government holding money for me if tax was taken from my pay and I never filed?"
   ]
  },
  {
@@ -1468,6 +2011,14 @@
    "And that affects how much you can deduct from your taxes, which expenses you can claim, and how you report them.",
    "IRS Publication 527 has information on renting vacation homes, including a worksheet and examples.",
    "You can find it by going to irs.gov/homerental."
+  ],
+  "asks": [
+   "I rent out my vacation house sometimes, do I have to report the money?",
+   "If I rent my cabin for only two weeks a year, is it tax-free?",
+   "What form do I use to report vacation home rent?",
+   "How does using my beach house myself affect what rental costs I can subtract?",
+   "I rented my second home for more than 15 days, is that income taxed?",
+   "Where can I find a worksheet about renting a vacation home?"
   ]
  },
  {
@@ -1494,6 +2045,15 @@
    "If you owe taxes, you can electronically file early and schedule an automatic payment from your bank account on any day up to and including the filing deadline.",
    "You can also schedule an electronic payment using IRS Direct Pay.",
    "For more information, head over to irs.gov/efile."
+  ],
+  "asks": [
+   "What are the reasons to file taxes electronically?",
+   "How fast do I get my money if I e-file with direct deposit?",
+   "If I send my return early online, can I schedule the payment for later?",
+   "Can I e-file from my phone or tablet?",
+   "Is e-filing protected with encryption against identity theft?",
+   "Why is e-file better than mailing a paper return?",
+   "Can my tax preparer file electronically for me?"
   ]
  },
  {
@@ -1523,6 +2083,16 @@
    "If you're a tax-exempt employer, you'll claim the credit on Form 990-T And for tax-exempt employers, the credit is refundable.",
    "That means you can get it even if you owe no tax.",
    "For more information, go to IRS.gov/aca."
+  ],
+  "asks": [
+   "I have fewer than 25 employees and pay for their health insurance, is there a credit?",
+   "How much of employee premiums must I pay to get the small business health care credit?",
+   "How many years in a row can I take the small business health insurance credit?",
+   "What form do I use to claim the small employer health care credit?",
+   "Can a tax-exempt group get the health insurance credit if it owes no tax?",
+   "Do two half-time workers count as one for the small business credit?",
+   "Do I have to buy insurance through the SHOP Marketplace to get the credit?",
+   "Can I also subtract the rest of the premiums as a business expense?"
   ]
  },
  {
@@ -1541,6 +2111,15 @@
    "So, for example, if you have three children under the age of 6, for tax year 2021, you may be eligible for the Earned Income Tax Credit, the Child Tax Credit, and the Child and Dependent Care Credit, Giving you a possible tax benefit totaling more than $25,000.00.",
    "Volunteer Income Tax Assistance – also knowns as VITA programs – in your community can help you file a return to claim these credits.",
    "For more information, check out IRS.gov, and search for terms like EITC, Child Tax Credit, Child and Dependent Care Credit and VITA."
+  ],
+  "asks": [
+   "What tax credits can help families raising children?",
+   "Can I get credits for my kids even if I don't have to file taxes?",
+   "Can I get the Child Tax Credit if I had no income in 2021?",
+   "I have three little kids, how much money could I get from tax credits for 2021?",
+   "How many children can count for the Earned Income Tax Credit?",
+   "Do older children count for the Child Tax Credit in 2021?",
+   "Where can parents get help filing to get these family credits?"
   ]
  },
  {
@@ -1558,6 +2137,14 @@
    "TEOS helps you find organizations that can receive tax-deductible contributions, organizations whose tax-exempt status was revoked, IRS letters granting exemptions issued since 2014, Form 990-series returns that groups filed with us in January 2018 or later, and organizations that have filed a Form 990-N, the e-Postcard used by most small tax-exempt organizations.",
    "So, get familiar with TEOS.",
    "Go to irs.gov/teos."
+  ],
+  "asks": [
+   "How can I check if a charity can take donations I can subtract on my taxes?",
+   "Where can I look up whether a group lost its tax-exempt status?",
+   "Can I see a nonprofit's Form 990 online?",
+   "What is the Tax Exempt Organization Search?",
+   "How do I find the IRS letter that approved a charity?",
+   "Can I look up information about charities on my phone?"
   ]
  },
  {
@@ -1591,6 +2178,15 @@
    "Like most things in taxes, special rules apply for all these filing statuses.",
    "The best way to determine yours is to use the Interactive Tax Assistant.",
    "Go to IRS.gov and type \"Filing Status\" in the search box – Then click on \"What is my Filing Status?\" It will walk you through all the rules."
+  ],
+  "asks": [
+   "Which filing status should I choose?",
+   "What are the five filing statuses?",
+   "I'm not married but pay most of the home costs for my child, what status am I?",
+   "My husband or wife died last year and I have a child, how do I file?",
+   "I'm legally separated at the end of the year, am I single for taxes?",
+   "Which date decides if I count as married or single?",
+   "What is head of household?"
   ]
  },
  {
@@ -1623,6 +2219,16 @@
    "And chances are, you can use tax software online, at no cost, by visiting irs.gov/freefile.",
    "Or, you may be able to electronically file for free through our Volunteer Income Tax Assistance or Tax Counseling for the Elderly programs.",
    "To see all your e-filing options and to get started, go to irs.gov/efile."
+  ],
+  "asks": [
+   "What are common mistakes people make on tax returns?",
+   "Do both spouses have to sign a joint return?",
+   "Can a mistake on my tax form delay my money?",
+   "I forgot to sign my paper return, what will happen?",
+   "How should names and Social Security numbers be written for my dependents to avoid errors?",
+   "How can I avoid errors when doing my taxes?",
+   "Which credits and subtractions do people often get wrong?",
+   "What should I double check before mailing my tax form?"
   ]
  },
  {
@@ -1652,6 +2258,15 @@
    "Ask for credit or debit card numbers through VRS.",
    "To learn more about the latest tax phone scams and how to protect yourself, go to our website, IRS.gov, and type \"scam\" in the search field.",
    "Also visit www.youtube.com/irsvideosasl."
+  ],
+  "asks": [
+   "Someone called me on videophone saying they are the IRS, can I trust it?",
+   "Do video relay interpreters check if a caller is real?",
+   "Are scammers targeting deaf people with tax calls?",
+   "Would the real IRS ask for my card number through VRS?",
+   "The caller on relay said police will arrest me if I don't pay, what is that?",
+   "Does the real IRS let me question or appeal what they say I owe?",
+   "Should I give personal information to a stranger who calls through video relay?"
   ]
  },
  {
@@ -1680,6 +2295,17 @@
    "You can use the Interactive Tax Assistant tool at the IRS website to learn whether you have specific types of income that are taxable.",
    "Just go to IRS.gov/ita to get started.",
    "Or, download Publication 525, Taxable and Nontaxable Income, at IRS.gov to learn more."
+  ],
+  "asks": [
+   "Which kinds of money are taxed and which are not?",
+   "Is child support taxable?",
+   "Do I pay tax on money I inherited?",
+   "Are alimony payments I receive taxed?",
+   "I won money in a lawsuit for getting hurt, is it taxable?",
+   "Is money I take out of a Roth IRA taxed the same as a traditional IRA?",
+   "Are welfare benefits counted as income?",
+   "If someone gives me a gift, do I owe tax on it?",
+   "Is there a penalty for taking retirement money out early?"
   ]
  },
  {
@@ -1708,7 +2334,16 @@
    "For more terms you may encounter when interpreting, check out the other two videos in this series.",
    "To view the other tax topics videos in ASL, please visit youtube/irsvideosasl.",
    "And for more information, visit IRS.gov"
-  ]
+  ],
+  "asks": [
+   "How should an interpreter sign \"claim\" in ASL?",
+   "What does \"dependent\" mean on a tax form?",
+   "Should I use the sign for child when interpreting \"dependent\"?",
+   "Can a parent or a college-age adult child be someone I support on my taxes?",
+   "What does it mean to claim something on my taxes?",
+   "I'm interpreting at a tax site, how do I explain the words for people I support and putting them on paper?"
+  ],
+  "audience": "interpreters"
  },
  {
   "id": "ioB0JcapkYA",
@@ -1732,7 +2367,16 @@
    "Instead of mailing a check, it's sent directly to the taxpayer's bank account.",
    "To view the other tax topics videos in ASL, please visit youtube/irsvideosasl.",
    "And for more information, visit IRS.gov"
-  ]
+  ],
+  "asks": [
+   "How should an interpreter sign \"deduct\" in ASL?",
+   "What is a clear way to sign \"refund\" to a deaf taxpayer?",
+   "What does deduct mean in taxes?",
+   "What does the word refund mean?",
+   "What does the term direct deposit mean when interpreting for a deaf client?",
+   "Is it better to fingerspell refund or explain it in signs?"
+  ],
+  "audience": "interpreters"
  },
  {
   "id": "AdL4JYc8laU",
@@ -1764,7 +2408,17 @@
    "For more terms you may encounter when interpreting, check out the other two videos in this series.",
    "To view the other tax topics videos in ASL, please visit youtube.com/irsvideosasl.",
    "And for more information, visit IRS.gov."
-  ]
+  ],
+  "asks": [
+   "What does permanently and totally disabled mean for taxes?",
+   "I'm deaf, do I automatically count as totally disabled for tax credits?",
+   "Does a doctor have to certify my disability, and for how long must it last?",
+   "What is substantial gainful activity?",
+   "If I can work part-time for minimum wage, can I still be called totally disabled?",
+   "Should an interpreter answer a deaf person's tax question or pass it to the preparer?",
+   "What are the two requirements to qualify as disabled for these tax breaks?"
+  ],
+  "audience": "interpreters"
  },
  {
   "id": "LstwbSg2eaY",
@@ -1794,6 +2448,16 @@
    "This applies to the entire refund, even the portion not associated with these credits.",
    "Otherwise, you can usually expect the IRS to issue your refund in less than 21 days.",
    "For more information, go to IRS.gov/refunds."
+  ],
+  "asks": [
+   "How soon can I start checking on my refund if I mailed a paper return?",
+   "What information do I need to use Where's My Refund?",
+   "What are the three steps my refund goes through?",
+   "How often is the refund tracker updated?",
+   "When can an IRS worker look into my late refund?",
+   "I sent my taxes by mail six weeks ago and have no money yet, can I call?",
+   "What things can slow down the money the government owes me?",
+   "Will the IRS tell me if it needs more information to process my return?"
   ]
  },
  {
@@ -1815,6 +2479,15 @@
    "You might be wondering if you should call us to find out your refund status.",
    "No, unless Where's My Refund tells you to call us.",
    "To keep tabs on the status of your refund, check out irs.gov/refund."
+  ],
+  "asks": [
+   "Where's my money from the government after I e-filed?",
+   "Can I check my refund status on my smartphone app?",
+   "Can I count on getting my refund by a certain day?",
+   "Should I phone the IRS to ask where my refund is?",
+   "Why is my whole refund held until February because of the child or earned income credit?",
+   "After the IRS sends my refund, why might it still take time to show up in my bank?",
+   "How do I track my tax refund online?"
   ]
  },
  {
@@ -1842,6 +2515,15 @@
    "And what forms do you need to file?",
    "Know the tax rules, so you’re ready come tax time.",
    "Learn more at irs.gov/sharingeconomy."
+  ],
+  "asks": [
+   "I rent a spare room through an app, do I pay tax on that?",
+   "What is the sharing or gig economy for tax purposes?",
+   "I give rides with my own car for extra money, what tax issues should I think about?",
+   "Can I subtract business costs from money I make through online platforms?",
+   "I find short jobs through a phone app, am I an employee or a contractor and where can I learn?",
+   "I make websites for local businesses as a side gig, is that income taxable?",
+   "Where is the Sharing Economy Tax Center?"
   ]
  }
 ]

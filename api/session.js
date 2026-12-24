@@ -1,5 +1,7 @@
 // Opens one signing session. The API key stays here; the page only gets a secret that works once, for a minute.
 
+import { DRAFT, MODEL } from "../src/model.js";
+
 const LIMIT = 12;             // sessions per visitor
 const WINDOW = 60 * 60_000;   // per hour
 const visits = new Map();
@@ -15,8 +17,8 @@ export function allowed(who, now = Date.now()) {
 export const SESSION = {
   modalities: ["slr"],
   slr: {
-    model: "iris.5.glance",
-    interim: { model: "iris.5.glimpse" },
+    model: MODEL,
+    interim: { model: DRAFT },
     sign_activity_detection: { enabled: true, autotrigger: true },
   },
 };
