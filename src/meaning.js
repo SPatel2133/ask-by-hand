@@ -34,6 +34,7 @@ export function createMeaning(vocabulary) {
     const out = [];
     const plain = text.normalize("NFD").replace(/\p{Mn}/gu, "").toLowerCase();
     for (const word of plain.match(/[\p{L}\p{N}]+|[^\s\p{L}\p{N}]/gu) ?? []) {
+      if (word.length > 100) continue; // the original model skips these too, and splitting one would take minutes
       const found = [];
       for (let start = 0; start < word.length;) {
         let end = word.length;

@@ -64,3 +64,10 @@ test("a damaged part is refused instead of quietly changing the order", () => {
   const meaning = createMeaning(["refund"]);
   assert.throws(() => meaning.vector("refund"), /before its part/);
 });
+
+test("a word of more than 100 letters is skipped, as the original model does, so it can't freeze the page", () => {
+  const meaning = createMeaning(["a", "##a"]);
+  assert.equal(meaning.pieces("a".repeat(100)).length, 100);
+  assert.deepEqual(meaning.pieces("a".repeat(101)), []);
+  assert.deepEqual(meaning.pieces(`a ${"a".repeat(5000)} a`), [0, 0]);
+});
