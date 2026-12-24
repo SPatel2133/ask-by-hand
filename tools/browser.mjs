@@ -8,6 +8,8 @@ import { fileURLToPath } from "node:url";
 const root = fileURLToPath(new URL("..", import.meta.url));
 const CHROME = [process.env.CHROME, "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"].find((p) => p && existsSync(p));
 
+export const hasChrome = Boolean(CHROME);
+
 const until = (stream, pattern) => new Promise((done, fail) => {
   let all = "";
   stream.on("data", (d) => { all += d; const m = pattern.exec(all); if (m) done(m); });
