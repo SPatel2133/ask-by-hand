@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { loadSearch, videos } from "../tools/load.mjs";
-import { passages, words } from "../src/search.js";
+import { readFileSync } from "node:fs";
+import { heard, loadSearch, questions, read, videos } from "../tools/load.mjs";
+import { createMeaning } from "../src/meaning.js";
+import { plain } from "../src/plain.js";
+import { createSearch, passages, words } from "../src/search.js";
 
 const search = loadSearch();
 
@@ -38,3 +41,26 @@ test("times stay inside the video and only move forward", () => {
 });
 
 test("form names survive as one word", () => assert.deepEqual(words("My W-2 and 1040-X"), ["w-2", "1040-x"]));
+
+test("loading only the parts a question needs gives exactly the same order and scores", () => {
+  const part = (name) => { const b = readFileSync(new URL(`../data/words/${name}.bin`, import.meta.url)); return b.buffer.slice(b.byteOffset, b.byteOffset + b.length); };
+  const pieces = readFileSync(new URL("../data/words/pieces.txt", import.meta.url), "utf8").split("\n");
+  const said = [...questions, ...read("fresh_labels.json").items].map((x) => x.question).filter((_, i) => i % 6 === 0)
+    .concat(Object.values(heard("fresh-iris.5.gaze")).map((x) => x.heard), "zebra xylophone 🤟 née Zoë", "W-2");
+  let fetched = 0;
+  for (const text of said) {
+    const meaning = createMeaning(pieces); // a new visitor every time
+    meaning.add(part("own"));
+    const need = meaning.missing(words(plain(text)));
+    fetched += need.length;
+    need.map(part).forEach(meaning.add);
+    assert.deepEqual(createSearch(videos, meaning)(text).results.map((r) => [r.video.id, r.score]), search(text).results.map((r) => [r.video.id, r.score]), text);
+  }
+  assert.ok(fetched > 0 && fetched / said.length < 4, `${(fetched / said.length).toFixed(1)} extra parts for each question`);
+});
+
+test("a damaged part is refused instead of quietly changing the order", () => {
+  assert.throws(() => createMeaning(["a", "b"]).add(new ArrayBuffer(10)));
+  const meaning = createMeaning(["refund"]);
+  assert.throws(() => meaning.vector("refund"), /before its part/);
+});

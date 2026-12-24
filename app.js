@@ -1,6 +1,7 @@
 import { listen } from "./src/listen.js";
 import { createMeaning } from "./src/meaning.js";
-import { createSearch } from "./src/search.js";
+import { plain } from "./src/plain.js";
+import { createSearch, words } from "./src/search.js";
 
 const $ = (id) => document.getElementById(id);
 const make = (tag, props = {}, ...children) => { const e = Object.assign(document.createElement(tag), props); e.append(...children); return e; };
@@ -92,17 +93,18 @@ $("player").onclick = (e) => { if (e.target === $("player")) $("player").close()
 /* ---------- signing ---------- */
 
 // Only fetched once someone wants to sign. Browsing needs none of it.
+const part = (name) => fetch(`data/words/${name}.bin`).then((r) => { if (!r.ok) throw new Error("word table"); return r.arrayBuffer(); });
 let searching = null;
-const search = () => searching ??= Promise.all([
-  every,
-  fetch("data/words.txt").then((r) => r.text()),
-  fetch("data/words.bin").then((r) => r.arrayBuffer()),
-]).then(([all, pieces, table]) => {
+const search = () => searching ??= Promise.all([every, fetch("data/words/pieces.txt").then((r) => r.text()), part("own")]).then(([all, pieces, own]) => {
+  const meaning = createMeaning(pieces.split("\n"));
+  meaning.add(own);
   // Videos that are gone still take part in the ranking and are dropped after it, so the order is the one that was tested.
-  const find = createSearch(all, createMeaning(pieces.split("\n"), table));
-  return (text) => find(text).results.filter((r) => !r.video.gone);
-})
-  .catch((e) => { searching = null; throw e; });
+  const find = createSearch(all, meaning);
+  return async (text) => {
+    for (const buffer of await Promise.all(meaning.missing(words(plain(text))).map(part))) meaning.add(buffer);
+    return find(text).results.filter((r) => !r.video.gone);
+  };
+}).catch((e) => { searching = null; throw e; });
 
 const say = (text) => { $("status").textContent = text; };
 const PROBLEMS = {
@@ -169,7 +171,7 @@ async function arrange(text) {
   if (!text) return problem("empty");
   say("Finding the closest videos…");
   let results;
-  try { results = (await search())(text); } catch { return problem("search"); }
+  try { results = await (await search())(text); } catch { return problem("search"); }
   $("text").textContent = text;
   $("read").hidden = false;
   close();

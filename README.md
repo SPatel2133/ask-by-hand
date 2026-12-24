@@ -77,8 +77,8 @@ camera ──WebRTC──▶ Sign-Speak IRIS 5 ──text──▶ ranking in yo
   stay free. `iris.5.gaze` gives the final text and `iris.5.glimpse` drafts it while you sign.
 - **[api/session.js](api/session.js)** keeps the API key on the server. The page gets a secret that works once, for a minute.
 - **[src/search.js](src/search.js)** compares your question with each video's official script, its title and a list of
-  questions it answers. Close words count too, through an 8 MB table of word meanings. It runs in the browser, with no
-  libraries and no second AI service.
+  questions it answers. Close words count too, through a table of word meanings that loads in small parts, only as a
+  question needs them. It runs in the browser, with no libraries and no second AI service.
 - **[src/plain.js](src/plain.js)** knows plain ways to sign tax words. It starts from the IRS's own advice to interpreters:
   sign "refund" as "get money back from the government".
 
