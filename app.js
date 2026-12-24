@@ -51,7 +51,8 @@ function tile(video) {
   return button;
 }
 
-const videos = fetch("data/videos.json").then((r) => r.json()).then((all) => all.filter((v) => v.topic && !v.gone));
+const every = fetch("data/videos.json").then((r) => r.json());
+const videos = every.then((all) => all.filter((v) => v.topic && !v.gone));
 
 async function byTopic() {
   const list = await videos;
@@ -93,10 +94,14 @@ $("player").onclick = (e) => { if (e.target === $("player")) $("player").close()
 // Only fetched once someone wants to sign. Browsing needs none of it.
 let searching = null;
 const search = () => searching ??= Promise.all([
-  videos,
+  every,
   fetch("data/words.txt").then((r) => r.text()),
   fetch("data/words.bin").then((r) => r.arrayBuffer()),
-]).then(([list, pieces, table]) => createSearch(list, createMeaning(pieces.split("\n"), table)))
+]).then(([all, pieces, table]) => {
+  // Videos that are gone still take part in the ranking and are dropped after it, so the order is the one that was tested.
+  const find = createSearch(all, createMeaning(pieces.split("\n"), table));
+  return (text) => find(text).results.filter((r) => !r.video.gone);
+})
   .catch((e) => { searching = null; throw e; });
 
 const say = (text) => { $("status").textContent = text; };
@@ -164,7 +169,7 @@ async function arrange(text) {
   if (!text) return problem("empty");
   say("Finding the closest videos…");
   let results;
-  try { ({ results } = (await search())(text)); } catch { return problem("search"); }
+  try { results = (await search())(text); } catch { return problem("search"); }
   $("text").textContent = text;
   $("read").hidden = false;
   close();
