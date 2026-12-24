@@ -1,0 +1,805 @@
+{
+ "source": "https://www.irs.gov/faqs, read 2026-12-24",
+ "how": "Order shuffled with seed 20261224. Labelled from the video scripts alone, before any search code existed. \"video\": a script directly answers the question. \"unclear\": it only touches on it, so it is left out of the score.",
+ "items": [
+  {
+   "n": 0,
+   "question": "I own stock that became worthless last year. Is this a bad debt? How do I report my loss?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 1,
+   "question": "I received dividends from my credit union. How do I report this income?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 2,
+   "question": "How do I know if I have to make quarterly individual estimated tax payments?",
+   "answer": "video",
+   "videos": [
+    "lcCWObnwMJI"
+   ]
+  },
+  {
+   "n": 3,
+   "question": "Can I receive a tax refund if I am currently making payments under an installment agreement or payment plan for another federal tax period?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 4,
+   "question": "Are there conditions that could change the amount of my refund?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 5,
+   "question": "How do I figure the cost basis when the shares I'm selling were purchased at various times and at different prices?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 6,
+   "question": "Is child support considered earned income when calculating the earned income credit?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 7,
+   "question": "How do partnerships file and pay quarterly estimated tax payments?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 8,
+   "question": "Does the IRS have information that addresses individual retirement arrangements (IRAs)?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 9,
+   "question": "How can I ensure my refund is deposited as I designate?",
+   "answer": "video",
+   "videos": [
+    "13D9CrREenc"
+   ]
+  },
+  {
+   "n": 10,
+   "question": "I am renting a house to my son and daughter-in-law. Can I claim rental expenses?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 11,
+   "question": "What software is endorsed or approved by the IRS for IRS e-file?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 12,
+   "question": "How do you distinguish between a business and a hobby?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 13,
+   "question": "I use my home for business. Can I deduct the expenses?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 14,
+   "question": "What is meant by \"no tax liability\" in the exceptions to the estimated tax penalty?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 15,
+   "question": "I am adopting a child and don't yet have a Social Security number for the child. How may I claim the child as my dependent?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 16,
+   "question": "Is interest paid on a home equity loan or a home equity line of credit (HELOC) deductible?",
+   "answer": "video",
+   "videos": [
+    "QF4TY7JVfbM"
+   ]
+  },
+  {
+   "n": 17,
+   "question": "My housemate and I are the legal owners of our house. We have a mortgage, secured by our house, on which we are jointly and severally liable. The house is our principal residence. We each pay one-half of the mortgage, including principal, interest, and real property taxes, from our joint account in which we have an equal interest. I receive a Form 1098, Mortgage Interest Statement, each year. The Form 1098 shows my name and Social Security number, along with the total amount of mortgage interest and real property taxes paid during the calendar year. How do my housemate and I reflect our respective payments of mortgage interest and real property taxes during the calendar year on Schedule A of our separate Forms 1040?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 18,
+   "question": "What expenses qualify for an education credit?",
+   "answer": "video",
+   "videos": [
+    "wlSmZ-cTIFI"
+   ]
+  },
+  {
+   "n": 19,
+   "question": "When are quarterly estimated tax payments due?",
+   "answer": "video",
+   "videos": [
+    "lcCWObnwMJI",
+    "JRTW5gXnyg8"
+   ]
+  },
+  {
+   "n": 20,
+   "question": "If I anticipate a sizable capital gain on the sale of an investment during the year, do I need to make a quarterly estimated tax payment during the tax year?",
+   "answer": "video",
+   "videos": [
+    "lcCWObnwMJI"
+   ]
+  },
+  {
+   "n": 21,
+   "question": "Can we move into our rental property, live there as our main home for two years, and sell it without having to pay capital gains tax?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 22,
+   "question": "My spouse and I both work and are eligible for the child and dependent care credit. May I include my 5-year-old son's private kindergarten tuition as a qualified expense on Form 2441, Child and Dependent Care Expenses?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 23,
+   "question": "How can I check the status of my amended return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 24,
+   "question": "My spouse and I are filing separate returns. How do we split our itemized deductions?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 25,
+   "question": "Are business gifts deductible?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 26,
+   "question": "What is a split refund?",
+   "answer": "video",
+   "videos": [
+    "13D9CrREenc"
+   ]
+  },
+  {
+   "n": 27,
+   "question": "Should I include the amount in box 10, Dependent Care Benefits, of my Form W-2 when calculating my income?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 28,
+   "question": "I received Social Security benefits this year that were back benefits for prior years. Do I amend my returns for those prior years? Are the back benefits paid in this year for past years taxable this year?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 29,
+   "question": "I have a small business. Am I required to file Forms W-2 electronically?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 30,
+   "question": "Are there any special provisions related to estimated tax payments for income from farming and fishing?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 31,
+   "question": "I received a 1099-DIV showing a capital gain. Why do I have to report capital gains from my mutual funds if I never sold any shares of that mutual fund?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 32,
+   "question": "I sold stock I received over several years through a dividend reinvestment plan. How do I compute the basis for this stock?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 33,
+   "question": "My university required incoming freshmen to come to school with their own computer. Am I allowed a deduction for the cost of the computer in computing my tax liability if I pay for the computer in the year that I enroll?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 34,
+   "question": "Does the IRS have information that addresses U.S. resident aliens and citizens living abroad?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 35,
+   "question": "Are all ministers treated as self-employed for Social Security purposes?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 36,
+   "question": "Can I change my bank account information after I filed my tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 37,
+   "question": "I'm thinking of paying a family member to babysit for my two-year old child while I work. May I claim this cost as a childcare expense even though my family member isn't a registered daycare provider? Who's responsible for paying employment taxes on the money I pay for this care?",
+   "answer": "video",
+   "videos": [
+    "TxgNzyfxCzI"
+   ]
+  },
+  {
+   "n": 38,
+   "question": "What form(s) do we need to fill out to report the sale of rental property?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 39,
+   "question": "I lost my refund check. How do I get a new one?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 40,
+   "question": "I heard there's a credit for hiring certain groups of workers, such as veterans or ex-felons. Is that the same thing as the work opportunity tax credit?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 41,
+   "question": "We're about to hire employees and need to know how much federal income tax to withhold and where to send this money along with other employment taxes?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 42,
+   "question": "I received an incorrect Form W-2. My former employer won’t issue me a corrected Form W-2. What should I do?",
+   "answer": "video",
+   "videos": [
+    "p2bQ1zNGo0A"
+   ]
+  },
+  {
+   "n": 43,
+   "question": "How do I report the sale of my second residence?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 44,
+   "question": "My spouse and I will be filing an original joint Form 1040 series tax return. Can we file our return electronically?",
+   "answer": "video",
+   "videos": [
+    "PNEp-vwPW8I",
+    "bVfRAUYKusg",
+    "P3uqyCO0P_8"
+   ]
+  },
+  {
+   "n": 45,
+   "question": "If I file my Form 1040 or 1040-SR electronically, what do I do with my Forms W-2?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 46,
+   "question": "My babysitter refused to provide me with her Social Security number. May I still claim the amount I paid her for childcare while I worked? If so, how do I claim these childcare expenses on my tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 47,
+   "question": "How do you determine if a worker is an employee or an independent contractor?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 48,
+   "question": "My spouse and I have provided a home for my niece and her son for the past seven months. They had no income and we provided all of their support during the year. Can I claim both my niece and her son as dependents?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 49,
+   "question": "I received a Form 1099-G reporting the state tax refund I received during the year. Do I have to include this as income on my federal tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 50,
+   "question": "To claim my child as my qualifying child for the earned income credit, must I be entitled to also claim that child as a dependent?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 51,
+   "question": "Is an S corporation required to pay quarterly estimated tax?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 52,
+   "question": "May a noncustodial parent claim the child tax credit for his or her child?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 53,
+   "question": "If the parents of a year-old child never married but live together with the child for the tax year, and both contribute to the cost of maintaining the household for the child and themselves, may they both file as head of household?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 54,
+   "question": "Can a married couple operate a business as a sole proprietorship or do they need to be a partnership?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 55,
+   "question": "I must start receiving distributions from my traditional (Non-Roth) IRA & 401(k) accounts. How do I determine the amount I must withdraw each year to avoid a penalty?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 56,
+   "question": "Is the loss on the sale of my home deductible?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 57,
+   "question": "We have incurred costs for substantial work on our residential rental property. We replaced the entire roof with all new materials, replaced all the gutters, replaced all the windows and doors, and replaced the furnace. As a result of these replacements, we painted the property’s exteriors. What are the IRS rules concerning capitalization and depreciation?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 58,
+   "question": "May I claim my job-related education expenses as an itemized deduction or an education credit on my tax return?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 59,
+   "question": "I just started a small business and want to know if I must pay my income taxes quarterly or at the end of the year?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 60,
+   "question": "If I must deduct points over the life of my mortgage, and I have a 30-year mortgage, should I divide the points paid by 30 and enter that amount on Schedule A of Form 1040?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 61,
+   "question": "May my employer provide me my Form W-2 electronically?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 62,
+   "question": "What's the difference between a Form W-2 and a Form 1099-MISC or Form 1099-NEC?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 63,
+   "question": "Is there an age limit on claiming my child as a dependent?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 64,
+   "question": "I'm a minister and receive a salary plus a housing allowance. Is the housing allowance considered income and where do I report it?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 65,
+   "question": "I have a home office. Can I deduct expenses like mortgage, utilities, etc., but not deduct depreciation so that when I sell this house the basis won't be affected?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 66,
+   "question": "How can I collect child support from the noncustodial parent?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 67,
+   "question": "May I claim the child tax credit/additional child tax credit or the credit for other dependents as well as the child and dependent care credit?",
+   "answer": "video",
+   "videos": [
+    "4bQuygyHrXM"
+   ]
+  },
+  {
+   "n": 68,
+   "question": "I received a Form 1099-NEC instead of a Form W-2. I'm not self-employed and don't have a business. How do I report this income?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 69,
+   "question": "Can I get a transcript or copy of Form W-2, Wage and Tax Statement, from the IRS?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 70,
+   "question": "How can I recognize an abusive tax avoidance transaction?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 71,
+   "question": "Why does my Form W-2 report a benefit of $5,000 in box 10 when my employer set aside $5,000 in wages for dependent care expenses under a dependent care assistance program?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 72,
+   "question": "My spouse and I are filing as married filing separately. We both contributed to the support of our son. Can we both claim him as a dependent on our separate returns?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 73,
+   "question": "Can I file an amended Form 1040-X electronically?",
+   "answer": "video",
+   "videos": [
+    "7nQNjO3NSXg"
+   ]
+  },
+  {
+   "n": 74,
+   "question": "I purchased a rental property last year. What closing costs can I deduct?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 75,
+   "question": "My daughter was born at the end of the year. We're still waiting for a Social Security number. May I file my return now and provide her Social Security number later?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 76,
+   "question": "My husband and I were separated the last 11 months of the year and our two minor children lived with me for a greater part of the year than they lived with my husband. My husband provided all the financial support. Who may claim the children as dependents on the tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 77,
+   "question": "Does the IRS have information that addresses retirement plans?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 78,
+   "question": "How do I request approval to file information returns electronically?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 79,
+   "question": "Are the proceeds I receive from a reverse mortgage taxable to me?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 80,
+   "question": "If I lived apart from my spouse from July 10 to December 31 but wasn't legally separated from my spouse under a decree of divorce or separate maintenance at the end of the year, may I file as head of household? Will my filing status allow me to claim a credit for childcare expenses and the earned income tax credit if I have a qualifying child?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 81,
+   "question": "What if I entered the correct account and routing numbers, but there was an issue in depositing my refund?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 82,
+   "question": "My electronic tax return keeps getting rejected because one of my dependent's Social Security numbers (SSN) was used on another return. What should I do?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 83,
+   "question": "Are child support payments or alimony payments considered taxable income?",
+   "answer": "video",
+   "videos": [
+    "lIY_WrGoLYc"
+   ]
+  },
+  {
+   "n": 84,
+   "question": "What should I do if I entered an incorrect routing or account number for direct deposit of my refund?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 85,
+   "question": "We’re the divorced or legally separated parents of one child. May each parent claim the child as a dependent for a different part of the tax year?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 86,
+   "question": "Is the mortgage interest and real property tax I pay on a second residence deductible?",
+   "answer": "video",
+   "videos": [
+    "QF4TY7JVfbM"
+   ]
+  },
+  {
+   "n": 87,
+   "question": "I retired last year and started receiving Social Security payments. Do I have to pay taxes on my Social Security benefits?",
+   "answer": "video",
+   "videos": [
+    "YM8T7p2Cwe0"
+   ]
+  },
+  {
+   "n": 88,
+   "question": "My child was stillborn. May I claim my child as a dependent on my tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 89,
+   "question": "May I direct part or all of my refund to apply as a contribution for the prior year to my individual retirement account (IRA) on Form 8888?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 90,
+   "question": "Do I report proceeds paid under a life insurance contract as taxable income?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 91,
+   "question": "I filed electronically and my tax return was rejected. What do I do now?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 92,
+   "question": "I received a Form 1099-NEC with an amount in box 1 for nonemployee compensation. What forms and schedules should I use to report income earned as an independent contractor?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 93,
+   "question": "Do tuition and related expenses paid to attend a private high school qualify for an education credit?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 94,
+   "question": "On what form do I deduct the standard mileage rate for my business travel, and do I also need to figure depreciation of the vehicle?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 95,
+   "question": "If both parents who were never married want to claim the earned income credit, which parent is entitled to claim the credit as an eligible individual with a qualifying child?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 96,
+   "question": "Is it possible to find out where my federal tax refund was deposited?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 97,
+   "question": "Last year, my parents and I both took out student loans to pay for my education. We both received Form 1098-E for our separate loans. I wasn't their dependent last year. Can we both claim student loan interest on our tax returns?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 98,
+   "question": "Should self-employment taxes be paid quarterly or yearly?",
+   "answer": "video",
+   "videos": [
+    "lcCWObnwMJI"
+   ]
+  },
+  {
+   "n": 99,
+   "question": "If I am filing a joint return with my spouse, must our refund be deposited to a jointly-held account?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 100,
+   "question": "I don't owe taxes. Can I file electronically after April 15?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 101,
+   "question": "I donated a used car to a qualified charity that sold the car immediately after I donated it. I would like to take the charitable contribution as an itemized deduction. Do I need to attach a special form to my return for the donation? What records should I keep?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 102,
+   "question": "My child was born and only lived 40 minutes. Can this child be my qualifying child for the earned income credit and the child tax credit?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 103,
+   "question": "My daughter was born on December 31. May I claim the child tax credit for her?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 104,
+   "question": "How do I notify the IRS my address has changed?",
+   "answer": "video",
+   "videos": [
+    "wOwlx__5HsM"
+   ]
+  },
+  {
+   "n": 105,
+   "question": "Can I file my return electronically even though I am filing a Form 8379, Injured Spouse Allocation?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 106,
+   "question": "How do I deduct the administration expenses of my father's estate?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 107,
+   "question": "What forms do we file to report a loss on the sale of rental real estate, like a building or land?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 108,
+   "question": "If the custodial parent releases a claim to exemption for a child by signing a Form 8332, Release/Revocation of Release of Claim to Exemption for Child by Custodial Parent, or a substantially similar statement, may the noncustodial parent claim the child as a qualifying child for the earned income credit?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 109,
+   "question": "Are Social Security survivor benefits for children considered taxable income?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 110,
+   "question": "How are reinvested dividends reported on my tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 111,
+   "question": "What is the basis of property received as a gift?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 112,
+   "question": "My father is in a nursing home and I pay for the entire cost. Can I deduct these expenses on my tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 113,
+   "question": "Must I file quarterly forms to report income as an independent contractor?",
+   "answer": "video",
+   "videos": [
+    "lcCWObnwMJI"
+   ]
+  },
+  {
+   "n": 114,
+   "question": "Who can claim the American opportunity tax credit?",
+   "answer": "video",
+   "videos": [
+    "wlSmZ-cTIFI"
+   ]
+  },
+  {
+   "n": 115,
+   "question": "I exercised my rights to receive life insurance distributions before death. Are these proceeds taxable?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 116,
+   "question": "Are child support payments deductible by the payer and may the payer claim the child as a dependent?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 117,
+   "question": "How much income can an unmarried dependent student make before he or she must file an income tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 118,
+   "question": "If I exclude the gain on the sale of my former main home this year, can I take the exclusion again if I sell my new main home in the future?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 119,
+   "question": "Is money received from the sale of inherited property considered taxable income?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 120,
+   "question": "I've heard that I can sell my rental property and use the proceeds to purchase rental property of equal or greater value and the transaction is viewed as an exchange in which the tax on any gain is deferred until the new property is sold. Is this true?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 121,
+   "question": "My mother transferred the title of her home to me. Do I need to report this transaction to the IRS?",
+   "answer": "video",
+   "videos": [
+    "01AoqUoiDgI"
+   ]
+  },
+  {
+   "n": 122,
+   "question": "We hired a nanny to look after our child while we work. How do we pay her Social Security taxes and properly report her income?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 123,
+   "question": "I purchased stock from my employer under a § 423 employee stock purchase plan and received a Form 1099-B for selling it. How do I report this?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 124,
+   "question": "When I file my personal tax return, how do I report the estimated payments I made during the year?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 125,
+   "question": "Can a state court determine who may claim a child as a dependent on a federal income tax return?",
+   "answer": "none",
+   "videos": []
+  }
+ ]
+}
