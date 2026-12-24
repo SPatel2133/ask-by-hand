@@ -1,0 +1,218 @@
+{
+ "faq-2": {
+  "asked": "How do I know if I have to make quarterly individual estimated tax payments?",
+  "heard": "How do I know if I have to make quarterly estimated tax payments?",
+  "confidence": 0.9943168569762226,
+  "clip": "slggen_d473c183757b461ba6655f2701b568d1"
+ },
+ "faq-9": {
+  "asked": "How can I ensure my refund is deposited as I designate?",
+  "heard": "How can I ensure my refund is deposited as I designated?",
+  "confidence": 0.9957435910019248,
+  "clip": "slggen_78e7793c176f4018bb860374ce843ef3"
+ },
+ "faq-16": {
+  "asked": "Is interest paid on a home equity loan or a home equity line of credit (HELOC) deductible?",
+  "heard": "Make payments on a home equity loan or a home equity line of credit (HELOC).",
+  "confidence": 0.9983076479370864,
+  "clip": "slggen_6adbcddd9b4543dd9dea747585a6d035"
+ },
+ "faq-18": {
+  "asked": "What expenses qualify for an education credit?",
+  "heard": "What are the requirements for education credits?",
+  "confidence": 0.98076519457198,
+  "clip": "slggen_426ba1b47de3488c95a3d4eddfb571f3"
+ },
+ "faq-20": {
+  "asked": "If I anticipate a sizable capital gain on the sale of an investment during the year, do I need to make a quarterly estimated tax payment during the tax year?",
+  "heard": "If I expect to make a capital gain on sales of investments this year, do I need to make an estimated payment?",
+  "confidence": 0.9841114675022312,
+  "clip": "slggen_f3dfd35af81e4c7b97b94a354ee61c1e"
+ },
+ "faq-37": {
+  "asked": "I'm thinking of paying a family member to babysit for my two-year old child while I work. May I claim this cost as a childcare expense even though my family member isn't a registered daycare provider? Who's responsible for paying employment taxes on the money I pay for this care?",
+  "heard": "I'm thinking of paying a family member to babysit my 2-year-old while I work. Maybe I could claim the cost of that care, since it's going to a family member and not a registered daycare provider. Who is responsible for paying the payroll taxes on the money I pay for this care?",
+  "confidence": 0.970991691524318,
+  "clip": "slggen_eadf2f7ebafa41a2aa3b0dcf17988a76"
+ },
+ "faq-19": {
+  "asked": "When are quarterly estimated tax payments due?",
+  "heard": "When is the quarterly tax payment due?",
+  "confidence": 0.9900770213111876,
+  "clip": "slggen_88ed141c1fe344b483d1f6b525ddb4de"
+ },
+ "faq-26": {
+  "asked": "What is a split refund?",
+  "heard": "What is 1 divided by 0.01?",
+  "confidence": 0.9832478446156264,
+  "clip": "slggen_21b9fe98bd524f94a891fa3dfd5d2080"
+ },
+ "faq-67": {
+  "asked": "May I claim the child tax credit/additional child tax credit or the credit for other dependents as well as the child and dependent care credit?",
+  "heard": "It depends on whether the child is a U.S. citizen or not. If the child is a U.S. citizen, they may be eligible for the child tax credit.",
+  "confidence": 0.2977971978382682,
+  "clip": "slggen_586ddf6195cc448687a2903f9407ea40"
+ },
+ "faq-73": {
+  "asked": "Can I file an amended Form 1040-X electronically?",
+  "heard": "Can I verify with one form of ID that I am a Deaf or hard-of-hearing person?",
+  "confidence": 0.6631912016149,
+  "clip": "slggen_1f61334ef0134cda84f0eca11c38a6d5"
+ },
+ "faq-44": {
+  "asked": "My spouse and I will be filing an original joint Form 1040 series tax return. Can we file our return electronically?",
+  "heard": "My spouse and I will be filling out the start of our Form 1040 tax return. Can we file our returns electronically?",
+  "confidence": 0.9245810976649056,
+  "clip": "slggen_859d46d5fbc24428b6d55c35a6b62abb"
+ },
+ "faq-42": {
+  "asked": "I received an incorrect Form W-2. My former employer won’t issue me a corrected Form W-2. What should I do?",
+  "heard": "I received an incorrect W-2 form, and my former employer won't issue me the right one. What should I do?",
+  "confidence": 0.9552482886186452,
+  "clip": "slggen_defafbc1f9824e42b1718b5be88de553"
+ },
+ "faq-98": {
+  "asked": "Should self-employment taxes be paid quarterly or yearly?",
+  "heard": "Do you need to pay self-employment tax each year?",
+  "confidence": 0.961401925712855,
+  "clip": "slggen_90788d638291486f979f66be0cb55629"
+ },
+ "faq-86": {
+  "asked": "Is the mortgage interest and real property tax I pay on a second residence deductible?",
+  "heard": "Mortgage interest and real property taxes I pay on my second residence are deductible.",
+  "confidence": 0.9961461689050152,
+  "clip": "slggen_b654d69e3dba41bcb3ea8c3383f25963"
+ },
+ "faq-83": {
+  "asked": "Are child support payments or alimony payments considered taxable income?",
+  "heard": "Payments of child support or alimony are taxable income.",
+  "confidence": 0.9669507350947696,
+  "clip": "slggen_b564771b42e14de0baaf1dcbd106f7eb"
+ },
+ "faq-87": {
+  "asked": "I retired last year and started receiving Social Security payments. Do I have to pay taxes on my Social Security benefits?",
+  "heard": "I retired last year and started receiving Social Security payments. Do I have to pay taxes on my Social Security benefits?",
+  "confidence": 0.9768169401914076,
+  "clip": "slggen_98c32332fdfa425391df26099e13b58a"
+ },
+ "faq-104": {
+  "asked": "How do I notify the IRS my address has changed?",
+  "heard": "How do I tell the IRS that my address has changed?",
+  "confidence": 0.97227279524638,
+  "clip": "slggen_ca3ded0485ee46d8a5deb663d35f8ef1"
+ },
+ "faq-114": {
+  "asked": "Who can claim the American opportunity tax credit?",
+  "heard": "Who can claim the American Opportunity Tax Credit?",
+  "confidence": 0.9618343220372734,
+  "clip": "slggen_f04f5305c9194719931ad8da5f47203e"
+ },
+ "ita-3": {
+  "asked": "Do i need to file a tax return?",
+  "heard": "Do we need a break for ASL?",
+  "confidence": 0.9751414269887372,
+  "clip": "slggen_dd187406d02d47cd97fe0e820545ea1e"
+ },
+ "faq-113": {
+  "asked": "Must I file quarterly forms to report income as an independent contractor?",
+  "heard": "Must I file a quarterly report on income earned as an independent contractor?",
+  "confidence": 0.9927548722656048,
+  "clip": "slggen_29169d0520e04ec99b1c515e4533d671"
+ },
+ "ita-0": {
+  "asked": "Should i file an amended return?",
+  "heard": "Should I file for an extension?",
+  "confidence": 0.6117107008188228,
+  "clip": "slggen_3244cf3b169a42949f1566730dc02a86"
+ },
+ "faq-121": {
+  "asked": "My mother transferred the title of her home to me. Do I need to report this transaction to the IRS?",
+  "heard": "My mother transferred the title of her home to me. Do I need to report this transfer to the IRS?",
+  "confidence": 0.9224616915377446,
+  "clip": "slggen_c9c3bb95c9ac413fa41b59a989010c41"
+ },
+ "ita-6": {
+  "asked": "What is my filing status?",
+  "heard": "What are my top stories for today?",
+  "confidence": 0.6163678883870427,
+  "clip": "slggen_5c9d3c0489a645a3b6ca4f03aba6891a"
+ },
+ "ita-2": {
+  "asked": "What is the due date of my federal tax return or am i eligible to request an extension?",
+  "heard": "Maybe this is the date my federal tax return is due, or my Illinois tax return is due.",
+  "confidence": 0.9785440854999652,
+  "clip": "slggen_9a356e2efc4e479cafadbbdb7adf04f8"
+ },
+ "ita-11": {
+  "asked": "Is the distribution from my roth account taxable?",
+  "heard": "That's from my Roth account, taxable.",
+  "confidence": 0.998048715518816,
+  "clip": "slggen_9cd554053c1a49289e36563eb5ab3847"
+ },
+ "ita-12": {
+  "asked": "Is the distribution from my traditional sep or simple IRA taxable?",
+  "heard": "Distributions from my traditional SEP or SIMPLE IRA are taxable.",
+  "confidence": 0.9902364872686584,
+  "clip": "slggen_5e4ac457a19d4db39e22d8ca50e82036"
+ },
+ "ita-16": {
+  "asked": "Is the gift i received taxable?",
+  "heard": "The gift I received is taxable.",
+  "confidence": 0.9874416343092832,
+  "clip": "slggen_0f4396dcc26e4499923c1539e7625026"
+ },
+ "ita-15": {
+  "asked": "How do i claim my gambling winnings and/or losses?",
+  "heard": "How do I claim my gambling wins and losses?",
+  "confidence": 0.9927376725832352,
+  "clip": "slggen_5903b9fd204f461e8b71911b5d62e077"
+ },
+ "ita-13": {
+  "asked": "Are my social security or railroad retirement tier i benefits taxable?",
+  "heard": "Social Security or Railroad Retirement Tier I benefits are taxable.",
+  "confidence": 0.9985154009622956,
+  "clip": "slggen_f5117fbfb1b442fab69447e4cfa724e8"
+ },
+ "ita-17": {
+  "asked": "Is the inheritance i received taxable?",
+  "heard": "Inheritance—if I receive one, is it taxable?",
+  "confidence": 0.972160094096438,
+  "clip": "slggen_79d4375dc5ff446c9062796110b9a49d"
+ },
+ "ita-20": {
+  "asked": "Is the prize or award i received taxable?",
+  "heard": "I received an award or prize, and it is taxable.",
+  "confidence": 0.9891449847176071,
+  "clip": "slggen_36b6238a94f14034a43625e682856843"
+ },
+ "ita-24": {
+  "asked": "Is my tip income taxable?",
+  "heard": "My tip is to collect TABLE.",
+  "confidence": 0.9880990913571662,
+  "clip": "slggen_7d7c879e94c9413ebc7434c12a807cc8"
+ },
+ "ita-21": {
+  "asked": "Is my residential rental income taxable and or are my expenses deductible?",
+  "heard": "My rental income is taxable, and I can deduct my expenses.",
+  "confidence": 0.9796565119055654,
+  "clip": "slggen_473ab8cc7f274e438cf10c3aae817c2c"
+ },
+ "ita-39": {
+  "asked": "Am i eligible to claim an education credit?",
+  "heard": "I am an example of the education benefits.",
+  "confidence": 0.983934750571831,
+  "clip": "slggen_cd922969dd9244e88e98c3bd02ea846a"
+ },
+ "ita-29": {
+  "asked": "Can i deduct my mortgage related expenses?",
+  "heard": "Can I deduct my mortgage-related expenses?",
+  "confidence": 0.9989051936322618,
+  "clip": "slggen_09ae4dfe8ba44467a17d6bae6616fee4"
+ },
+ "ita-36": {
+  "asked": "Am i eligible to claim the child and dependent care credit?",
+  "heard": "Chronic illness and dependent care benefits.",
+  "confidence": 0.9468699590806138,
+  "clip": "slggen_d2f270f303534116aaabd78ddf4c2b63"
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "faq-2": {
+  "asked": "How do I know if I have to make quarterly individual estimated tax payments?",
+  "heard": "How do I know if I have to make quarterly estimated tax payments?",
+  "confidence": 0.9943168569762226,
+  "clip": "slggen_d473c183757b461ba6655f2701b568d1"
+ },
+ "faq-26": {
+  "asked": "What is a split refund?",
+  "heard": "What is one divided by...?",
+  "confidence": 0.9971664688111288,
+  "clip": "slggen_21b9fe98bd524f94a891fa3dfd5d2080"
+ },
+ "faq-9": {
+  "asked": "How can I ensure my refund is deposited as I designate?",
+  "heard": "How can I ensure my refund is deposited as I designated?",
+  "confidence": 0.9957435910019248,
+  "clip": "slggen_78e7793c176f4018bb860374ce843ef3"
+ },
+ "faq-16": {
+  "asked": "Is interest paid on a home equity loan or a home equity line of credit (HELOC) deductible?",
+  "heard": "Make payments on a home equity loan or a home equity line of credit (HELOC).",
+  "confidence": 0.9983076479370864,
+  "clip": "slggen_6adbcddd9b4543dd9dea747585a6d035"
+ },
+ "faq-18": {
+  "asked": "What expenses qualify for an education credit?",
+  "heard": "What are the requirements for education credits?",
+  "confidence": 0.98076519457198,
+  "clip": "slggen_426ba1b47de3488c95a3d4eddfb571f3"
+ },
+ "faq-20": {
+  "asked": "If I anticipate a sizable capital gain on the sale of an investment during the year, do I need to make a quarterly estimated tax payment during the tax year?",
+  "heard": "If I expect to make a capital gain on the sale of investments this year, do I need to make an estimated payment?",
+  "confidence": 0.9742611344265028,
+  "clip": "slggen_f3dfd35af81e4c7b97b94a354ee61c1e"
+ },
+ "faq-19": {
+  "asked": "When are quarterly estimated tax payments due?",
+  "heard": "When is the quarterly tax payment due?",
+  "confidence": 0.9900770213111876,
+  "clip": "slggen_88ed141c1fe344b483d1f6b525ddb4de"
+ },
+ "faq-37": {
+  "asked": "I'm thinking of paying a family member to babysit for my two-year old child while I work. May I claim this cost as a childcare expense even though my family member isn't a registered daycare provider? Who's responsible for paying employment taxes on the money I pay for this care?",
+  "heard": "I'm thinking about paying a family member to babysit my 2-year-old while I work. Maybe I can claim the cost of that care, since it's going to a family member and not a registered day care provider. Who is responsible for paying the payroll taxes on the money I pay for this care?",
+  "confidence": 0.9697579848055086,
+  "clip": "slggen_eadf2f7ebafa41a2aa3b0dcf17988a76"
+ },
+ "faq-44": {
+  "asked": "My spouse and I will be filing an original joint Form 1040 series tax return. Can we file our return electronically?",
+  "heard": "My spouse and I will be filling out the start of our Form 1040 tax return. Can we file our returns electronically?",
+  "confidence": 0.9245810976649056,
+  "clip": "slggen_859d46d5fbc24428b6d55c35a6b62abb"
+ },
+ "faq-67": {
+  "asked": "May I claim the child tax credit/additional child tax credit or the credit for other dependents as well as the child and dependent care credit?",
+  "heard": "It depends on whether the child is a U.S. citizen or not. If the child is a U.S. citizen, they may be eligible for the child tax credit.",
+  "confidence": 0.2977971978382682,
+  "clip": "slggen_586ddf6195cc448687a2903f9407ea40"
+ },
+ "faq-42": {
+  "asked": "I received an incorrect Form W-2. My former employer won’t issue me a corrected Form W-2. What should I do?",
+  "heard": "I received an incorrect W-2 form. My former employer won't issue me the right W-2 form. What should I do?",
+  "confidence": 0.8978112529716944,
+  "clip": "slggen_defafbc1f9824e42b1718b5be88de553"
+ },
+ "faq-73": {
+  "asked": "Can I file an amended Form 1040-X electronically?",
+  "heard": "Can I verify one form of ID to prove that I am a Deaf or Hard of Hearing person?",
+  "confidence": 0.6809924705950537,
+  "clip": "slggen_1f61334ef0134cda84f0eca11c38a6d5"
+ },
+ "faq-98": {
+  "asked": "Should self-employment taxes be paid quarterly or yearly?",
+  "heard": "Do you need to pay self-employment tax each year?",
+  "confidence": 0.961401925712855,
+  "clip": "slggen_90788d638291486f979f66be0cb55629"
+ },
+ "faq-86": {
+  "asked": "Is the mortgage interest and real property tax I pay on a second residence deductible?",
+  "heard": "Mortgage interest and real property taxes I pay on my second residence are deductible.",
+  "confidence": 0.9961461689050152,
+  "clip": "slggen_b654d69e3dba41bcb3ea8c3383f25963"
+ },
+ "faq-83": {
+  "asked": "Are child support payments or alimony payments considered taxable income?",
+  "heard": "Payments of child support or alimony are taxable income.",
+  "confidence": 0.9669507350947696,
+  "clip": "slggen_b564771b42e14de0baaf1dcbd106f7eb"
+ },
+ "faq-104": {
+  "asked": "How do I notify the IRS my address has changed?",
+  "heard": "How do I tell the IRS that my address has changed?",
+  "confidence": 0.97227279524638,
+  "clip": "slggen_ca3ded0485ee46d8a5deb663d35f8ef1"
+ },
+ "faq-87": {
+  "asked": "I retired last year and started receiving Social Security payments. Do I have to pay taxes on my Social Security benefits?",
+  "heard": "I retired last year and started receiving Social Security payments. Do I have to pay taxes on my Social Security benefits?",
+  "confidence": 0.9768169401914076,
+  "clip": "slggen_98c32332fdfa425391df26099e13b58a"
+ },
+ "faq-114": {
+  "asked": "Who can claim the American opportunity tax credit?",
+  "heard": "Who can claim the American Opportunity Tax Credit?",
+  "confidence": 0.9618343220372734,
+  "clip": "slggen_f04f5305c9194719931ad8da5f47203e"
+ },
+ "ita-3": {
+  "asked": "Do i need to file a tax return?",
+  "heard": "Do we need a break for ASL?",
+  "confidence": 0.9751414269887372,
+  "clip": "slggen_dd187406d02d47cd97fe0e820545ea1e"
+ },
+ "ita-0": {
+  "asked": "Should i file an amended return?",
+  "heard": "Should I file for an extension?",
+  "confidence": 0.6117107008188228,
+  "clip": "slggen_3244cf3b169a42949f1566730dc02a86"
+ },
+ "faq-113": {
+  "asked": "Must I file quarterly forms to report income as an independent contractor?",
+  "heard": "Do I need to file a quarterly report on income I earn as an independent contractor?",
+  "confidence": 0.975759929275371,
+  "clip": "slggen_29169d0520e04ec99b1c515e4533d671"
+ },
+ "faq-121": {
+  "asked": "My mother transferred the title of her home to me. Do I need to report this transaction to the IRS?",
+  "heard": "My mother transferred the title of her home to me. Do I need to report this transfer to the IRS?",
+  "confidence": 0.9224616915377446,
+  "clip": "slggen_c9c3bb95c9ac413fa41b59a989010c41"
+ },
+ "ita-6": {
+  "asked": "What is my filing status?",
+  "heard": "What are my top stories for today?",
+  "confidence": 0.6163678883870427,
+  "clip": "slggen_5c9d3c0489a645a3b6ca4f03aba6891a"
+ },
+ "ita-2": {
+  "asked": "What is the due date of my federal tax return or am i eligible to request an extension?",
+  "heard": "Maybe this is the date of my federal tax return or my Illinois tax return request extension.",
+  "confidence": 0.994447030758854,
+  "clip": "slggen_9a356e2efc4e479cafadbbdb7adf04f8"
+ },
+ "ita-11": {
+  "asked": "Is the distribution from my roth account taxable?",
+  "heard": "That's from my Roth account, taxable.",
+  "confidence": 0.998048715518816,
+  "clip": "slggen_9cd554053c1a49289e36563eb5ab3847"
+ },
+ "ita-17": {
+  "asked": "Is the inheritance i received taxable?",
+  "heard": "If I receive an inheritance, is it taxable?",
+  "confidence": 0.7753637970223607,
+  "clip": "slggen_79d4375dc5ff446c9062796110b9a49d"
+ },
+ "ita-13": {
+  "asked": "Are my social security or railroad retirement tier i benefits taxable?",
+  "heard": "Social Security or Railroad Retirement Tier I benefits are taxable.",
+  "confidence": 0.9985154009622956,
+  "clip": "slggen_f5117fbfb1b442fab69447e4cfa724e8"
+ },
+ "ita-12": {
+  "asked": "Is the distribution from my traditional sep or simple IRA taxable?",
+  "heard": "Distributions from my traditional IRA, SEP, or SIMPLE IRA are taxable.",
+  "confidence": 0.9707761200430446,
+  "clip": "slggen_5e4ac457a19d4db39e22d8ca50e82036"
+ },
+ "ita-15": {
+  "asked": "How do i claim my gambling winnings and/or losses?",
+  "heard": "How do I claim my gambling wins and losses?",
+  "confidence": 0.9927376725832352,
+  "clip": "slggen_5903b9fd204f461e8b71911b5d62e077"
+ },
+ "ita-16": {
+  "asked": "Is the gift i received taxable?",
+  "heard": "The gift I received is taxable.",
+  "confidence": 0.9874416343092832,
+  "clip": "slggen_0f4396dcc26e4499923c1539e7625026"
+ },
+ "ita-20": {
+  "asked": "Is the prize or award i received taxable?",
+  "heard": "If I receive an award or prize, I get taxed on it.",
+  "confidence": 0.9538882631425156,
+  "clip": "slggen_36b6238a94f14034a43625e682856843"
+ },
+ "ita-24": {
+  "asked": "Is my tip income taxable?",
+  "heard": "My tip is to collect TABLE.",
+  "confidence": 0.9880990913571662,
+  "clip": "slggen_7d7c879e94c9413ebc7434c12a807cc8"
+ },
+ "ita-21": {
+  "asked": "Is my residential rental income taxable and or are my expenses deductible?",
+  "heard": "My rental income is taxable, and I can deduct my expenses.",
+  "confidence": 0.9796565119055654,
+  "clip": "slggen_473ab8cc7f274e438cf10c3aae817c2c"
+ },
+ "ita-29": {
+  "asked": "Can i deduct my mortgage related expenses?",
+  "heard": "Can I deduct my mortgage-related expenses?",
+  "confidence": 0.9989051936322618,
+  "clip": "slggen_09ae4dfe8ba44467a17d6bae6616fee4"
+ },
+ "ita-39": {
+  "asked": "Am i eligible to claim an education credit?",
+  "heard": "I am an example of educational benefits.",
+  "confidence": 0.9899109266179048,
+  "clip": "slggen_cd922969dd9244e88e98c3bd02ea846a"
+ },
+ "ita-36": {
+  "asked": "Am i eligible to claim the child and dependent care credit?",
+  "heard": "Chronic illness and dependent care benefits.",
+  "confidence": 0.9468699590806138,
+  "clip": "slggen_d2f270f303534116aaabd78ddf4c2b63"
+ },
+ "ita-51": {
+  "asked": "Am i required to make estimated tax payments?",
+  "heard": "I am required to make estimated tax payments.",
+  "confidence": 0.9944584601202682,
+  "clip": "slggen_feccf219e06440a89aadef8f84a68f69"
+ },
+ "ita-37": {
+  "asked": "Does my child/dependent qualify for the child tax credit or the credit for other dependents?",
+  "heard": "Does my child qualify for the Child Tax Credit or the Credit for Other Dependents?",
+  "confidence": 0.9921202594776166,
+  "clip": "slggen_d6672c29cb25495c81569a6d692916c4"
+ },
+ "faq-0": {
+  "asked": "I own stock that became worthless last year. Is this a bad debt? How do I report my loss?",
+  "heard": "I invested in stocks last year and they became worthless. I understand this is a bad debt. How do I report my loss?",
+  "confidence": 0.9346443968374986,
+  "clip": "slggen_5bac6953ffa94f7ab1c70f1067910ebb"
+ },
+ "faq-1": {
+  "asked": "I received dividends from my credit union. How do I report this income?",
+  "heard": "I received dividends from my credit union. How do I report this income?",
+  "confidence": 0.982002205936649,
+  "clip": "slggen_ff92dc06c7844ad39e411532cab2768b"
+ },
+ "faq-4": {
+  "asked": "Are there conditions that could change the amount of my refund?",
+  "heard": "Is there a condition that could change the amount of my refund?",
+  "confidence": 0.993140966244523,
+  "clip": "slggen_9516c6bdd8bf404f9628fe4bd1777aa0"
+ },
+ "faq-3": {
+  "asked": "Can I receive a tax refund if I am currently making payments under an installment agreement or payment plan for another federal tax period?",
+  "heard": "Can I get a tax refund if I am making payments under an agreement or payment plan for other federal taxes?",
+  "confidence": 0.9991318393297636,
+  "clip": "slggen_21446bca2fd84192a4441e570be7a923"
+ },
+ "faq-8": {
+  "asked": "Does the IRS have information that addresses individual retirement arrangements (IRAs)?",
+  "heard": "The IRS has information addressing individual retirement arrangements.",
+  "confidence": 0.9991518643018472,
+  "clip": "slggen_3390b870e29c4947a335f19484e93fb1"
+ },
+ "faq-5": {
+  "asked": "How do I figure the cost basis when the shares I'm selling were purchased at various times and at different prices?",
+  "heard": "How do I calculate the cost basis when I sell shares that I bought at different times and at different prices?",
+  "confidence": 0.9959910597178924,
+  "clip": "slggen_d7a7172a1f104e6596ae3ed91a7bd79c"
+ },
+ "faq-14": {
+  "asked": "What is meant by \"no tax liability\" in the exceptions to the estimated tax penalty?",
+  "heard": "What is meant by no tax liability in a different estimated tax penalty?",
+  "confidence": 0.99941609241475,
+  "clip": "slggen_d38d19731f2243cf964d389c155e9bb1"
+ },
+ "faq-10": {
+  "asked": "I am renting a house to my son and daughter-in-law. Can I claim rental expenses?",
+  "heard": "I rent my house to my son and daughter-in-law. Can I deduct the rent?",
+  "confidence": 0.9209936162493968,
+  "clip": "slggen_e247bc062b6446f7abb4a8a8e30517ab"
+ },
+ "faq-15": {
+  "asked": "I am adopting a child and don't yet have a Social Security number for the child. How may I claim the child as my dependent?",
+  "heard": "I adopted a child and haven't yet gotten a Social Security number for the child. How can I get one?",
+  "confidence": 0.5988434436717938,
+  "clip": "slggen_5d1d339e2eba434298ae953f40ed555a"
+ },
+ "faq-21": {
+  "asked": "Can we move into our rental property, live there as our main home for two years, and sell it without having to pay capital gains tax?",
+  "heard": "Can we put it in our rental property? If we live in it as our home for two years, can we sell it without having to pay capital gains?",
+  "confidence": 0.925242482157874,
+  "clip": "slggen_9982dd2447df43c2ade451ebf9a7d719"
+ },
+ "faq-25": {
+  "asked": "Are business gifts deductible?",
+  "heard": "Are business gifts tax-deductible?",
+  "confidence": 0.927439060497544,
+  "clip": "slggen_38078136f7ec4209893f2f2c5ec981a1"
+ },
+ "faq-23": {
+  "asked": "How can I check the status of my amended return?",
+  "heard": "How can I check the status of my amended return?",
+  "confidence": 0.9815275271285528,
+  "clip": "slggen_aaf887635b134b068d1f002ad3d963db"
+ },
+ "faq-24": {
+  "asked": "My spouse and I are filing separate returns. How do we split our itemized deductions?",
+  "heard": "My spouse and I are separating. How do we divide our things?",
+  "confidence": 0.9678124005052076,
+  "clip": "slggen_9c8d91b980d44e9cab5801e8b86a6c7c"
+ },
+ "faq-27": {
+  "asked": "Should I include the amount in box 10, Dependent Care Benefits, of my Form W-2 when calculating my income?",
+  "heard": "I include the amount in box 10, depending on the benefits of my plan, when I calculate my taxes.",
+  "confidence": 0.9860055618784522,
+  "clip": "slggen_882f53ffad994d9cb4dc3d731a03fdf1"
+ },
+ "faq-29": {
+  "asked": "I have a small business. Am I required to file Forms W-2 electronically?",
+  "heard": "I have a small business, and I'm going to show you how to file Forms W-2 electronically.",
+  "confidence": 0.9688532629512808,
+  "clip": "slggen_53ad5e9566c14803ac1fab6eeac6e5a0"
+ },
+ "faq-17": {
+  "asked": "My housemate and I are the legal owners of our house. We have a mortgage, secured by our house, on which we are jointly and severally liable. The house is our principal residence. We each pay one-half of the mortgage, including principal, interest, and real property taxes, from our joint account in which we have an equal interest. I receive a Form 1098, Mortgage Interest Statement, each year. The Form 1098 shows my name and Social Security number, along with the total amount of mortgage interest and real property taxes paid during the calendar year. How do my housemate and I reflect our respective payments of mortgage interest and real property taxes during the calendar year on Schedule A of our separate Forms 1040?",
+  "heard": "My housemate and I are the legal owners of our house. We have a mortgage on our house, on which we are jointly and severally liable. The house is our principal residence. Each of us pays half of the mortgage from our joint account, and we each equally receive a Form 1098 mortgage interest statement every year. Form 1098 shows my name and Social Security number, and the total amount of mortgage interest and property tax I paid. My housemate and I split the payments on the mortgage, and we pay the property taxes first, on schedule, at the end of the year.",
+  "confidence": 0.9639719232891432,
+  "clip": "slggen_9c08f031a93e4e12a082006f76d86fc9"
+ },
+ "faq-38": {
+  "asked": "What form(s) do we need to fill out to report the sale of rental property?",
+  "heard": "What forms do we need to fill out to report the sale of rental property?",
+  "confidence": 0.9961019006409708,
+  "clip": "slggen_ef4b8c9022414f53ae2517f13d760927"
+ },
+ "faq-36": {
+  "asked": "Can I change my bank account information after I filed my tax return?",
+  "heard": "Can I change my bank account information after I file my tax return?",
+  "confidence": 0.9980667040763516,
+  "clip": "slggen_624e1b305af14994adeb6abdc7289c47"
+ },
+ "faq-30": {
+  "asked": "Are there any special provisions related to estimated tax payments for income from farming and fishing?",
+  "heard": "Are there any special rules regarding estimated tax payments for income from farming?",
+  "confidence": 0.999040460532457,
+  "clip": "slggen_189133cf92184a209ab6bd18aa466d15"
+ },
+ "faq-34": {
+  "asked": "Does the IRS have information that addresses U.S. resident aliens and citizens living abroad?",
+  "heard": "Does the IRS have information about U.S. addresses and residents' status?",
+  "confidence": 0.931681815438168,
+  "clip": "slggen_6bf8a330de9d4fbbb7ce08edc105ed53"
+ },
+ "faq-39": {
+  "asked": "I lost my refund check. How do I get a new one?",
+  "heard": "I lost my refund card. How do I get a new one?",
+  "confidence": 0.9598566351351312,
+  "clip": "slggen_607581d6a1984514bbd7063cb661316f"
+ },
+ "faq-35": {
+  "asked": "Are all ministers treated as self-employed for Social Security purposes?",
+  "heard": "All pastors are also considered self-employed for Social Security purposes.",
+  "confidence": 0.9478533123764123,
+  "clip": "slggen_330a78ac22db401faf6c7a43969751ad"
+ },
+ "faq-32": {
+  "asked": "I sold stock I received over several years through a dividend reinvestment plan. How do I compute the basis for this stock?",
+  "heard": "I'm selling stocks I've received over the past few years through an investment plan. How do I compute the cost basis for this investment?",
+  "confidence": 0.9923673618778605,
+  "clip": "slggen_fd17d1f8196b4d659cdbb44c92d03bf0"
+ },
+ "faq-31": {
+  "asked": "I received a 1099-DIV showing a capital gain. Why do I have to report capital gains from my mutual funds if I never sold any shares of that mutual fund?",
+  "heard": "I received a 1099-DIV showing a capital gain. Do I have to report the capital gain from my mutual fund if I never sold any shares?",
+  "confidence": 0.9992204146480432,
+  "clip": "slggen_8ff9da74b5c2419da24d2d8e0b03a102"
+ },
+ "faq-43": {
+  "asked": "How do I report the sale of my second residence?",
+  "heard": "How do I report the sale of my second home?",
+  "confidence": 0.9915151539139871,
+  "clip": "slggen_7a7c5c2c8327487d986c21a83f149e7a"
+ },
+ "faq-40": {
+  "asked": "I heard there's a credit for hiring certain groups of workers, such as veterans or ex-felons. Is that the same thing as the work opportunity tax credit?",
+  "heard": "I heard there's a benefit for employers who hire a team of employees as a retransufell, such as job opportunities and tax credits.",
+  "confidence": 0.9943420249239496,
+  "clip": "slggen_a3a124be447f49a7807bfbdee00c505c"
+ },
+ "faq-45": {
+  "asked": "If I file my Form 1040 or 1040-SR electronically, what do I do with my Forms W-2?",
+  "heard": "If I e-file my Form 1040, what do I do with my forms?",
+  "confidence": 0.9454025939549804,
+  "clip": "slggen_de1a3b18879d40f796f5b182d5ea1493"
+ },
+ "faq-41": {
+  "asked": "We're about to hire employees and need to know how much federal income tax to withhold and where to send this money along with other employment taxes?",
+  "heard": "We're about to hire employees, and we need to know how much federal income they earned in 2012 and where they sent their money.",
+  "confidence": 0.9943010033031128,
+  "clip": "slggen_fd9f5a43ec1642109846c4105b8c5043"
+ },
+ "faq-50": {
+  "asked": "To claim my child as my qualifying child for the earned income credit, must I be entitled to also claim that child as a dependent?",
+  "heard": "I depend on my qualifications and the benefits I've earned.",
+  "confidence": 0.8721655848180517,
+  "clip": "slggen_6a56730d50a943f5aa3a7846a5f25b96"
+ },
+ "faq-46": {
+  "asked": "My babysitter refused to provide me with her Social Security number. May I still claim the amount I paid her for childcare while I worked? If so, how do I claim these childcare expenses on my tax return?",
+  "heard": "My babysitter refuses to give me their Social Security number. Maybe I can still get credit for the amount I paid for child care while I worked. If so, how do I claim these child care expenses on my taxes?",
+  "confidence": 0.973386180531838,
+  "clip": "slggen_e3ef9f9998fb4ff4b5d70da4a42cfc59"
+ },
+ "faq-48": {
+  "asked": "My spouse and I have provided a home for my niece and her son for the past seven months. They had no income and we provided all of their support during the year. Can I claim both my niece and her son as dependents?",
+  "heard": "My spouse and I provided a home for my niece and her son for the past six months. They had no income, and we provided all of their support during the year. Can I claim both my niece and her son as dependents?",
+  "confidence": 0.9706168743825604,
+  "clip": "slggen_ab86f687eb0a4c18955195547e2c03a8"
+ },
+ "faq-49": {
+  "asked": "I received a Form 1099-G reporting the state tax refund I received during the year. Do I have to include this as income on my federal tax return?",
+  "heard": "I received a Form 1099-G for a state tax refund I received during the year, so I had to include this as income on my federal tax return.",
+  "confidence": 0.9958950337755464,
+  "clip": "slggen_997c6b7069a94117bf7d2e77f7828a15"
+ },
+ "faq-51": {
+  "asked": "Is an S corporation required to pay quarterly estimated tax?",
+  "heard": "For S corporations, you are required to pay estimated tax.",
+  "confidence": 0.9565731535275452,
+  "clip": "slggen_5b29cd29ce4945b18a8cd1433c71baf8"
+ },
+ "faq-52": {
+  "asked": "May a noncustodial parent claim the child tax credit for his or her child?",
+  "heard": "Maybe it's a good idea to see if you qualify for a tax benefit for your child.",
+  "confidence": 0.32868408004194616,
+  "clip": "slggen_f9ff6fc1f5724b76b4a2f39bdac9a52d"
+ },
+ "faq-56": {
+  "asked": "Is the loss on the sale of my home deductible?",
+  "heard": "Is a loss on the sale of my home deductible?",
+  "confidence": 0.973071951048196,
+  "clip": "slggen_f8dd32ea83a24920a48db2944e5611f0"
+ },
+ "faq-54": {
+  "asked": "Can a married couple operate a business as a sole proprietorship or do they need to be a partnership?",
+  "heard": "Can married couples run a business as a sole proprietorship or a partnership?",
+  "confidence": 0.9976223253581415,
+  "clip": "slggen_805d076e6310458f8168317fd3d3cba2"
+ },
+ "faq-55": {
+  "asked": "I must start receiving distributions from my traditional (Non-Roth) IRA & 401(k) accounts. How do I determine the amount I must withdraw each year to avoid a penalty?",
+  "heard": "I need to start taking distributions from my traditional IRA account. How do I determine the amount I must withdraw each year to avoid penalties?",
+  "confidence": 0.9949680979581704,
+  "clip": "slggen_b40fdad793e44638b7cdd21f2a02a25f"
+ },
+ "faq-57": {
+  "asked": "We have incurred costs for substantial work on our residential rental property. We replaced the entire roof with all new materials, replaced all the gutters, replaced all the windows and doors, and replaced the furnace. As a result of these replacements, we painted the property’s exteriors. What are the IRS rules concerning capitalization and depreciation?",
+  "heard": "We do not charge a fee for substantial work on our property. We replace all the roofing with all new materials, replace all the gutters, replace all the windows and doors, and replace the furnace. As a result of this replacement, we also paint the grounds. What are the IRS rules concerning compatibility and depreciation?",
+  "confidence": 0.9665315172818172,
+  "clip": "slggen_66e596344e9b4a6b8e266b61e6753b2f"
+ }
+}
