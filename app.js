@@ -92,7 +92,7 @@ $("player").onclick = (e) => { if (e.target === $("player")) $("player").close()
 
 /* ---------- signing ---------- */
 
-// Only fetched once someone wants to sign. Browsing needs none of it.
+// About 0.7 MB. Fetched once the wall stands, so that it is usually there before anyone has finished signing.
 const part = (name) => fetch(`data/words/${name}.bin`).then((r) => { if (!r.ok) throw new Error("word table"); return r.arrayBuffer(); });
 let searching = null;
 const search = () => searching ??= Promise.all([every, fetch("data/words/pieces.txt").then((r) => r.text()), part("own")]).then(([all, pieces, own]) => {
@@ -232,4 +232,4 @@ $("example").onclick = withExample;
 $("back").onclick = byTopic;
 document.querySelectorAll("[data-play]").forEach((b) => { b.onclick = async () => play((await videos).find((v) => v.id === b.dataset.play)); });
 addEventListener("pagehide", stop);
-byTopic();
+byTopic().then(() => { if (!navigator.connection?.saveData) search().catch(() => {}); });
