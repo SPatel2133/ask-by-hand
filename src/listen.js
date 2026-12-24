@@ -4,7 +4,7 @@
 
 const API = "https://api.sign-speak.com";
 
-// on: { ready, waiting(position), signing, reading, partial(text), heard({ text, confidence }), failed(reason) }
+// on: { waiting(position), ready, signing, reading, heard({ text }), failed(reason) }
 export async function listen(stream, on, { session = "api/session", signal } = {}) {
   const res = await fetch(session, { method: "POST", signal });
   if (!res.ok) throw new Error((await res.json().catch(() => ({}))).reason ?? "session");
@@ -26,14 +26,16 @@ export async function listen(stream, on, { session = "api/session", signal } = {
 
   events.onmessage = ({ data }) => {
     if (over) return;
-    const e = JSON.parse(data);
-    if (e.type === "session.waiting") on.waiting?.(e.queue_position);
-    else if (e.type === "session.admitted") on.ready?.();
-    else if (e.type === "sign_activity_detection.activity") e.state === "signing" ? on.signing?.() : on.reading?.();
-    else if (e.type === "slr.transcript.delta") on.partial?.(e.text);
-    else if (e.type === "slr.transcript.done") on.heard?.({ text: (e.text ?? "").trim(), confidence: e.confidence });
-    else if (e.type === "error" && e.fatal) fail(e.error.code);
-    else if (e.type === "session.ended") fail(e.reason);
+    let e;
+    try { e = JSON.parse(data); } catch { return; }
+    switch (e?.type) {
+      case "session.waiting": return on.waiting?.(e.queue_position);
+      case "session.admitted": return on.ready?.();
+      case "sign_activity_detection.activity": return e.state === "signing" ? on.signing?.() : on.reading?.();
+      case "slr.transcript.done": return on.heard?.({ text: String(e.text ?? "").trim() });
+      case "error": return e.fatal ? fail(e.error?.code ?? "error") : undefined;
+      case "session.ended": return fail(e.reason ?? "ended");
+    }
   };
   pc.onconnectionstatechange = () => { if (pc.connectionState === "failed") fail("network"); };
 
@@ -65,6 +67,7 @@ export async function listen(stream, on, { session = "api/session", signal } = {
   const answer = await fetch(`${API}/v1/realtime/calls`, { method: "POST", signal, headers: { ...headers, "Content-Type": "application/sdp" }, body: pc.localDescription.sdp });
   if (answer.status !== 201) { close(); throw new Error((await answer.json().catch(() => ({}))).error?.code ?? "call"); }
   url = new URL(answer.headers.get("Location"), API).href;
+  if (over) { fetch(url, { method: "DELETE", headers, keepalive: true }).catch(() => {}); throw new Error("closed"); }
   await pc.setRemoteDescription({ type: "answer", sdp: await answer.text() });
   send();
   // For when the end isn't noticed, for example because the hands stay up.

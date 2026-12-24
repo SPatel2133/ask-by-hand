@@ -95,7 +95,7 @@ $("player").onclick = (e) => { if (e.target === $("player")) $("player").close()
 // About 0.7 MB. Fetched once the wall stands, so that it is usually there before anyone has finished signing.
 const part = (name) => fetch(`data/words/${name}.bin`).then((r) => { if (!r.ok) throw new Error("word table"); return r.arrayBuffer(); });
 let searching = null;
-const search = () => searching ??= Promise.all([every, fetch("data/words/pieces.txt").then((r) => r.text()), part("own")]).then(([all, pieces, own]) => {
+const search = () => searching ??= Promise.all([every, fetch("data/words/pieces.txt").then((r) => { if (!r.ok) throw new Error("word table"); return r.text(); }), part("own")]).then(([all, pieces, own]) => {
   const meaning = createMeaning(pieces.split("\n"));
   meaning.add(own);
   // Videos that are gone still take part in the ranking and are dropped after it, so the order is the one that was tested.
@@ -113,6 +113,10 @@ const PROBLEMS = {
   "no-credit": "Live signing has run out for today.",
   waiting_timeout: "The line was too long. Please try again.",
   camera: "This page can’t use your camera. Allow it in your browser, then try again.",
+  slow: "This is taking too long, so the camera is off. Please try again.",
+  "nothing-seen": "I saw no signing, so the camera is off. Move back until your hands are in the picture, and try again.",
+  empty: "I could not read that. Please try again.",
+  search: "The videos could not be put in order. Check your connection and try again.",
 };
 
 // On a public copy, live signing is off until Sign-Speak has approved the page.
@@ -127,8 +131,26 @@ function show(state) {
   $("example").hidden = state !== "asking";
   $("done").hidden = state !== "signing";
 }
-let session = null; // { end() }
-function stop() { session?.end(); session = null; }
+// One attempt at a time may use the camera, a session or the wall. Whatever it opens is closed when it ends, and if
+// something arrives after the end, such as a camera that was allowed too late, it is closed on arrival.
+let attempt = null;
+function begin() {
+  stop();
+  const mine = attempt = { endings: [], timer: 0 };
+  const on = () => attempt === mine;
+  return {
+    on,
+    atEnd: (f) => { if (on()) mine.endings.push(f); else f(); },
+    limit: (seconds, then) => { clearTimeout(mine.timer); if (on()) mine.timer = setTimeout(() => { if (on()) then(); }, seconds * 1000); },
+  };
+}
+function stop() {
+  const old = attempt;
+  attempt = null;
+  if (!old) return;
+  clearTimeout(old.timer);
+  old.endings.forEach((f) => f());
+}
 function problem(reason) {
   stop();
   show("asking");
@@ -136,8 +158,9 @@ function problem(reason) {
 }
 
 async function open() {
-  stop();
+  const a = begin();
   await live;
+  if (!a.on()) return;
   search().catch(() => {});
   $("panel").hidden = false;
   show("asking");
@@ -146,74 +169,90 @@ async function open() {
 }
 function close() { stop(); $("panel").hidden = true; }
 
-async function ask(stream, { onReady, end }) {
+async function ask(a, stream, onReady) {
   const abort = new AbortController();
-  const mine = session = { end() { abort.abort(); end(); } };
-  const current = () => session === mine;
+  a.atEnd(() => abort.abort());
   show("connecting");
   say("Connecting…");
+  a.limit(45, () => problem("slow"));
+  let call = null;
+  const finish = () => { show("reading"); say("Reading…"); a.limit(25, () => problem("slow")); };
+  const done = () => { finish(); call?.done(); };
   try {
-    const call = await listen(stream, {
-      waiting: (n) => { if (current()) say(n ? `Waiting for a free place. You are number ${n}.` : "Waiting for a free place…"); },
-      ready: () => { if (current()) { show("ready"); say("Ready. Sign your question."); onReady?.(); } },
-      signing: () => { if (current()) { show("signing"); say("Signing seen. Lower your hands when you are done."); } },
-      reading: () => { if (current() && you.dataset.state === "signing") { show("reading"); say("Reading…"); } },
-      heard: ({ text }) => { if (current()) { stop(); arrange(text); } },
-      failed: (reason) => { if (current()) problem(reason); },
+    call = await listen(stream, {
+      waiting: (n) => { if (a.on()) { say(n ? `Waiting for a free place. You are number ${n}.` : "Waiting for a free place…"); a.limit(180, () => problem("waiting_timeout")); } },
+      ready: () => { if (a.on()) { show("ready"); say("Ready. Sign your question."); a.limit(45, () => problem("nothing-seen")); onReady?.(); } },
+      signing: () => { if (a.on()) { show("signing"); say("Signing seen. Lower your hands when you are done."); a.limit(60, done); } },
+      reading: () => { if (a.on() && you.dataset.state === "signing") finish(); },
+      heard: ({ text }) => { if (a.on()) arrange(text); },
+      failed: (reason) => { if (a.on()) problem(reason); },
     }, { signal: abort.signal });
-    $("done").onclick = () => { show("reading"); say("Reading…"); call.done(); };
+    $("done").onclick = () => { if (a.on()) done(); };
   } catch (error) {
-    if (current()) problem(error.message);
+    if (a.on()) problem(error.message);
   }
 }
 
-async function arrange(text) {
+async function arrange(said) {
+  const a = begin(); // ends the attempt before, so the camera is off from here on
+  // A question fits in 80 words. Far more than that would only be a fault, and would take seconds to compare.
+  const text = String(said ?? "").trim().split(/\s+/).slice(0, 80).join(" ");
   if (!text) return problem("empty");
+  show("finding");
   say("Finding the closest videos…");
+  a.limit(60, () => problem("search"));
   let results;
-  try { results = await (await search())(text); } catch { return problem("search"); }
-  $("text").textContent = text;
-  $("read").hidden = false;
+  try { results = await (await search())(text); } catch { if (a.on()) problem("search"); return; }
+  if (!a.on()) return;
   close();
-  if (results.length) byDistance(results); else byTopic().then(() => { $("read").hidden = false; });
+  $("text").textContent = text;
+  if (results.length) byDistance(results); else await byTopic();
+  $("read").hidden = false;
   $("read").scrollIntoView({ block: "start" });
 }
 
 async function withCamera() {
-  stop();
+  const a = begin();
+  say("Allow the camera in your browser.");
   let stream;
   try {
     stream = await navigator.mediaDevices.getUserMedia({ video: { width: 640, height: 480, frameRate: 30, facingMode: "user" }, audio: false });
   } catch {
-    return problem("camera");
+    if (a.on()) problem("camera");
+    return;
   }
+  a.atEnd(() => { stream.getTracks().forEach((t) => t.stop()); if (camera.srcObject === stream) camera.srcObject = null; });
+  if (!a.on()) return;
   camera.removeAttribute("src");
   camera.srcObject = stream;
   camera.className = "mirror";
   $("who").textContent = "You";
-  await camera.play().catch(() => {});
-  ask(stream, { end: () => stream.getTracks().forEach((t) => t.stop()) });
+  camera.play().catch(() => {});
+  ask(a, stream);
 }
 
 // The example goes through the same live path as a camera. Only the signer is different, and the label says so.
 // Where live signing is off, it replays what happened in a real run.
 async function withExample() {
-  stop();
+  const a = begin();
+  a.atEnd(() => camera.pause());
   camera.srcObject = null;
   camera.className = "";
   camera.src = "media/ask-scam.mp4";
   $("who").textContent = isLive ? "Computer signer, not a person" : "Recording. Computer signer, not a person";
-  await new Promise((done, fail) => { camera.oncanplay = done; camera.onerror = fail; camera.load(); }).catch(() => {});
+  await new Promise((loaded) => { camera.oncanplay = camera.onerror = loaded; camera.load(); });
+  if (!a.on()) return;
   if (!isLive) {
-    const run = await fetch("media/example.json").then((r) => r.json());
-    const steps = [];
-    session = { end() { steps.forEach(clearTimeout); camera.pause(); } };
+    const run = await fetch("media/example.json").then((r) => r.json()).catch(() => null);
+    if (!a.on()) return;
+    if (!run) return problem("search");
+    const at = (ms, f) => { const t = setTimeout(f, ms); a.atEnd(() => clearTimeout(t)); };
     show("ready");
     say("Recording of a real run.");
-    camera.play();
-    steps.push(setTimeout(() => { show("signing"); $("done").hidden = true; say("Signing seen."); }, run.signing));
-    steps.push(setTimeout(() => { show("reading"); say("Reading…"); }, run.reading));
-    steps.push(setTimeout(() => { stop(); arrange(run.read); }, run.done));
+    camera.play().catch(() => {});
+    at(run.signing, () => { show("signing"); $("done").hidden = true; say("Signing seen."); });
+    at(run.reading, () => { show("reading"); say("Reading…"); });
+    at(run.done, () => arrange(run.read));
     return;
   }
   const canvas = make("canvas", { width: camera.videoWidth || 720, height: camera.videoHeight || 512 });
@@ -222,7 +261,8 @@ async function withExample() {
   draw();
   const timer = setInterval(draw, 33);
   const stream = canvas.captureStream(30);
-  ask(stream, { onReady: () => camera.play(), end: () => { clearInterval(timer); stream.getTracks().forEach((t) => t.stop()); } });
+  a.atEnd(() => { clearInterval(timer); stream.getTracks().forEach((t) => t.stop()); });
+  ask(a, stream, () => camera.play().catch(() => {}));
 }
 
 $("open").onclick = $("again").onclick = open;
