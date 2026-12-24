@@ -67,5 +67,7 @@ export async function listen(stream, on, { session = "/api/session", signal } = 
   url = new URL(answer.headers.get("Location"), API).href;
   await pc.setRemoteDescription({ type: "answer", sdp: await answer.text() });
   send();
-  return { close };
+  // For when the end isn't noticed, for example because the hands stay up.
+  const done = () => { if (events.readyState === "open") events.send(JSON.stringify({ type: "slr.stop", event_id: crypto.randomUUID() })); };
+  return { close, done };
 }

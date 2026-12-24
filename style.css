@@ -49,7 +49,8 @@ figcaption { position: absolute; left: .75rem; bottom: .75rem; background: var(-
 .cover h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
 .small { font-size: 1rem; color: var(--soft); }
 
-#status { min-height: 2.25rem; margin-top: 1rem; font-size: 1.375rem; font-weight: 600; }
+.line { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; min-height: 3rem; margin-top: 1rem; }
+#status { font-size: 1.375rem; font-weight: 600; }
 #understood { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-top: .25rem; }
 #understood span { color: var(--soft); }
 

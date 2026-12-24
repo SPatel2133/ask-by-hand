@@ -15,7 +15,7 @@ const search = Promise.all([
 search.catch(() => {}); // reported when it is needed
 
 const say = (text) => { $("status").textContent = text; };
-const state = (name) => { you.dataset.state = name; };
+const state = (name) => { you.dataset.state = name; $("done").hidden = name !== "signing"; };
 const time = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
 const PROBLEMS = {
@@ -46,7 +46,7 @@ async function ask(stream, { onReady, end }) {
   state("");
   say("Connecting…");
   try {
-    await listen(stream, {
+    const call = await listen(stream, {
       waiting: (n) => { if (still()) say(n ? `Waiting for a free place. You are number ${n}.` : "Waiting for a free place…"); },
       ready: () => { if (still()) { state("ready"); say("Ready. Sign your question."); onReady?.(); } },
       signing: () => { if (still()) { state("signing"); say("I see you signing…"); } },
@@ -54,6 +54,7 @@ async function ask(stream, { onReady, end }) {
       heard: ({ text }) => { if (still()) { stop(); state(""); offer(text); } },
       failed: (reason) => { if (still()) problem(reason); },
     }, { signal: abort.signal });
+    $("done").onclick = () => { state("reading"); say("Reading…"); call.done(); };
   } catch (error) {
     if (still()) problem(error.message);
   }
