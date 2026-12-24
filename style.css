@@ -1,0 +1,79 @@
+/* Two people facing each other, at the same size. Everything else stays out of their way.
+   The colours are those of the Deaf flag: dark blue, turquoise and yellow. */
+:root {
+  --night: #0b2239;
+  --deep: #14324f;
+  --line: #2d5274;
+  --sea: #3fd0c9;
+  --sun: #ffd447;
+  --paper: #f3f8fb;
+  --soft: #b9cede;
+  font: 1.125rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--paper);
+  background: var(--night);
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 78rem; padding: 1rem clamp(1rem, 3vw, 2.5rem) 3rem; }
+h1, h2, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+[hidden] { display: none !important; }
+a { color: var(--sea); }
+
+header { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; padding-bottom: 1rem; }
+h1 { font-size: 1.5rem; letter-spacing: -.01em; }
+header p { color: var(--soft); flex: 1; min-width: 14rem; }
+h2 { font-size: 1.5rem; line-height: 1.25; }
+
+button, input { font: inherit; }
+button { cursor: pointer; border-radius: .6rem; padding: .7rem 1.1rem; min-height: 3rem; border: 2px solid transparent; }
+.go { background: var(--sun); color: var(--night); font-weight: 700; }
+.go:hover { background: #ffe07a; }
+.quiet { background: transparent; color: var(--paper); border-color: var(--line); }
+.quiet:hover { border-color: var(--sea); }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+
+.talk { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.talk figure { position: relative; aspect-ratio: 4 / 3; background: var(--deep); border-radius: 1rem; overflow: hidden; border: 4px solid transparent; transition: border-color .15s; }
+.talk video, #screen, #screen img, #screen iframe { width: 100%; height: 100%; display: block; border: 0; }
+.talk video, #screen img { object-fit: cover; }
+#camera.mirror { transform: scaleX(-1); }
+figcaption { position: absolute; left: .75rem; bottom: .75rem; background: var(--night); color: var(--paper); padding: .2rem .7rem; border-radius: .4rem; font-size: 1rem; }
+#them.playing figcaption { display: none; }
+
+/* What the camera sees is shown on the frame itself, where a signer is already looking. */
+#you[data-state="ready"] { border-color: var(--sun); }
+#you[data-state="signing"] { border-color: var(--sea); }
+#you[data-state="reading"] { border-color: var(--sea); border-style: dashed; }
+
+.cover { position: absolute; inset: 0; z-index: 1; overflow: auto; background: var(--deep); padding: clamp(1rem, 2.5vw, 2rem); display: flex; flex-direction: column; gap: .8rem; justify-content: safe center; align-items: flex-start; }
+.cover h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
+.small { font-size: 1rem; color: var(--soft); }
+
+#status { min-height: 2.25rem; margin-top: 1rem; font-size: 1.375rem; font-weight: 600; }
+#understood { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-top: .25rem; }
+#understood span { color: var(--soft); }
+
+#choices, #person, #all { margin-top: 1.5rem; display: grid; gap: 1rem; justify-items: start; }
+#cards, #library { width: 100%; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+#cards { grid-template-columns: repeat(3, 1fr); }
+.card { width: 100%; height: 100%; padding: 0; text-align: left; background: var(--deep); color: inherit; border: 3px solid var(--line); border-radius: .9rem; overflow: hidden; display: flex; flex-direction: column; }
+.card:hover, .card[aria-pressed="true"] { border-color: var(--sea); }
+.card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.card span { padding: .6rem .8rem; font-weight: 600; }
+.card small { padding: 0 .8rem .7rem; font-size: 1rem; color: var(--soft); margin-top: auto; }
+.card .old { color: var(--sun); }
+
+#person li { padding: .5rem 0; }
+#all label { display: grid; gap: .3rem; }
+input { padding: .6rem .8rem; min-height: 3rem; min-width: min(100%, 20rem); border-radius: .6rem; border: 2px solid var(--line); background: var(--deep); color: var(--paper); }
+footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--soft); font-size: 1rem; max-width: 48rem; }
+
+@media (max-width: 46rem) {
+  .talk { grid-template-columns: 1fr; }
+  .cover { position: static; }
+  #you:has(.cover:not([hidden])) { aspect-ratio: auto; }
+  #you:has(.cover:not([hidden])) video, #you:has(.cover:not([hidden])) figcaption { display: none; }
+  #cards { grid-template-columns: 1fr; }
+  .card { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }

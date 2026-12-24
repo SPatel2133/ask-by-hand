@@ -1,1 +1,72 @@
-<!doctype html><html lang="en"><title>Ask by Hand</title><body></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask by Hand</title>
+<meta name="description" content="Sign a tax question. Get three official IRS videos signed by real people, and choose the one that helps.">
+<meta name="theme-color" content="#0b2239">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Ask by Hand</h1>
+  <p>Tax questions in ASL, answered by people</p>
+  <button type="button" id="browse" class="quiet">See all videos</button>
+</header>
+
+<main>
+  <section class="talk" aria-label="Ask and answer">
+    <figure id="you">
+      <video id="camera" playsinline muted></video>
+      <div class="cover" id="consent">
+        <h2>Sign your tax question</h2>
+        <p>You will see three IRS videos signed by real people. You choose the one that helps.</p>
+        <p class="small">Your camera video goes to <strong>Sign-Speak</strong>, a company whose AI turns ASL into text. This page does not save your video. By starting, you agree to Sign-Speak’s
+          <a href="https://www.sign-speak.com/legal/customer" target="_blank" rel="noopener">user agreement</a> and
+          <a href="https://www.sign-speak.com/legal/privacy" target="_blank" rel="noopener">privacy policy</a>.</p>
+        <button type="button" id="start" class="go">I agree. Turn on my camera</button>
+        <button type="button" id="example" class="quiet">Show me an example</button>
+      </div>
+      <figcaption id="you-name">You</figcaption>
+    </figure>
+
+    <figure id="them">
+      <div id="screen">
+        <img src="https://i.ytimg.com/vi/LstwbSg2eaY/hqdefault.jpg" alt="A woman from the IRS, signing">
+      </div>
+      <figcaption id="them-name">A person from the IRS</figcaption>
+    </figure>
+  </section>
+
+  <p id="status" role="status" aria-live="polite"></p>
+  <p id="understood" hidden><span>I understood:</span> <q id="text"></q> <button type="button" id="again" class="quiet">Sign it again</button></p>
+
+  <section id="choices" hidden aria-labelledby="choose">
+    <h2 id="choose">Which one helps you?</h2>
+    <ul id="cards"></ul>
+    <button type="button" id="none" class="quiet">None of these</button>
+  </section>
+
+  <section id="person" hidden aria-labelledby="person-title">
+    <h2 id="person-title">Talk to a person</h2>
+    <ul>
+      <li><strong>Call the IRS with your video relay service:</strong> 800-829-1040. <button type="button" class="quiet" data-play="CFoRU7NH-o0">Watch how in ASL</button></li>
+      <li><strong>TTY:</strong> 800-829-4059</li>
+      <li><strong>Free help with your tax return:</strong> ask for an ASL interpreter at a volunteer site. <a href="https://www.irs.gov/vita" target="_blank" rel="noopener">Find a site</a> <button type="button" class="quiet" data-play="RYQmG46ZBtM">Watch in ASL</button></li>
+    </ul>
+  </section>
+
+  <section id="all" hidden aria-labelledby="all-title">
+    <h2 id="all-title">All videos</h2>
+    <label>Search in English <input id="filter" type="search" autocomplete="off"></label>
+    <ul id="library"></ul>
+  </section>
+</main>
+
+<footer>
+  <p>The videos are made by the IRS and play from its own YouTube channel. This site is not the IRS. It finds videos. It does not give tax advice, and it can pick the wrong ones.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

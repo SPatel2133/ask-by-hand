@@ -1,0 +1,1355 @@
+{
+ "how": "Word for word from usa.gov and Money Stack Exchange (CC BY-SA), collected 2026-12-24 by tools/collect-fresh.py. Two helpers labelled them separately from the video scripts, without seeing the search or each other. Only questions where both chose the same video are scored.",
+ "items": [
+  {
+   "id": "new-1",
+   "question": "How to check and change your tax withholding",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/check-tax-withholding",
+   "first": "yLjisqkknHA",
+   "second": "yLjisqkknHA",
+   "video": "yLjisqkknHA"
+  },
+  {
+   "id": "new-2",
+   "question": "Who is eligible for the Earned Income Tax Credit?",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/earned-income-credit",
+   "first": "hJagjLycxoI",
+   "second": "hJagjLycxoI",
+   "video": "hJagjLycxoI"
+  },
+  {
+   "id": "new-3",
+   "question": "How to file for a tax extension",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/federal-tax-extensions",
+   "first": "ndhqb8KbY3k",
+   "second": "ndhqb8KbY3k",
+   "video": "ndhqb8KbY3k"
+  },
+  {
+   "id": "new-4",
+   "question": "How to pay taxes in installments",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/federal-tax-extensions",
+   "first": "AI-8QWh5WfM",
+   "second": "AI-8QWh5WfM",
+   "video": "AI-8QWh5WfM"
+  },
+  {
+   "id": "new-5",
+   "question": "Where to mail federal tax forms",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/federal-tax-forms",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-6",
+   "question": "How to file your federal income tax return",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/file-federal-taxes",
+   "first": "byptBf2ve78",
+   "second": "byptBf2ve78",
+   "video": "byptBf2ve78"
+  },
+  {
+   "id": "new-7",
+   "question": "How to file a federal tax return if you live outside the U.S.",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/file-federal-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-8",
+   "question": "What to do if your W-2 form is incorrect, stolen, or you never received it",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/get-tax-forms",
+   "first": "p2bQ1zNGo0A",
+   "second": "p2bQ1zNGo0A",
+   "video": "p2bQ1zNGo0A"
+  },
+  {
+   "id": "new-9",
+   "question": "Where to find free tax preparation services and advice",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/help-filing-taxes",
+   "first": "YRI30K2uwgc",
+   "second": "YRI30K2uwgc",
+   "video": "YRI30K2uwgc"
+  },
+  {
+   "id": "new-10",
+   "question": "Who to contact to dispute an IRS tax bill",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/resolve-tax-disputes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-11",
+   "question": "What to do if you receive a CP14 notice from the IRS",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/resolve-tax-disputes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-12",
+   "question": "How to pay and get help with state and local taxes",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/state-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-13",
+   "question": "How to set up a direct deposit for your tax refund",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/tax-refund-direct-deposit",
+   "first": "13D9CrREenc",
+   "second": "13D9CrREenc",
+   "video": "13D9CrREenc"
+  },
+  {
+   "id": "new-14",
+   "question": "How to recover your refund if your direct deposit information is incorrect",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/tax-refund-direct-deposit",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-15",
+   "question": "Why your tax refund may be lower than expected",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/tax-refund-offset",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-16",
+   "question": "If you never received your tax refund",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/unclaimed-tax-refunds",
+   "first": "LstwbSg2eaY",
+   "second": "LstwbSg2eaY",
+   "video": "LstwbSg2eaY"
+  },
+  {
+   "id": "new-17",
+   "question": "If you cannot get your refund status after checking online",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/unclaimed-tax-refunds",
+   "first": "LstwbSg2eaY",
+   "second": "LstwbSg2eaY",
+   "video": "LstwbSg2eaY"
+  },
+  {
+   "id": "new-18",
+   "question": "If you moved after filing your return",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/unclaimed-tax-refunds",
+   "first": "wOwlx__5HsM",
+   "second": "wOwlx__5HsM",
+   "video": "wOwlx__5HsM"
+  },
+  {
+   "id": "new-19",
+   "question": "If you received a CP237A notice from the IRS",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/unclaimed-tax-refunds",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-20",
+   "question": "How to get your W-2 if you did not receive one",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/w2-form",
+   "first": "p2bQ1zNGo0A",
+   "second": "p2bQ1zNGo0A",
+   "video": "p2bQ1zNGo0A"
+  },
+  {
+   "id": "new-21",
+   "question": "How to correct a W-2",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/w2-form",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-22",
+   "question": "What to do if your W-2 was stolen",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/w2-form",
+   "first": "none",
+   "second": "hLImhh11q8E",
+   "video": null
+  },
+  {
+   "id": "new-23",
+   "question": "How to file or correct a W-2 if you are an employer",
+   "source": "usa.gov",
+   "page": "https://www.usa.gov/w2-form",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-24",
+   "question": "Does my tax refund need to be as close to zero dollars as possible?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/60368/does-my-tax-refund-need-to-be-as-close-to-zero-dollars-as-possible",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-25",
+   "question": "How does the government shutdown affect tax returns?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/103761/how-does-the-government-shutdown-affect-tax-returns",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-26",
+   "question": "My tax refund is exactly $3000. Did I hit a cap?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/90936/my-tax-refund-is-exactly-3000-did-i-hit-a-cap",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-27",
+   "question": "How bad would a leaked tax return be?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/152454/how-bad-would-a-leaked-tax-return-be",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-28",
+   "question": "Are tax federal or state tax refunds taxable in the next tax year?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/24766/are-tax-federal-or-state-tax-refunds-taxable-in-the-next-tax-year",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-29",
+   "question": "Can I file early and use refund for last year's IRA contribution?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/58122/can-i-file-early-and-use-refund-for-last-years-ira-contribution",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-30",
+   "question": "Does overpaying estimated taxes lead to loss of non-refundable tax credit?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/145022/does-overpaying-estimated-taxes-lead-to-loss-of-non-refundable-tax-credit",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-31",
+   "question": "Is my tax return refund unsually late?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/115812/is-my-tax-return-refund-unsually-late",
+   "first": "LstwbSg2eaY",
+   "second": "LstwbSg2eaY",
+   "video": "LstwbSg2eaY"
+  },
+  {
+   "id": "new-32",
+   "question": "Can I claim moving expenses if I my company paid for the relocation?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/76213/can-i-claim-moving-expenses-if-i-my-company-paid-for-the-relocation",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-33",
+   "question": "Is Maryland's Wynne Tax Refund taxable on my federal return?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/75547/is-marylands-wynne-tax-refund-taxable-on-my-federal-return",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-34",
+   "question": "I messed up on my tax return... what do I do now?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/8990/i-messed-up-on-my-tax-return-what-do-i-do-now",
+   "first": "7nQNjO3NSXg",
+   "second": "7nQNjO3NSXg",
+   "video": "7nQNjO3NSXg"
+  },
+  {
+   "id": "new-35",
+   "question": "How to minimize over-withholding of taxes",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/61048/how-to-minimize-over-withholding-of-taxes",
+   "first": "yLjisqkknHA",
+   "second": "yLjisqkknHA",
+   "video": "yLjisqkknHA"
+  },
+  {
+   "id": "new-36",
+   "question": "How much of my state income tax refund is considered taxable income?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/88698/how-much-of-my-state-income-tax-refund-is-considered-taxable-income",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-37",
+   "question": "If I claim a dependent who owes back taxes, is my refund at risk?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/75562/if-i-claim-a-dependent-who-owes-back-taxes-is-my-refund-at-risk",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-38",
+   "question": "What happens if the IRS owe me refund, but I file my taxes after the extension deadline of Oct 15?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/115538/what-happens-if-the-irs-owe-me-refund-but-i-file-my-taxes-after-the-extension-d",
+   "first": "UuOMnw4w3aU",
+   "second": "UuOMnw4w3aU",
+   "video": "UuOMnw4w3aU"
+  },
+  {
+   "id": "new-39",
+   "question": "How do I claim moving tax deductions in new year?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/26812/how-do-i-claim-moving-tax-deductions-in-new-year",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-40",
+   "question": "When will I get my Federal refund if I file today, given the deadline has been extended to July 15th?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/123328/when-will-i-get-my-federal-refund-if-i-file-today-given-the-deadline-has-been-e",
+   "first": "LstwbSg2eaY",
+   "second": "LstwbSg2eaY",
+   "video": "LstwbSg2eaY"
+  },
+  {
+   "id": "new-41",
+   "question": "What do I do if an IRS check doesn't arrive?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/101038/what-do-i-do-if-an-irs-check-doesnt-arrive",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-42",
+   "question": "Why would one W-2 give so much more back than the other?",
+   "source": "Money Stack Exchange, income-tax-refund",
+   "page": "https://money.stackexchange.com/questions/43948/why-would-one-w-2-give-so-much-more-back-than-the-other",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-43",
+   "question": "I forgot to include $10 in interest in my tax return. My tax liability did not change. Should I file an amended return?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/155088/i-forgot-to-include-10-in-interest-in-my-tax-return-my-tax-liability-did-not-c",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-44",
+   "question": "In 2025 tax return, should I use numbers from the original or amended 2024 return if 2024 amendmend is not accepted yet?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/169417/in-2025-tax-return-should-i-use-numbers-from-the-original-or-amended-2024-retur",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-45",
+   "question": "I need to amend my return but I already received check from IRS with my refund. Should I cash it out now or wait until I amend my return?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/78968/i-need-to-amend-my-return-but-i-already-received-check-from-irs-with-my-refund",
+   "first": "7nQNjO3NSXg",
+   "second": "7nQNjO3NSXg",
+   "video": "7nQNjO3NSXg"
+  },
+  {
+   "id": "new-46",
+   "question": "In what circumstances, if any, is it advisable to file 1040-X before the original return is processed?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/133050/in-what-circumstances-if-any-is-it-advisable-to-file-1040-x-before-the-origina",
+   "first": "7nQNjO3NSXg",
+   "second": "7nQNjO3NSXg",
+   "video": "7nQNjO3NSXg"
+  },
+  {
+   "id": "new-47",
+   "question": "What are the potential penalties for filing an erroneous tax return, if I amend the return immediately?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/13339/what-are-the-potential-penalties-for-filing-an-erroneous-tax-return-if-i-amend",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-48",
+   "question": "Paid part of my state refund back last year; now must declare the initial amount as income?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/20615/paid-part-of-my-state-refund-back-last-year-now-must-declare-the-initial-amount",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-49",
+   "question": "Am I required to amend my tax return if I overpaid my taxes?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/107968/am-i-required-to-amend-my-tax-return-if-i-overpaid-my-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-50",
+   "question": "Should amended taxes be filed if refund remains unchanged?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/59129/should-amended-taxes-be-filed-if-refund-remains-unchanged",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-51",
+   "question": "If I amend my federal tax return before I file my state taxes, what do I do?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/20767/if-i-amend-my-federal-tax-return-before-i-file-my-state-taxes-what-do-i-do",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-52",
+   "question": "Do I file 1040 when amending if 1040 has not changed?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/16521/do-i-file-1040-when-amending-if-1040-has-not-changed",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-53",
+   "question": "I filed my taxes not knowing I was being claimed as a dependent meaning that the Head of Household will have more deducted than before",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/162108/i-filed-my-taxes-not-knowing-i-was-being-claimed-as-a-dependent-meaning-that-the",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-54",
+   "question": "Do I have to pay my tax balance while my amended return is being processed?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/109968/do-i-have-to-pay-my-tax-balance-while-my-amended-return-is-being-processed",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-55",
+   "question": "How to amend an amended return?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/46670/how-to-amend-an-amended-return",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-56",
+   "question": "Amended return (dead or alive): What address or addresses to use for various forms?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/106894/amended-return-dead-or-alive-what-address-or-addresses-to-use-for-various-for",
+   "first": "none",
+   "second": "7nQNjO3NSXg",
+   "video": null
+  },
+  {
+   "id": "new-57",
+   "question": "529 college saving plan only affect state tax return but not federal tax return, correct?",
+   "source": "Money Stack Exchange, amended-tax-return",
+   "page": "https://money.stackexchange.com/questions/140583/529-college-saving-plan-only-affect-state-tax-return-but-not-federal-tax-return",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-58",
+   "question": "If I overpay estimated taxes in Q1, am I allowed to underpay in the other quarters?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/156385/if-i-overpay-estimated-taxes-in-q1-am-i-allowed-to-underpay-in-the-other-quarte",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-59",
+   "question": "Why are estimated taxes due \"one month early\" for the 2nd and 3rd quarters only?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/26472/why-are-estimated-taxes-due-one-month-early-for-the-2nd-and-3rd-quarters-only",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-60",
+   "question": "Why pay estimated taxes?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/86507/why-pay-estimated-taxes",
+   "first": "lcCWObnwMJI",
+   "second": "lcCWObnwMJI",
+   "video": "lcCWObnwMJI"
+  },
+  {
+   "id": "new-61",
+   "question": "US, estimated taxes - but for first filing?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/90822/us-estimated-taxes-but-for-first-filing",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-62",
+   "question": "Will I be penalized for not making an estimated payment in the first quarter for a side gig that started in the second quarter?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/150498/will-i-be-penalized-for-not-making-an-estimated-payment-in-the-first-quarter-for",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-63",
+   "question": "Is there a penalty to withholding more taxes at the end of the year?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/93692/is-there-a-penalty-to-withholding-more-taxes-at-the-end-of-the-year",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-64",
+   "question": "Is there a threshold at which estimated taxes must be paid electronically?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/17007/is-there-a-threshold-at-which-estimated-taxes-must-be-paid-electronically",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-65",
+   "question": "For 2021, What is the most Tax-Advantageous Way to Make a Charitable Donation that is Larger than my AGI?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/137807/for-2021-what-is-the-most-tax-advantageous-way-to-make-a-charitable-donation-th",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-66",
+   "question": "Can I make estimated tax payments instead of withholding from my paycheck?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/105853/can-i-make-estimated-tax-payments-instead-of-withholding-from-my-paycheck",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-67",
+   "question": "Am I allowed to make estimated tax payment after deadline",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/75838/am-i-allowed-to-make-estimated-tax-payment-after-deadline",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-68",
+   "question": "Can I pay equal amounts of quarterly tax if my income is uneven?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/138132/can-i-pay-equal-amounts-of-quarterly-tax-if-my-income-is-uneven",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-69",
+   "question": "I missed the last estimated tax for 2020, where to pay then?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/136162/i-missed-the-last-estimated-tax-for-2020-where-to-pay-then",
+   "first": "lcCWObnwMJI",
+   "second": "lcCWObnwMJI",
+   "video": "lcCWObnwMJI"
+  },
+  {
+   "id": "new-70",
+   "question": "How to calculate my estimated taxes. 1099 MISC + Self Employment",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/64711/how-to-calculate-my-estimated-taxes-1099-misc-self-employment",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-71",
+   "question": "Why did I get MI-1040ES - Michigan Estimated Income Tax for Individuals form in the mail?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/161016/why-did-i-get-mi-1040es-michigan-estimated-income-tax-for-individuals-form-in",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-72",
+   "question": "Can you pay \"taxes as you go\" in the US?",
+   "source": "Money Stack Exchange, estimated-taxes",
+   "page": "https://money.stackexchange.com/questions/133061/can-you-pay-taxes-as-you-go-in-the-us",
+   "first": "lcCWObnwMJI",
+   "second": "lcCWObnwMJI",
+   "video": "lcCWObnwMJI"
+  },
+  {
+   "id": "new-73",
+   "question": "I am a Canadian resident who wants to gift my Adult US child CAD$175K. What are the tax implications?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/73958/i-am-a-canadian-resident-who-wants-to-gift-my-adult-us-child-cad175k-what-are",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-74",
+   "question": "How could George Clooney have paid his friends' taxes?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/88255/how-could-george-clooney-have-paid-his-friends-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-75",
+   "question": "I am distributing an inheritance based on verbal bequests. Is this considered a gift that must be reported to the IRS?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/85074/i-am-distributing-an-inheritance-based-on-verbal-bequests-is-this-considered-a",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-76",
+   "question": "Do I pay gift taxes in US, if I send money (>$15000) to my father in India?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/130926/do-i-pay-gift-taxes-in-us-if-i-send-money-15000-to-my-father-in-india",
+   "first": "01AoqUoiDgI",
+   "second": "01AoqUoiDgI",
+   "video": "01AoqUoiDgI"
+  },
+  {
+   "id": "new-77",
+   "question": "Can you gift someone money for purpose of investing to avoid capital gains upon inheritance?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/100659/can-you-gift-someone-money-for-purpose-of-investing-to-avoid-capital-gains-upon",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-78",
+   "question": "Dad gifting me a house for 2 years, how to deal with taxes?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/81527/dad-gifting-me-a-house-for-2-years-how-to-deal-with-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-79",
+   "question": "Father wants to gift child with approx $200k. Smartest way from USA tax perspective?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/12832/father-wants-to-gift-child-with-approx-200k-smartest-way-from-usa-tax-perspect",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-80",
+   "question": "If I repaid a monetary gift, is still considered a gift by the IRS?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/26352/if-i-repaid-a-monetary-gift-is-still-considered-a-gift-by-the-irs",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-81",
+   "question": "Is it a gift or not?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/66495/is-it-a-gift-or-not",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-82",
+   "question": "How to avoid having my father's down payment assistance get taxed as a gift",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/14401/how-to-avoid-having-my-fathers-down-payment-assistance-get-taxed-as-a-gift",
+   "first": "none",
+   "second": "01AoqUoiDgI",
+   "video": null
+  },
+  {
+   "id": "new-83",
+   "question": "Does IRS count paying mortgage principal as taxable income from family?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/103199/does-irs-count-paying-mortgage-principal-as-taxable-income-from-family",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-84",
+   "question": "How does tax work with donations?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/38817/how-does-tax-work-with-donations",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-85",
+   "question": "Should I take out a loan vs pay off with mother's help?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/8812/should-i-take-out-a-loan-vs-pay-off-with-mothers-help",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-86",
+   "question": "Does a gift to a baby that's accepted by a parent count as a gift to the parent?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/73741/does-a-gift-to-a-baby-thats-accepted-by-a-parent-count-as-a-gift-to-the-parent",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-87",
+   "question": "When funding a trust does the gift tax exemption apply?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/8458/when-funding-a-trust-does-the-gift-tax-exemption-apply",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-88",
+   "question": "What are the US gift tax rules for gifts from non-US persons?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/2201/what-are-the-us-gift-tax-rules-for-gifts-from-non-us-persons",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-89",
+   "question": "Can yearly tax free gifts to a person in the U.S. be sent in multiple checks?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/84271/can-yearly-tax-free-gifts-to-a-person-in-the-u-s-be-sent-in-multiple-checks",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-90",
+   "question": "How much in gifts can I receive per year in the US?",
+   "source": "Money Stack Exchange, gift-tax",
+   "page": "https://money.stackexchange.com/questions/30228/how-much-in-gifts-can-i-receive-per-year-in-the-us",
+   "first": "lIY_WrGoLYc",
+   "second": "lIY_WrGoLYc",
+   "video": "lIY_WrGoLYc"
+  },
+  {
+   "id": "new-91",
+   "question": "Does having several kids really mean I don't pay any federal taxes?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/136089/does-having-several-kids-really-mean-i-dont-pay-any-federal-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-92",
+   "question": "Can you be penalized for setting an arbitrarily high number of allowances on your W-4?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/86902/can-you-be-penalized-for-setting-an-arbitrarily-high-number-of-allowances-on-you",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-93",
+   "question": "If someone could claim me as a dependent, but they will not, am I required to check the \"Someone can claim me...\" box on my 1040?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/134680/if-someone-could-claim-me-as-a-dependent-but-they-will-not-am-i-required-to-ch",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-94",
+   "question": "Can I use a Mortgage Interest Statement Form 1098 to reduce my taxes?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/154771/can-i-use-a-mortgage-interest-statement-form-1098-to-reduce-my-taxes",
+   "first": "QF4TY7JVfbM",
+   "second": "QF4TY7JVfbM",
+   "video": "QF4TY7JVfbM"
+  },
+  {
+   "id": "new-95",
+   "question": "Is there any program American can take advantage of to help offset childcare costs during Covid-19?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/134274/is-there-any-program-american-can-take-advantage-of-to-help-offset-childcare-cos",
+   "first": "4bQuygyHrXM",
+   "second": "TxgNzyfxCzI",
+   "video": null
+  },
+  {
+   "id": "new-96",
+   "question": "How does a Child Tax Credit work to reduce my taxes?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/121208/how-does-a-child-tax-credit-work-to-reduce-my-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-97",
+   "question": "When do I include solar credits on my taxes if they are contracted and installed in different years?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/155941/when-do-i-include-solar-credits-on-my-taxes-if-they-are-contracted-and-installed",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-98",
+   "question": "Does “sales price” include sales tax for the IRS Used Clean Vehicle Credit?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/158053/does-sales-price-include-sales-tax-for-the-irs-used-clean-vehicle-credit",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-99",
+   "question": "In which order are tax credits calculated if you earn both refundable and non-refundable?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/132179/in-which-order-are-tax-credits-calculated-if-you-earn-both-refundable-and-non-re",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-100",
+   "question": "Can HealthCare.gov force-change my plan variant mid-year due to an income increase?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/170054/can-healthcare-gov-force-change-my-plan-variant-mid-year-due-to-an-income-increa",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-101",
+   "question": "Can an unmarried couple each claim half of the federal EV-tax credit?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/28853/can-an-unmarried-couple-each-claim-half-of-the-federal-ev-tax-credit",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-102",
+   "question": "We get receipts from our child care provider. Can we still claim a tax benefit even though they're not licensed?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/247/we-get-receipts-from-our-child-care-provider-can-we-still-claim-a-tax-benefit-e",
+   "first": "TxgNzyfxCzI",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-103",
+   "question": "U.S. income tax & charitable donations: How much is income tax reduced by donations?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/745/u-s-income-tax-charitable-donations-how-much-is-income-tax-reduced-by-donati",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-104",
+   "question": "Will I receive money back from the IRS if I buy an EV?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/164344/will-i-receive-money-back-from-the-irs-if-i-buy-an-ev",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-105",
+   "question": "Why does the credit for prior year AMT exist?",
+   "source": "Money Stack Exchange, tax-credit",
+   "page": "https://money.stackexchange.com/questions/154735/why-does-the-credit-for-prior-year-amt-exist",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-106",
+   "question": "I have sole custody of my child but the child's father's brother claimed him as a tax deduction",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/76373/i-have-sole-custody-of-my-child-but-the-childs-fathers-brother-claimed-him-as",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-107",
+   "question": "Why are businesses allowed to deduct expenses from their income, while individuals generally cannot?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/33634/why-are-businesses-allowed-to-deduct-expenses-from-their-income-while-individua",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-108",
+   "question": "How can I achieve a 13% U.S. Federal tax rate?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/77407/how-can-i-achieve-a-13-u-s-federal-tax-rate",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-109",
+   "question": "Is the Standard Deduction better than Itemized when both are the same amount?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/107843/is-the-standard-deduction-better-than-itemized-when-both-are-the-same-amount",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-110",
+   "question": "Why did the federal government ever allow taxpayers to deduct their state taxes from their federal taxes?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/103813/why-did-the-federal-government-ever-allow-taxpayers-to-deduct-their-state-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-111",
+   "question": "Someone offered tax deductible donation as a payment method for something I am selling. Am I getting scammed?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/153063/someone-offered-tax-deductible-donation-as-a-payment-method-for-something-i-am-s",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-112",
+   "question": "Is it worth saving HSA funds until retirement?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/79058/is-it-worth-saving-hsa-funds-until-retirement",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-113",
+   "question": "Can I expense when buying my own lunch",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/87925/can-i-expense-when-buying-my-own-lunch",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-114",
+   "question": "The Government might have seized my investment assets, how do I treat them on my tax return?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/154913/the-government-might-have-seized-my-investment-assets-how-do-i-treat-them-on-my",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-115",
+   "question": "What's my tax situation if I earned $20k, age 22, and live with parents?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/88456/whats-my-tax-situation-if-i-earned-20k-age-22-and-live-with-parents",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-116",
+   "question": "If I donate depreciated stock to charity, can I deduct both the market value and the capital loss?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/31054/if-i-donate-depreciated-stock-to-charity-can-i-deduct-both-the-market-value-and",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-117",
+   "question": "Should I choose Itemized or Standard deduction?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/105999/should-i-choose-itemized-or-standard-deduction",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-118",
+   "question": "Why would a previous year's tax deductions affect the current year's taxes?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/94201/why-would-a-previous-years-tax-deductions-affect-the-current-years-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-119",
+   "question": "How does giving to charity work?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/8744/how-does-giving-to-charity-work",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-120",
+   "question": "Will I owe any taxes if I can write off every cent?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/33309/will-i-owe-any-taxes-if-i-can-write-off-every-cent",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-121",
+   "question": "Mortgage or not?",
+   "source": "Money Stack Exchange, tax-deduction",
+   "page": "https://money.stackexchange.com/questions/46936/mortgage-or-not",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-122",
+   "question": "What US tax laws apply to a 13 year old game developer?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/67987/what-us-tax-laws-apply-to-a-13-year-old-game-developer",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-123",
+   "question": "In USA, can I set up a one-person corporation and pay myself mainly through dividends?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/74983/in-usa-can-i-set-up-a-one-person-corporation-and-pay-myself-mainly-through-divi",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-124",
+   "question": "When should I start an LLC for my side work?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/804/when-should-i-start-an-llc-for-my-side-work",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-125",
+   "question": "Do I need to pay taxes as a food delivery worker if I make less than $12,000 in a year?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/131690/do-i-need-to-pay-taxes-as-a-food-delivery-worker-if-i-make-less-than-12-000-in",
+   "first": "none",
+   "second": "lcCWObnwMJI",
+   "video": null
+  },
+  {
+   "id": "new-126",
+   "question": "15% tax on $7.5k earnings. Is that right?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/106787/15-tax-on-7-5k-earnings-is-that-right",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-127",
+   "question": "Offered a job: Should I go as consultant / independent contractor, or employee?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/925/offered-a-job-should-i-go-as-consultant-independent-contractor-or-employee",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-128",
+   "question": "Can an Uber driver deduct food expenses?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/166122/can-an-uber-driver-deduct-food-expenses",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-129",
+   "question": "How much should a hobby business make to be worth the effort for taxes?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/76230/how-much-should-a-hobby-business-make-to-be-worth-the-effort-for-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-130",
+   "question": "When to claim check dated in one year but received the next",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/155982/when-to-claim-check-dated-in-one-year-but-received-the-next",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-131",
+   "question": "Full-time work + running small side business: Best business structure for taxes?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/2972/full-time-work-running-small-side-business-best-business-structure-for-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-132",
+   "question": "How do taxes work with donations made to an individual, e.g. for free software I wrote?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/24122/how-do-taxes-work-with-donations-made-to-an-individual-e-g-for-free-software-i",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-133",
+   "question": "I'm self-employed with my own LLC. How should I pay myself, given my situation?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/5515/im-self-employed-with-my-own-llc-how-should-i-pay-myself-given-my-situation",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-134",
+   "question": "Freelancers in the US: pay estimated quarterly taxes or pay when you file?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/2430/freelancers-in-the-us-pay-estimated-quarterly-taxes-or-pay-when-you-file",
+   "first": "lcCWObnwMJI",
+   "second": "lcCWObnwMJI",
+   "video": "lcCWObnwMJI"
+  },
+  {
+   "id": "new-135",
+   "question": "What are the benefits and downsides to an LLC vs. Sole Proprietorship vs. Individiual?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/1021/what-are-the-benefits-and-downsides-to-an-llc-vs-sole-proprietorship-vs-indivi",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-136",
+   "question": "Save a dollar for house downpayment or put it in an individual 401(k)?",
+   "source": "Money Stack Exchange, self-employment",
+   "page": "https://money.stackexchange.com/questions/22757/save-a-dollar-for-house-downpayment-or-put-it-in-an-individual-401k",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-137",
+   "question": "In the USA, why is the Free File software only available for people earning less than $62k?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/58574/in-the-usa-why-is-the-free-file-software-only-available-for-people-earning-less",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-138",
+   "question": "Is one spouse responsible if other failed to file taxes",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/118128/is-one-spouse-responsible-if-other-failed-to-file-taxes",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-139",
+   "question": "How do I deal with an erroneously large refund?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/108104/how-do-i-deal-with-an-erroneously-large-refund",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-140",
+   "question": "How to handle the Equifax Breach this tax season?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/88119/how-to-handle-the-equifax-breach-this-tax-season",
+   "first": "hLImhh11q8E",
+   "second": "hLImhh11q8E",
+   "video": "hLImhh11q8E"
+  },
+  {
+   "id": "new-141",
+   "question": "How is the taxable value of a goat determined?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/87645/how-is-the-taxable-value-of-a-goat-determined",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-142",
+   "question": "Robocall claiming to be IRS saying they are about to sue - Is it legit?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/55088/robocall-claiming-to-be-irs-saying-they-are-about-to-sue-is-it-legit",
+   "first": "v2DyeW1-5Dg",
+   "second": "v2DyeW1-5Dg",
+   "video": "v2DyeW1-5Dg"
+  },
+  {
+   "id": "new-143",
+   "question": "Can my employer limit my maximum 401k contribution amount (below the IRS limit)?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/18861/can-my-employer-limit-my-maximum-401k-contribution-amount-below-the-irs-limit",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-144",
+   "question": "What do I do if my income is just a little too high for \"free file\"?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/91568/what-do-i-do-if-my-income-is-just-a-little-too-high-for-free-file",
+   "first": "P3uqyCO0P_8",
+   "second": "P3uqyCO0P_8",
+   "video": "P3uqyCO0P_8"
+  },
+  {
+   "id": "new-145",
+   "question": "Why would the IRS ask for birth certificates or even audit a small tax return?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/106119/why-would-the-irs-ask-for-birth-certificates-or-even-audit-a-small-tax-return",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-146",
+   "question": "What is the best way to pay large tax amount owed to IRS?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/105138/what-is-the-best-way-to-pay-large-tax-amount-owed-to-irs",
+   "first": "LnWdvyujiUs",
+   "second": "LnWdvyujiUs",
+   "video": "LnWdvyujiUs"
+  },
+  {
+   "id": "new-147",
+   "question": "I haven't filed a return to the IRS in 10 years",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/14047/i-havent-filed-a-return-to-the-irs-in-10-years",
+   "first": "UuOMnw4w3aU",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-148",
+   "question": "Do altcoin trades count as like-kind exchanges? (Deferred capital gains tax)",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/74789/do-altcoin-trades-count-as-like-kind-exchanges-deferred-capital-gains-tax",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-149",
+   "question": "Get a human when calling the IRS hotline 800-829-1040 with a question about your taxes?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/90599/get-a-human-when-calling-the-irs-hotline-800-829-1040-with-a-question-about-your",
+   "first": "none",
+   "second": "none",
+   "video": null
+  },
+  {
+   "id": "new-150",
+   "question": "Will depositing $10k+ checks each month raise red flags with the IRS?",
+   "source": "Money Stack Exchange, irs",
+   "page": "https://money.stackexchange.com/questions/36912/will-depositing-10k-checks-each-month-raise-red-flags-with-the-irs",
+   "first": "none",
+   "second": "none",
+   "video": null
+  }
+ ]
+}
