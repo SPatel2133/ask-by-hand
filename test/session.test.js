@@ -35,3 +35,15 @@ test("one visitor can't use up everybody's credit", () => {
   assert.equal(allowed("someone else", now + 100), true);
   assert.equal(allowed("greedy", now + 61 * 60_000), true);
 });
+
+test("any reply that isn't a proper session is a clear 'refused', never a crash", async () => {
+  const quiet = console.error; console.error = () => {};
+  const odd = ["", "null", "[]", "<html>", "{}", '{"client_secret":null}', '{"client_secret":{}}', '{"client_secret":{"value":7}}', '"text"'];
+  for (const status of [200, 201, 403, 500]) for (const [i, body] of odd.entries()) {
+    const r = await openSession({ who: `odd-${status}-${i}`, env, fetch: async () => new Response(body, { status }) });
+    assert.deepEqual([r.status, r.body.reason], [502, "refused"], `${status} ${body}`);
+  }
+  const r = await openSession({ who: "ice", env, fetch: answer(200, { client_secret: { value: "once" }, ice_servers: null }) });
+  assert.deepEqual(r.body, { secret: "once", iceServers: [] });
+  console.error = quiet;
+});

@@ -41,12 +41,14 @@ export async function openSession({ who, env = process.env, fetch: get = fetch }
   } catch {
     return { status: 502, body: { reason: "unreachable" } };
   }
-  const body = await res.json().catch(() => ({}));
-  if (!res.ok) {
-    console.error("client_secrets", res.status, body.error?.code, body.request_id);
-    return { status: res.status === 402 || body.error?.code === "quota_exceeded" ? 503 : 502, body: { reason: res.status === 402 ? "no-credit" : "refused" } };
+  const body = await res.json().catch(() => null);
+  const secret = body?.client_secret?.value;
+  if (res.ok && typeof secret === "string" && secret) {
+    return { status: 200, body: { secret, iceServers: Array.isArray(body.ice_servers) ? body.ice_servers : [] } };
   }
-  return { status: 200, body: { secret: body.client_secret.value, iceServers: body.ice_servers ?? [] } };
+  console.error("client_secrets", res.status, body?.error?.code, body?.request_id);
+  if (res.status === 402 || body?.error?.code === "quota_exceeded") return { status: 503, body: { reason: "no-credit" } };
+  return { status: 502, body: { reason: "refused" } };
 }
 
 export default async function handler(req, res) {
