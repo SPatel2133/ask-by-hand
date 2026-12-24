@@ -1,0 +1,17 @@
+{
+  "name": "ask-by-hand",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sign a tax question. Get the official video where a person answers it in ASL.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  }
+}
