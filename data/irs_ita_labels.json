@@ -1,0 +1,382 @@
+{
+ "source": "https://www.irs.gov/help/ita, the questions its Interactive Tax Assistant answers, read 2026-12-24",
+ "how": "Labelled from the video scripts alone, before any search code existed. Same rules as irs_faq_labels.json.",
+ "items": [
+  {
+   "n": 0,
+   "question": "Should i file an amended return?",
+   "answer": "video",
+   "videos": [
+    "7nQNjO3NSXg"
+   ]
+  },
+  {
+   "n": 1,
+   "question": "How do i file a deceased person's tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 2,
+   "question": "What is the due date of my federal tax return or am i eligible to request an extension?",
+   "answer": "video",
+   "videos": [
+    "ndhqb8KbY3k",
+    "cMYuiPjkaT0"
+   ]
+  },
+  {
+   "n": 3,
+   "question": "Do i need to file a tax return?",
+   "answer": "video",
+   "videos": [
+    "UuOMnw4w3aU"
+   ]
+  },
+  {
+   "n": 4,
+   "question": "Which form should i use to file my taxes?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 5,
+   "question": "Whom may i claim as a dependent?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 6,
+   "question": "What is my filing status?",
+   "answer": "video",
+   "videos": [
+    "2N8uqag9kcI"
+   ]
+  },
+  {
+   "n": 7,
+   "question": "Do i meet an exception to the additional tax on early distributions from IRAs or retirement plans?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 8,
+   "question": "How do i correct an excess salary deferral to my 401(k)?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 9,
+   "question": "Is my pension or annuity payment taxable?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 10,
+   "question": "Do i need to report the transfer or rollover of an IRA or retirement plan on my tax return?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 11,
+   "question": "Is the distribution from my roth account taxable?",
+   "answer": "video",
+   "videos": [
+    "lIY_WrGoLYc"
+   ]
+  },
+  {
+   "n": 12,
+   "question": "Is the distribution from my traditional sep or simple IRA taxable?",
+   "answer": "video",
+   "videos": [
+    "lIY_WrGoLYc"
+   ]
+  },
+  {
+   "n": 13,
+   "question": "Are my social security or railroad retirement tier i benefits taxable?",
+   "answer": "video",
+   "videos": [
+    "YM8T7p2Cwe0",
+    "lIY_WrGoLYc"
+   ]
+  },
+  {
+   "n": 14,
+   "question": "Are the fees i receive as an executor or administrator of an estate taxable?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 15,
+   "question": "How do i claim my gambling winnings and/or losses?",
+   "answer": "video",
+   "videos": [
+    "yU501EkNmTo"
+   ]
+  },
+  {
+   "n": 16,
+   "question": "Is the gift i received taxable?",
+   "answer": "video",
+   "videos": [
+    "lIY_WrGoLYc"
+   ]
+  },
+  {
+   "n": 17,
+   "question": "Is the inheritance i received taxable?",
+   "answer": "video",
+   "videos": [
+    "lIY_WrGoLYc"
+   ]
+  },
+  {
+   "n": 18,
+   "question": "Is the payment i received for jury duty taxable?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 19,
+   "question": "Are the life insurance proceeds i received taxable?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 20,
+   "question": "Is the prize or award i received taxable?",
+   "answer": "video",
+   "videos": [
+    "1goXXX6GIqg"
+   ]
+  },
+  {
+   "n": 21,
+   "question": "Is my residential rental income taxable and or are my expenses deductible?",
+   "answer": "video",
+   "videos": [
+    "cgzB_KdqWgc"
+   ]
+  },
+  {
+   "n": 22,
+   "question": "Do i include my scholarship fellowship or education grant as income on my tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 23,
+   "question": "Do i have income subject to self employment tax?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 24,
+   "question": "Is my tip income taxable?",
+   "answer": "video",
+   "videos": [
+    "lIY_WrGoLYc",
+    "1goXXX6GIqg"
+   ]
+  },
+  {
+   "n": 25,
+   "question": "Are payments i receive for being unemployed taxable?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 26,
+   "question": "Can i deduct my charitable contributions?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 27,
+   "question": "Can i deduct my medical and dental expenses?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 28,
+   "question": "Can i claim my expenses as miscellaneous itemized deductions on schedule a?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 29,
+   "question": "Can i deduct my mortgage related expenses?",
+   "answer": "video",
+   "videos": [
+    "QF4TY7JVfbM"
+   ]
+  },
+  {
+   "n": 30,
+   "question": "Can i deduct my moving expenses?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 31,
+   "question": "Can i deduct personal taxes that i pay as an itemized deduction on schedule a?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 32,
+   "question": "How much is my standard deduction?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 33,
+   "question": "Can i claim a deduction for student loan interest?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 34,
+   "question": "Are my work related education expenses deductible?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 35,
+   "question": "Am i eligible to claim a credit for adopting a child or to exclude employer provided adoption benefits from my employer?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 36,
+   "question": "Am i eligible to claim the child and dependent care credit?",
+   "answer": "video",
+   "videos": [
+    "TxgNzyfxCzI",
+    "4bQuygyHrXM"
+   ]
+  },
+  {
+   "n": 37,
+   "question": "Does my child/dependent qualify for the child tax credit or the credit for other dependents?",
+   "answer": "video",
+   "videos": [
+    "4bQuygyHrXM"
+   ]
+  },
+  {
+   "n": 38,
+   "question": "Do i qualify for the credit for the elderly or disabled?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 39,
+   "question": "Am i eligible to claim an education credit?",
+   "answer": "video",
+   "videos": [
+    "wlSmZ-cTIFI"
+   ]
+  },
+  {
+   "n": 40,
+   "question": "Do i need to repay the first time homebuyer credit?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 41,
+   "question": "Am i eligible to claim the foreign tax credit?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 42,
+   "question": "Am i eligible to claim the premium tax credit?",
+   "answer": "unclear",
+   "videos": []
+  },
+  {
+   "n": 43,
+   "question": "Do i qualify for the retirement savings contributions credit?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 44,
+   "question": "Is federal income tax withholding required on the disposition of US property interest by a nonresident alien?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 45,
+   "question": "Can i exclude income earned in a foreign country?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 46,
+   "question": "As a nonresident alien are my gambling winnings exempt from federal income tax?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 47,
+   "question": "Am i eligible to apply for an individual taxpayer identification number?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 48,
+   "question": "As a US citizen or resident alien married to a nonresident alien what's my filing status?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 49,
+   "question": "Am i required to file a nonresident alien US individual tax return?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 50,
+   "question": "As a resident or nonresident alien am i required to obtain a departure permit to leave the united states?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 51,
+   "question": "Am i required to make estimated tax payments?",
+   "answer": "video",
+   "videos": [
+    "lcCWObnwMJI"
+   ]
+  },
+  {
+   "n": 52,
+   "question": "How do i report the debt forgiven on my residence due to foreclosure repossession abandonment or because of a loan modification or short sale?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 53,
+   "question": "Do i need to pay the heavy highway vehicle use tax?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 54,
+   "question": "Can i or my spouse claim part of a refund being applied toward a debt owed by the other spouse?",
+   "answer": "none",
+   "videos": []
+  },
+  {
+   "n": 55,
+   "question": "Are my wages exempt from federal income tax withholding?",
+   "answer": "unclear",
+   "videos": []
+  }
+ ]
+}
