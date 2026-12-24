@@ -7,10 +7,10 @@ const at = (f) => new URL(`../data/${f}`, import.meta.url);
 export const read = (f) => JSON.parse(readFileSync(at(f), "utf8"));
 export const videos = read("videos.json");
 
-export function loadSearch() {
+export function loadSearch(list = videos) {
   const bin = readFileSync(at("words.bin"));
   const pieces = readFileSync(at("words.txt"), "utf8").split("\n");
-  return createSearch(videos, createMeaning(pieces, bin.buffer.slice(bin.byteOffset, bin.byteOffset + bin.length)));
+  return createSearch(list, createMeaning(pieces, bin.buffer.slice(bin.byteOffset, bin.byteOffset + bin.length)));
 }
 
 export const questions = Object.entries({ faq: "irs_faq_labels.json", ita: "irs_ita_labels.json" })
