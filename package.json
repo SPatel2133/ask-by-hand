@@ -11,6 +11,7 @@
   "scripts": {
     "start": "node server.js",
     "test": "node --test",
-    "check": "node tools/check-videos.mjs"
+    "check": "node tools/check-videos.mjs",
+    "speed": "node tools/speed.mjs"
   }
 }

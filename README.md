@@ -64,7 +64,9 @@ example replays a real run and says so.
 |---|---|
 | `npm test` | Checks the rules the page relies on |
 | `npm run check` | Asks YouTube whether every video still plays |
-| `node tools/top3.mjs new-34` | Shows the first three videos for one signed question from the second test |
+| `npm run speed` | Times a first visit on a slow phone connection (needs Chrome) |
+| `node tools/second-test.mjs --misses` | Scores the second test again, with every miss |
+| `node tools/page.mjs new-34 wall.png` | Uses the page in Chrome with one signed question from that test, and takes a picture |
 | `node tools/evaluate.mjs unseen iris.5.gaze --misses` | Scores the first test again, with every miss |
 
 ## How it works
