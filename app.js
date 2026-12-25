@@ -9,66 +9,90 @@ const camera = $("camera"), you = $("you");
 
 /* ---------- the wall ---------- */
 
+// Each topic is held by one person from its videos. Seven topics, seven different people.
 const TOPICS = {
-  refund: ["Your refund", "M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"],
-  file: ["Filing and free help", "M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"],
-  pay: ["Paying what you owe", "M3 6h18v12H3zM3 10h18M7 15h4"],
-  letter: ["Scams, letters and audits", "M3 6h18v12H3zM3 7l9 7 9-7"],
-  family: ["Family, home and school", "M4 11l8-7 8 7M6 10v10h12V10M10 20v-6h4v6"],
-  income: ["Income and jobs", "M4 8h16v11H4zM9 8V5h6v3M4 13h16"],
-  business: ["Business and charity", "M4 10v10h16V10M3 10l2-6h14l2 6zM10 20v-5h4v5"],
+  refund: ["Your refund", "LstwbSg2eaY", "M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"],
+  file: ["Filing and free help", "bVfRAUYKusg", "M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"],
+  pay: ["Paying what you owe", "AI-8QWh5WfM", "M3 6h18v12H3zM3 10h18M7 15h4"],
+  letter: ["Scams, letters and audits", "v2DyeW1-5Dg", "M3 6h18v12H3zM3 7l9 7 9-7"],
+  family: ["Family, home and school", "TxgNzyfxCzI", "M4 11l8-7 8 7M6 10v10h12V10M10 20v-6h4v6"],
+  income: ["Income and jobs", "yU501EkNmTo", "M4 8h16v11H4zM9 8V5h6v3M4 13h16"],
+  business: ["Business and charity", "_6pU04V9n0M", "M4 10v10h16V10M3 10l2-6h14l2 6zM10 20v-5h4v5"],
 };
-const icon = (path) => {
+const FRONT = 6; // how many step forward after a question
+const draw = (path, box = "0 0 24 24") => {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("viewBox", box);
   svg.setAttribute("aria-hidden", "true");
-  svg.append(Object.assign(document.createElementNS("http://www.w3.org/2000/svg", "path")));
+  svg.append(document.createElementNS("http://www.w3.org/2000/svg", "path"));
   svg.firstChild.setAttribute("d", path);
   return svg;
 };
 const time = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 const still = matchMedia("(prefers-reduced-motion: reduce)");
 
-// Resting on a tile flips through frames of the video, so you can see who signs before you open it.
-function preview(tile, img, id) {
-  let timer = null;
-  const first = img.src;
-  const stop = () => { clearInterval(timer); timer = null; img.src = first; };
-  const start = () => { let n = 0; if (!timer && !still.matches) timer = setInterval(() => { img.src = `https://i.ytimg.com/vi/${id}/hq${(n++ % 3) + 1}.jpg`; }, 700); };
-  tile.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") start(); });
-  tile.addEventListener("pointerleave", stop);
+// The person, not the slide. The signer's face goes to the same place in every picture, and the captions that are part of
+// the picture end up below the edge. All numbers are shares of the frame's height, which is 100 tall and 80 wide.
+function face(video, soon) {
+  const [x, y, h, end = 0.84] = video.face ?? [0.5, 0.3, 0.2]; // end: where captions begin
+  const size = Math.min(1.6, Math.max(1.08 / end, 0.26 / h)) * 100, wide = (size * 16) / 9;
+  const left = Math.min(0, Math.max(80 - wide, 40 - x * wide)), top = Math.min(-2.5, Math.max(100 - end * size, 32 - y * size));
+  // YouTube's file is 4:3, with a black bar of an eighth above and below the picture.
+  const img = make("img", { src: `https://i.ytimg.com/vi/${video.id}/${video.picture ?? "hqdefault"}.jpg`, alt: "", loading: soon ? "eager" : "lazy", width: 480, height: 360 });
+  for (const [name, value] of Object.entries({ tall: (size * 4) / 3, wide, left, top: top - size / 6 })) img.style.setProperty(`--${name}`, value.toFixed(2));
+  return make("span", { className: "face" }, img);
 }
 
 function tile(video, soon = false) {
-  const img = make("img", { src: `https://i.ytimg.com/vi/${video.id}/${video.picture ?? "hqdefault"}.jpg`, alt: "", loading: soon ? "eager" : "lazy", width: 480, height: 270 });
-  const label = [img, make("b", { textContent: video.title })];
-  if (video.dated) label.push(make("small", { className: "old", textContent: `About ${video.dated}` }));
-  label.push(make("small", { textContent: video.outside ? `${time(video.seconds)}, opens YouTube` : time(video.seconds) }));
+  const picture = face(video, soon);
+  picture.append(make("span", { className: "time" }, draw("M0 0 10 6 0 12z", "0 0 10 12"), time(video.seconds)));
+  const label = [picture, make("b", { textContent: video.title })];
+  if (video.dated) label.push(make("small", { textContent: `About ${video.dated}` }));
+  if (video.outside) label.push(make("small", { textContent: "Opens YouTube" }));
   const button = video.outside
     ? make("a", { className: "tile", href: `https://www.youtube.com/watch?v=${video.id}`, target: "_blank", rel: "noopener" }, ...label)
     : make("button", { type: "button", className: "tile", onclick: () => play(video) }, ...label);
   button.dataset.id = video.id;
-  preview(button, img, video.id);
   return button;
 }
 
 const every = fetch("data/videos.json").then((r) => { if (!r.ok) throw new Error("videos"); return r.json(); });
 const videos = every.then((all) => all.filter((v) => v.topic && !v.gone));
 
+function group(id, title, path, list) {
+  const head = make("div", {}, make("h2", {}, ...(path ? [draw(path)] : []), title), make("p", { className: "count", textContent: `${list.length} videos` }));
+  return make("section", { className: "group", id }, head, make("div", { className: "tiles" }, ...list.map((v) => tile(v))));
+}
+
 async function byTopic() {
   const list = await videos;
-  $("topics").replaceChildren(...Object.entries(TOPICS).map(([key, [name, path]]) => make("a", { href: `#${key}` }, icon(path), name)));
-  $("wall").replaceChildren(...Object.entries(TOPICS).map(([key, [name, path]]) => {
-    const mine = list.filter((v) => v.topic === key).sort((a, b) => a.place - b.place);
-    return make("section", { className: "group", id: key }, make("h2", {}, icon(path), name), make("div", { className: "tiles" }, ...mine.map((v) => tile(v))));
-  }));
+  $("topics").replaceChildren(...Object.entries(TOPICS).map(([key, [name, who]]) =>
+    make("a", { className: "seat", href: `#${key}` }, face(list.find((v) => v.id === who), true), make("b", { textContent: name }))));
+  $("wall").replaceChildren(...Object.entries(TOPICS).map(([key, [name, , path]]) =>
+    group(key, name, path, list.filter((v) => v.topic === key).sort((a, b) => a.place - b.place))));
+  $("near").replaceChildren();
+  $("near").hidden = $("read").hidden = true;
   $("topics").hidden = false;
-  $("read").hidden = true;
+  $("intro").hidden = !$("panel").hidden;
 }
 
 function byDistance(results) {
-  $("wall").replaceChildren(make("section", { className: "group" }, make("h2", { textContent: "Closest to what I read" }), make("div", { className: "tiles" }, ...results.map((r, i) => tile(r.video, i < 8)))));
-  $("topics").hidden = true;
+  $("near").replaceChildren(...results.slice(0, FRONT).map((r) => tile(r.video, true)));
+  $("wall").replaceChildren(group("rest", "Everyone else, closest first", null, results.slice(FRONT).map((r) => r.video)));
+  $("near").hidden = false;
+  $("topics").hidden = $("intro").hidden = true;
+}
+
+// People walk from where they were to where they stand now. Browsers that can't do that, and visitors who asked for
+// less movement, get the new order at once.
+async function walk(ids, change) {
+  const mark = () => ids.forEach((id) => { const t = document.querySelector(`.tile[data-id="${id}"]`); if (t) t.style.viewTransitionName = `person-${id}`; });
+  if (!document.startViewTransition || still.matches || document.hidden) return change();
+  mark();
+  const move = document.startViewTransition(async () => { await change(); mark(); });
+  move.finished.catch(() => {}).then(() => document.querySelectorAll(".tile").forEach((t) => { t.style.viewTransitionName = ""; }));
+  move.ready.catch(() => {});
+  await move.updateCallbackDone;
 }
 
 /* ---------- watching ---------- */
@@ -106,6 +130,8 @@ const search = () => searching ??= Promise.all([every, fetch("data/words/pieces.
   };
 }).catch((e) => { searching = null; throw e; });
 
+// Scrolls only when part of it is out of sight, so the people around your place stay where they are.
+const bring = (e) => { const r = e.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) e.scrollIntoView({ block: "start" }); };
 const say = (text) => { $("status").textContent = text; };
 const PROBLEMS = {
   "too-many": "You have signed many questions this hour. Please try again later.",
@@ -126,7 +152,7 @@ live.then((yes) => { isLive = yes; });
 
 function show(state) {
   you.dataset.state = state;
-  you.hidden = state === "asking";
+  you.hidden = $("who").hidden = state === "asking";
   $("consent").hidden = $("start").hidden = state !== "asking" || !isLive;
   $("example").hidden = state !== "asking";
   $("done").hidden = state !== "signing";
@@ -165,16 +191,21 @@ async function open() {
   if (!a.on()) return;
   search().catch(() => {});
   $("panel").hidden = false;
+  $("intro").hidden = $("read").hidden = true;
   show("asking");
   say(isLive ? "Sign your tax question. The closest videos move to the front." : PROBLEMS["not-open"]);
-  $("panel").scrollIntoView({ block: "start" });
+  bring($("panel"));
   $("status").focus({ preventScroll: true });
 }
 function close() {
   stop();
   if ($("panel").hidden) return;
   $("panel").hidden = true;
-  $("open").focus({ preventScroll: true });
+  // Back to what was in the middle before: the greeting, or the last question.
+  const asked = !$("near").hidden;
+  $("read").hidden = !asked;
+  $("intro").hidden = asked;
+  $(asked ? "again" : "open").focus({ preventScroll: true });
 }
 
 async function ask(a, stream, onReady) {
@@ -182,7 +213,7 @@ async function ask(a, stream, onReady) {
   a.atEnd(() => abort.abort());
   show("connecting");
   say("Connecting…");
-  $("panel").scrollIntoView({ block: "start" });
+  bring($("panel"));
   a.limit(45, () => problem("slow"));
   let call = null;
   const finish = () => { show("reading"); say("Reading…"); a.limit(25, () => problem("slow")); };
@@ -213,12 +244,15 @@ async function arrange(said) {
   let results;
   try { results = await (await search())(text); } catch { if (a.on()) problem("search"); return; }
   if (!a.on()) return;
-  close();
-  $("text").textContent = text;
-  if (results.length) byDistance(results); else await byTopic();
-  $("read").hidden = false;
+  await walk(results.slice(0, FRONT).map((r) => r.video.id), async () => {
+    close();
+    $("text").textContent = text;
+    if (results.length) byDistance(results); else await byTopic();
+    $("read").hidden = false;
+    $("intro").hidden = true;
+  });
   if (!history.state?.read) history.pushState({ read: true }, "");
-  $("read").scrollIntoView({ block: "start" });
+  bring($("read"));
   $("read-title").focus({ preventScroll: true });
   $("news").textContent = `This is what I read: ${text}. The closest videos: ${results.slice(0, 3).map((r) => r.video.title).join("; ") || "none"}.`;
 }
@@ -230,7 +264,7 @@ async function toTopics() {
   $("wall").scrollIntoView({ block: "nearest" });
   $("news").textContent = "All videos, by topic.";
 }
-addEventListener("popstate", () => { if (!$("read").hidden) toTopics(); });
+addEventListener("popstate", () => { if (!$("near").hidden || !$("read").hidden) toTopics(); });
 
 async function withCamera() {
   const a = begin();
@@ -270,7 +304,7 @@ async function withExample() {
     const at = (ms, f) => { const t = setTimeout(f, ms); a.atEnd(() => clearTimeout(t)); };
     show("ready");
     say("Recording of a real run.");
-    $("panel").scrollIntoView({ block: "start" });
+    bring($("panel"));
     camera.play().catch(() => {});
     at(run.signing, () => { show("signing"); $("done").hidden = true; say("Signing seen."); });
     at(run.reading, () => { show("reading"); say("Reading…"); });

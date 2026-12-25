@@ -62,16 +62,30 @@ page("the browser's Back button returns to the topics", "refund", async (p) => {
   assert.equal(await p.run("return document.querySelectorAll('.group').length"), 7);
 });
 
-page("each signing state looks different without colour, and lines are easy to see", "refund", async (p) => {
+page("each signing state looks different without colour, and every text and edge is easy to see", "refund", async (p) => {
   const look = await p.run(`const you = document.getElementById("you"); you.hidden = false; document.getElementById("panel").hidden = false;
     const styles = ["ready", "signing", "reading"].map((s) => { you.dataset.state = s; const c = getComputedStyle(you); return c.borderTopStyle + c.borderTopWidth; });
-    const rgb = (v) => { const e = document.createElement("i"); e.style.color = "var(" + v + ")"; document.body.append(e); const m = getComputedStyle(e).color.match(/\\d+/g).map(Number); e.remove(); return m; };
-    return { styles, line: rgb("--line"), night: rgb("--night"), deep: rgb("--deep") }`);
+    const rgb = (c) => c.match(/[\\d.]+/g).slice(0, 3).map(Number);
+    const field = (e) => { for (; e; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; if (!/, 0\\)|transparent/.test(c)) return rgb(c); } };
+    const texts = [...document.querySelectorAll("h1, h2, p, b, small, a, button, .time, .count")].filter((e) => e.offsetParent && e.textContent.trim());
+    return { styles, texts: texts.map((e) => [e.textContent.trim().slice(0, 30), rgb(getComputedStyle(e).color), field(e)]) }`);
   assert.equal(new Set(look.styles).size, 3, look.styles.join(", "));
   const light = (c) => { const [r, g, b] = c.map((v) => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
   const contrast = (a, b) => { const [x, y] = [light(a), light(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
-  for (const back of ["night", "deep"]) assert.ok(contrast(look.line, look[back]) >= 3, `${contrast(look.line, look[back]).toFixed(2)} on ${back}`);
+  assert.ok(look.texts.length > 80);
+  for (const [text, ink, ground] of look.texts) assert.ok(contrast(ink, ground) >= 7, `"${text}" has ${contrast(ink, ground).toFixed(1)}`);
 });
+
+page("nothing covers the hands of whoever is signing", "refund", async (p) => {
+  await p.recording("refund", { signing: 50, reading: 5000, done: 6000 });
+  await p.run("document.getElementById('open').click()");
+  await p.wait("!document.getElementById('example').hidden");
+  await p.run("document.getElementById('example').click()");
+  await p.wait("document.getElementById('you').dataset.state === 'signing'");
+  const above = await p.run(`const r = document.getElementById("camera").getBoundingClientRect(); const seen = new Set();
+    for (let x = .05; x < 1; x += .1) for (let y = .05; y < 1; y += .1) seen.add(document.elementFromPoint(r.left + r.width * x, r.top + r.height * y)?.id); return [...seen]`);
+  assert.deepEqual(above, ["camera"]);
+}, { width: 390, height: 844 });
 
 test("when the list of videos doesn't load, the page says so and links to the IRS", { skip: hasChrome ? false : "Chrome was not found" }, () =>
   withPage(async (p) => {
@@ -85,3 +99,15 @@ page("what was read is fully on the screen after the wall moves", "Someone calle
   const top = await p.run("return document.getElementById('read-title').getBoundingClientRect().top");
   assert.ok(top >= 4, `the first line starts at ${top}`);
 }, { width: 1280, height: 600 });
+
+for (const [width, height] of [[1280, 600], [1024, 768], [1440, 900], [1920, 1080]]) {
+  page(`everyone in the horseshoe is whole, and nobody overlaps, at ${width}x${height}`, "refund", async (p) => {
+    const { room, boxes } = await p.run(`const box = (e) => { const r = e.getBoundingClientRect(); return { name: e.textContent.trim().slice(0, 24), l: r.left, t: r.top, r: r.right, b: r.bottom }; };
+      return { room: box(document.getElementById("room")), boxes: [...document.querySelectorAll(".seat"), ...document.querySelectorAll("#intro > *")].map(box) }`);
+    assert.equal(boxes.length, 10);
+    for (const a of boxes) {
+      assert.ok(a.l >= 0 && a.r <= width && a.b <= room.b, `${a.name} is cut off`);
+      for (const b of boxes) if (a !== b) assert.ok(a.r <= b.l || b.r <= a.l || a.b <= b.t || b.b <= a.t, `${a.name} overlaps ${b.name}`);
+    }
+  }, { width, height });
+}

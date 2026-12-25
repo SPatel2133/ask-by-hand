@@ -32,7 +32,12 @@
    "What is Form 1040-X for?"
   ],
   "topic": "file",
-  "place": 8
+  "place": 8,
+  "face": [
+   0.264,
+   0.296,
+   0.185
+  ]
  },
  {
   "id": "ls1TvywJgps",
@@ -83,7 +88,12 @@
    "What happens after I mail my proof to the IRS for the audit?"
   ],
   "topic": "letter",
-  "place": 10
+  "place": 10,
+  "face": [
+   0.317,
+   0.244,
+   0.2
+  ]
  },
  {
   "id": "GdC19D_Jzb0",
@@ -111,7 +121,12 @@
    "Can I send the name change for my Social Security card by mail?"
   ],
   "topic": "family",
-  "place": 1
+  "place": 1,
+  "face": [
+   0.303,
+   0.273,
+   0.196
+  ]
  },
  {
   "id": "YyS9mxUdG_U",
@@ -155,7 +170,12 @@
    "What is the difference between an enrolled agent and a preparer without a license?"
   ],
   "topic": "file",
-  "place": 11
+  "place": 11,
+  "face": [
+   0.308,
+   0.273,
+   0.197
+  ]
  },
  {
   "id": "TxgNzyfxCzI",
@@ -184,7 +204,12 @@
    "How do I check if I can get the child and dependent care credit?"
   ],
   "topic": "family",
-  "place": 3
+  "place": 3,
+  "face": [
+   0.288,
+   0.453,
+   0.227
+  ]
  },
  {
   "id": "13D9CrREenc",
@@ -216,7 +241,12 @@
    "What numbers do I need to enter correctly to get direct deposit?"
   ],
   "topic": "refund",
-  "place": 2
+  "place": 2,
+  "face": [
+   0.658,
+   0.273,
+   0.196
+  ]
  },
  {
   "id": "3m00utYuncs",
@@ -239,7 +269,12 @@
    "What kinds of tricks are on the IRS list of 12 to watch out for?"
   ],
   "topic": "letter",
-  "place": 5
+  "place": 5,
+  "face": [
+   0.388,
+   0.304,
+   0.224
+  ]
  },
  {
   "id": "yLjisqkknHA",
@@ -273,7 +308,12 @@
    "Where can I get a new W-4 form?"
   ],
   "topic": "income",
-  "place": 2
+  "place": 2,
+  "face": [
+   0.294,
+   0.319,
+   0.187
+  ]
  },
  {
   "id": "PB7CPE6UkPE",
@@ -308,7 +348,12 @@
    "If I try doing it myself and can't, will the volunteer do it for me?"
   ],
   "topic": "file",
-  "place": 10
+  "place": 10,
+  "face": [
+   0.305,
+   0.267,
+   0.207
+  ]
  },
  {
   "id": "ve4zhoij3S8",
@@ -331,7 +376,12 @@
    "Where can I find official information about the employee retention tax credit?"
   ],
   "topic": "letter",
-  "place": 6
+  "place": 6,
+  "face": [
+   0.672,
+   0.289,
+   0.149
+  ]
  },
  {
   "id": "gbd0gNTpExk",
@@ -362,7 +412,12 @@
   ],
   "dated": "2021",
   "topic": "letter",
-  "place": 7
+  "place": 7,
+  "face": [
+   0.302,
+   0.256,
+   0.163
+  ]
  },
  {
   "id": "hJagjLycxoI",
@@ -401,7 +456,12 @@
    "Does free tax software help me get the worker's credit right?"
   ],
   "topic": "family",
-  "place": 2
+  "place": 2,
+  "face": [
+   0.268,
+   0.324,
+   0.2
+  ]
  },
  {
   "id": "wlSmZ-cTIFI",
@@ -441,7 +501,12 @@
    "When should my college send me the tuition paper?"
   ],
   "topic": "family",
-  "place": 5
+  "place": 5,
+  "face": [
+   0.313,
+   0.293,
+   0.209
+  ]
  },
  {
   "id": "7oGic9zIlhY",
@@ -470,7 +535,12 @@
    "Did the Tax Cuts and Jobs Act change the rules for rewarding staff?"
   ],
   "topic": "business",
-  "place": 5
+  "place": 5,
+  "face": [
+   0.308,
+   0.28,
+   0.211
+  ]
  },
  {
   "id": "lcCWObnwMJI",
@@ -512,7 +582,12 @@
    "What does pay as you go mean for income tax?"
   ],
   "topic": "pay",
-  "place": 6
+  "place": 6,
+  "face": [
+   0.284,
+   0.316,
+   0.181
+  ]
  },
  {
   "id": "ndhqb8KbY3k",
@@ -554,7 +629,12 @@
    "I want more time to file, how do I pay what I expect to owe in the meantime?"
   ],
   "topic": "file",
-  "place": 6
+  "place": 6,
+  "face": [
+   0.291,
+   0.292,
+   0.208
+  ]
  },
  {
   "id": "P3uqyCO0P_8",
@@ -594,7 +674,12 @@
    "I went directly to a tax software website, will it still be free?"
   ],
   "topic": "file",
-  "place": 1
+  "place": 1,
+  "face": [
+   0.282,
+   0.308,
+   0.155
+  ]
  },
  {
   "id": "byptBf2ve78",
@@ -644,7 +729,12 @@
    "Is there a simple overview of filing taxes for someone who has never done it?"
   ],
   "topic": "file",
-  "place": 0
+  "place": 0,
+  "face": [
+   0.253,
+   0.295,
+   0.201
+  ]
  },
  {
   "id": "zAUWcZqY8sg",
@@ -681,7 +771,12 @@
    "What is Form 8822-B used for?"
   ],
   "topic": "business",
-  "place": 1
+  "place": 1,
+  "face": [
+   0.293,
+   0.271,
+   0.207
+  ]
  },
  {
   "id": "CFoRU7NH-o0",
@@ -709,7 +804,13 @@
    "How can a hard of hearing person talk to the IRS by phone?"
   ],
   "topic": "file",
-  "place": 13
+  "place": 13,
+  "face": [
+   0.532,
+   0.304,
+   0.211,
+   0.74
+  ]
  },
  {
   "id": "_6pU04V9n0M",
@@ -734,7 +835,12 @@
    "Can I apply online for my nonprofit to not pay taxes?"
   ],
   "topic": "business",
-  "place": 12
+  "place": 12,
+  "face": [
+   0.391,
+   0.304,
+   0.209
+  ]
  },
  {
   "id": "YRI30K2uwgc",
@@ -767,7 +873,12 @@
    "Is there a place in my community that fills out tax returns for people with lower income?"
   ],
   "topic": "file",
-  "place": 9
+  "place": 9,
+  "face": [
+   0.689,
+   0.253,
+   0.193
+  ]
  },
  {
   "id": "yU501EkNmTo",
@@ -801,7 +912,12 @@
    "What is Form W-2G?"
   ],
   "topic": "income",
-  "place": 6
+  "place": 6,
+  "face": [
+   0.332,
+   0.264,
+   0.196
+  ]
  },
  {
   "id": "wOwlx__5HsM",
@@ -843,7 +959,12 @@
    "I'm planning a wedding, what tax things should I take care of?"
   ],
   "topic": "family",
-  "place": 0
+  "place": 0,
+  "face": [
+   0.295,
+   0.305,
+   0.221
+  ]
  },
  {
   "id": "01AoqUoiDgI",
@@ -874,7 +995,12 @@
    "What is Form 709 for?"
   ],
   "topic": "family",
-  "place": 8
+  "place": 8,
+  "face": [
+   0.665,
+   0.285,
+   0.196
+  ]
  },
  {
   "id": "xC_8qnRrUxg",
@@ -911,7 +1037,12 @@
    "Can a company with fewer than 50 workers still be treated as large?"
   ],
   "topic": "business",
-  "place": 7
+  "place": 7,
+  "face": [
+   0.367,
+   0.271,
+   0.192
+  ]
  },
  {
   "id": "M1ifBCyBUCg",
@@ -942,7 +1073,12 @@
    "Does one worker getting the premium tax credit make my company pay?"
   ],
   "topic": "business",
-  "place": 8
+  "place": 8,
+  "face": [
+   0.285,
+   0.268,
+   0.211
+  ]
  },
  {
   "id": "Fjmp3Fs9UJA",
@@ -978,7 +1114,12 @@
    "Do large employers have to report even if they chose not to offer insurance?"
   ],
   "topic": "business",
-  "place": 9
+  "place": 9,
+  "face": [
+   0.31,
+   0.292,
+   0.201
+  ]
  },
  {
   "id": "RKujnzb39Rs",
@@ -1011,7 +1152,12 @@
    "Does workforce size change the form a self-insured plan uses?"
   ],
   "topic": "business",
-  "place": 10
+  "place": 10,
+  "face": [
+   0.292,
+   0.257,
+   0.195
+  ]
  },
  {
   "id": "iSjW_68up0w",
@@ -1054,7 +1200,12 @@
    "What is the AIR system on IRS.gov used for?"
   ],
   "topic": "business",
-  "place": 11
+  "place": 11,
+  "face": [
+   0.285,
+   0.269,
+   0.209
+  ]
  },
  {
   "id": "m0jA-EfaA60",
@@ -1089,7 +1240,12 @@
    "Can you tell me the different free ways to get tax help and prepare my return?"
   ],
   "topic": "file",
-  "place": 15
+  "place": 15,
+  "face": [
+   0.284,
+   0.296,
+   0.189
+  ]
  },
  {
   "id": "YUgzqbRqbwA",
@@ -1130,7 +1286,12 @@
    "I got a text offering government aid money, can I trust it?"
   ],
   "topic": "letter",
-  "place": 2
+  "place": 2,
+  "face": [
+   0.345,
+   0.325,
+   0.153
+  ]
  },
  {
   "id": "d24jXiOmsss",
@@ -1158,7 +1319,12 @@
    "When are the last tax returns for a closed business due?"
   ],
   "topic": "business",
-  "place": 3
+  "place": 3,
+  "face": [
+   0.265,
+   0.343,
+   0.176
+  ]
  },
  {
   "id": "f1Uh4vgHTno",
@@ -1182,7 +1348,12 @@
    "What should I do if my tax bill is more than I have?"
   ],
   "topic": "pay",
-  "place": 1
+  "place": 1,
+  "face": [
+   0.634,
+   0.271,
+   0.195
+  ]
  },
  {
   "id": "abj5oDhyRUU",
@@ -1217,7 +1388,12 @@
    "How does the IRS usually reach people first?"
   ],
   "topic": "letter",
-  "place": 1
+  "place": 1,
+  "face": [
+   0.287,
+   0.297,
+   0.168
+  ]
  },
  {
   "id": "LnWdvyujiUs",
@@ -1255,7 +1431,12 @@
    "If I use my IRS online account to pay, do I need to sign up and show photo ID, and can I see my history?"
   ],
   "topic": "pay",
-  "place": 3
+  "place": 3,
+  "face": [
+   0.3,
+   0.357,
+   0.209
+  ]
  },
  {
   "id": "SipLW4fO0Ro",
@@ -1287,7 +1468,12 @@
    "How does the i-t-a tool work?"
   ],
   "topic": "file",
-  "place": 14
+  "place": 14,
+  "face": [
+   0.374,
+   0.312,
+   0.176
+  ]
  },
  {
   "id": "3Am0dTvWsTc",
@@ -1312,7 +1498,12 @@
    "My retirement money went into the wrong account by accident, can I still roll it over?"
   ],
   "topic": "income",
-  "place": 7
+  "place": 7,
+  "face": [
+   0.373,
+   0.292,
+   0.235
+  ]
  },
  {
   "id": "nAQi-k1pPYA",
@@ -1362,7 +1553,12 @@
    "What happens if I ignore the letter proposing changes to my return?"
   ],
   "topic": "letter",
-  "place": 8
+  "place": 8,
+  "face": [
+   0.333,
+   0.323,
+   0.204
+  ]
  },
  {
   "id": "aBReSfGiJq8",
@@ -1406,7 +1602,12 @@
    "What happens if I never answer the deficiency notice?"
   ],
   "topic": "letter",
-  "place": 9
+  "place": 9,
+  "face": [
+   0.366,
+   0.307,
+   0.207
+  ]
  },
  {
   "id": "v2DyeW1-5Dg",
@@ -1432,7 +1633,12 @@
    "Does the IRS usually send a letter before anything else, or call?"
   ],
   "topic": "letter",
-  "place": 3
+  "place": 3,
+  "face": [
+   0.256,
+   0.341,
+   0.207
+  ]
  },
  {
   "id": "FoXltBZhZQo",
@@ -1479,7 +1685,12 @@
    "How can I get news about upcoming tax dates for small businesses by signing up?"
   ],
   "topic": "business",
-  "place": 0
+  "place": 0,
+  "face": [
+   0.743,
+   0.259,
+   0.211
+  ]
  },
  {
   "id": "JRTW5gXnyg8",
@@ -1509,7 +1720,12 @@
    "I'm self-employed and keep forgetting when to send deposits, is there a tool?"
   ],
   "topic": "business",
-  "place": 2
+  "place": 2,
+  "face": [
+   0.305,
+   0.275,
+   0.213
+  ]
  },
  {
   "id": "RYQmG46ZBtM",
@@ -1545,7 +1761,12 @@
    "Where is the accessibility page for people with disabilities?"
   ],
   "topic": "file",
-  "place": 12
+  "place": 12,
+  "face": [
+   0.308,
+   0.264,
+   0.204
+  ]
  },
  {
   "id": "YM8T7p2Cwe0",
@@ -1581,7 +1802,12 @@
    "I'm retired and also work, will that make my Social Security taxable?"
   ],
   "topic": "income",
-  "place": 1
+  "place": 1,
+  "face": [
+   0.334,
+   0.299,
+   0.189
+  ]
  },
  {
   "id": "PNEp-vwPW8I",
@@ -1610,7 +1836,12 @@
   ],
   "topic": "file",
   "place": 3,
-  "outside": true
+  "outside": true,
+  "face": [
+   0.275,
+   0.339,
+   0.176
+  ]
  },
  {
   "id": "1goXXX6GIqg",
@@ -1645,7 +1876,12 @@
    "What is miscellaneous income?"
   ],
   "topic": "income",
-  "place": 5
+  "place": 5,
+  "face": [
+   0.364,
+   0.287,
+   0.229
+  ]
  },
  {
   "id": "p2bQ1zNGo0A",
@@ -1681,7 +1917,12 @@
    "Can I use my last pay stub to file taxes?"
   ],
   "topic": "file",
-  "place": 5
+  "place": 5,
+  "face": [
+   0.64,
+   0.304,
+   0.208
+  ]
  },
  {
   "id": "QF4TY7JVfbM",
@@ -1719,7 +1960,12 @@
   "dated": "2018",
   "topic": "family",
   "place": 6,
-  "picture": "hq2"
+  "picture": "hq2",
+  "face": [
+   0.666,
+   0.271,
+   0.197
+  ]
  },
  {
   "id": "AI-8QWh5WfM",
@@ -1759,7 +2005,12 @@
    "Will I know right away if my payment plan is approved?"
   ],
   "topic": "pay",
-  "place": 2
+  "place": 2,
+  "face": [
+   0.319,
+   0.324,
+   0.216
+  ]
  },
  {
   "id": "i6JWKxnoWR8",
@@ -1793,7 +2044,12 @@
    "Can I make a same-day payment through my online account?"
   ],
   "topic": "pay",
-  "place": 4
+  "place": 4,
+  "face": [
+   0.654,
+   0.26,
+   0.157
+  ]
  },
  {
   "id": "-s7VtdIV3L4",
@@ -1838,7 +2094,12 @@
   ],
   "topic": "letter",
   "place": 11,
-  "picture": "hq1"
+  "picture": "hq1",
+  "face": [
+   0.326,
+   0.283,
+   0.167
+  ]
  },
  {
   "id": "cMYuiPjkaT0",
@@ -1874,7 +2135,12 @@
    "What is the failure-to-file penalty and how can I avoid it?"
   ],
   "topic": "pay",
-  "place": 0
+  "place": 0,
+  "face": [
+   0.264,
+   0.363,
+   0.189
+  ]
  },
  {
   "id": "oN5G-J_DVnM",
@@ -1912,7 +2178,12 @@
    "Do teenagers working for the holidays need to file a tax return?"
   ],
   "topic": "income",
-  "place": 3
+  "place": 3,
+  "face": [
+   0.353,
+   0.233,
+   0.184
+  ]
  },
  {
   "id": "B75k7KeHN2Q",
@@ -1950,7 +2221,12 @@
    "How long does it take to verify my information before I can pay at a shop?"
   ],
   "topic": "pay",
-  "place": 5
+  "place": 5,
+  "face": [
+   0.295,
+   0.337,
+   0.169
+  ]
  },
  {
   "id": "hVb-nlii6ho",
@@ -1981,7 +2257,12 @@
    "Could I owe money at tax time because my family size changed and I didn't update my health plan?"
   ],
   "topic": "family",
-  "place": 9
+  "place": 9,
+  "face": [
+   0.372,
+   0.272,
+   0.212
+  ]
  },
  {
   "id": "6ZrIfFp98Hc",
@@ -2009,7 +2290,12 @@
    "Where should I keep copies of important tax documents?"
   ],
   "topic": "family",
-  "place": 10
+  "place": 10,
+  "face": [
+   0.301,
+   0.308,
+   0.165
+  ]
  },
  {
   "id": "hLImhh11q8E",
@@ -2036,7 +2322,12 @@
    "Who are the Security Summit partners warning me about?"
   ],
   "topic": "letter",
-  "place": 4
+  "place": 4,
+  "face": [
+   0.29,
+   0.401,
+   0.175
+  ]
  },
  {
   "id": "c7wESjXziUw",
@@ -2070,7 +2361,12 @@
    "Who do I call about a letter on my employer's annual tax return?"
   ],
   "topic": "business",
-  "place": 4
+  "place": 4,
+  "face": [
+   0.611,
+   0.296,
+   0.164
+  ]
  },
  {
   "id": "UuOMnw4w3aU",
@@ -2112,7 +2408,12 @@
    "Is the government holding money for me if tax was taken from my pay and I never filed?"
   ],
   "topic": "refund",
-  "place": 3
+  "place": 3,
+  "face": [
+   0.256,
+   0.428,
+   0.213
+  ]
  },
  {
   "id": "cgzB_KdqWgc",
@@ -2146,7 +2447,12 @@
    "Where can I find a worksheet about renting a vacation home?"
   ],
   "topic": "family",
-  "place": 7
+  "place": 7,
+  "face": [
+   0.257,
+   0.285,
+   0.189
+  ]
  },
  {
   "id": "bVfRAUYKusg",
@@ -2183,7 +2489,12 @@
    "Can my tax preparer file electronically for me?"
   ],
   "topic": "file",
-  "place": 2
+  "place": 2,
+  "face": [
+   0.272,
+   0.392,
+   0.172
+  ]
  },
  {
   "id": "aKNX2yigVvo",
@@ -2225,7 +2536,12 @@
   ],
   "dated": "2014",
   "topic": "business",
-  "place": 6
+  "place": 6,
+  "face": [
+   0.357,
+   0.328,
+   0.209
+  ]
  },
  {
   "id": "4bQuygyHrXM",
@@ -2328,7 +2644,12 @@
    "What is head of household?"
   ],
   "topic": "file",
-  "place": 4
+  "place": 4,
+  "face": [
+   0.233,
+   0.316,
+   0.203
+  ]
  },
  {
   "id": "hvq-NobNHOI",
@@ -2372,7 +2693,12 @@
    "What should I double check before mailing my tax form?"
   ],
   "topic": "file",
-  "place": 7
+  "place": 7,
+  "face": [
+   0.63,
+   0.271,
+   0.177
+  ]
  },
  {
   "id": "LHYB-g-pTTc",
@@ -2412,7 +2738,12 @@
    "Should I give personal information to a stranger who calls through video relay?"
   ],
   "topic": "letter",
-  "place": 0
+  "place": 0,
+  "face": [
+   0.36,
+   0.319,
+   0.192
+  ]
  },
  {
   "id": "lIY_WrGoLYc",
@@ -2453,7 +2784,12 @@
    "Is there a penalty for taking retirement money out early?"
   ],
   "topic": "income",
-  "place": 0
+  "place": 0,
+  "face": [
+   0.322,
+   0.283,
+   0.207
+  ]
  },
  {
   "id": "pjhkIb6FuBE",
@@ -2607,7 +2943,12 @@
    "Will the IRS tell me if it needs more information to process my return?"
   ],
   "topic": "refund",
-  "place": 0
+  "place": 0,
+  "face": [
+   0.338,
+   0.261,
+   0.216
+  ]
  },
  {
   "id": "tMZ5T5ILq1o",
@@ -2639,7 +2980,12 @@
    "How do I track my tax refund online?"
   ],
   "topic": "refund",
-  "place": 1
+  "place": 1,
+  "face": [
+   0.276,
+   0.387,
+   0.216
+  ]
  },
  {
   "id": "3eGvT-BvvFA",
@@ -2677,6 +3023,11 @@
    "Where is the Sharing Economy Tax Center?"
   ],
   "topic": "income",
-  "place": 4
+  "place": 4,
+  "face": [
+   0.319,
+   0.327,
+   0.184
+  ]
  }
 ]

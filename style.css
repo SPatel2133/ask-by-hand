@@ -1,105 +1,184 @@
-/* The people are the page. The colours are those of the Deaf flag: dark blue, turquoise and yellow. */
+/* A room full of people who all face you.
+   Turquoise is the people's side: blue and green stand out from every skin tone and rest the eyes.
+   Navy is for words. Yellow is always you: your place, your action, your pick. */
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  src: url("media/atkinson-next.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
 :root {
-  --night: #0b2239;
-  --deep: #14324f;
-  --line: #7fa8cc;
-  --sea: #3fd0c9;
-  --sun: #ffd447;
-  --paper: #f3f8fb;
-  --soft: #bcd0e0;
-  font: 1.125rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
-  color: var(--paper);
-  background: var(--night);
+  --navy: #0a1f52;
+  --wall: #8adbd2;
+  --floor: #c3f1ec;
+  --mint: #e3f8f5;
+  --sun: #ffd22e;
+  --paper: #ffffff;
+  --edge: clamp(1rem, 4vw, 4rem);
+  --ink: var(--navy);
+  --ring: var(--navy);
+  font: 400 1.125rem/1.5 "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--ink);
+  background: var(--wall);
   scroll-behavior: smooth;
+  accent-color: var(--navy);
 }
 * { box-sizing: border-box; }
-body { margin: 0; padding: 0 clamp(1rem, 3vw, 2.5rem) 3rem; }
+::selection { background: var(--sun); color: var(--navy); }
+body { margin: 0; }
 h1, h2, p, ul { margin: 0; padding: 0; }
-ul { list-style: none; }
 [hidden] { display: none !important; }
+[tabindex="-1"]:focus { outline: none; }
+:focus-visible { outline: 4px solid var(--ring); outline-offset: 3px; }
+a { color: inherit; text-decoration-thickness: .12em; text-underline-offset: .18em; }
+h1, h2 { font-weight: 800; letter-spacing: -.022em; text-wrap: balance; }
 q { overflow-wrap: anywhere; }
-a { color: var(--sea); }
-h1 { font-size: 1.75rem; letter-spacing: -.015em; line-height: 1.2; }
-h2 { font-size: 1.375rem; line-height: 1.25; }
-.note, footer { color: var(--soft); font-size: 1rem; }
-.old { color: var(--sun); }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-button { font: inherit; cursor: pointer; border-radius: .6rem; padding: .65rem 1.1rem; min-height: 3rem; border: 2px solid transparent; }
-.go { background: var(--sun); color: var(--night); font-weight: 700; }
-.go:hover { background: #ffe382; }
-.quiet { background: transparent; color: var(--paper); border-color: var(--line); }
-.quiet:hover { border-color: var(--sea); }
-:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+button { font: inherit; font-weight: 700; cursor: pointer; border-radius: 999px; padding: .6rem 1.4rem; min-height: 3.25rem; border: 3px solid var(--ink); background: transparent; color: var(--ink); transition: background-color .15s, color .15s; }
+.go { background: var(--sun); color: var(--navy); border-color: var(--navy); }
+.go:hover, .quiet:hover { background: var(--navy); color: var(--sun); }
 .buttons { display: flex; flex-wrap: wrap; gap: .75rem; }
 
-header { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.25rem; padding: 1.25rem 0; }
-header p { flex: 1; min-width: 15rem; color: var(--soft); }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 2rem; padding: 1rem var(--edge); }
+.brand { font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; text-decoration: none; }
+header p { display: flex; gap: 1.75rem; font-weight: 600; }
 
-.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-[tabindex="-1"]:focus { outline: none; }
+/* ---------- a person ---------- */
 
-/* What the camera sees is shown on its own frame, where a signer is already looking. The picture never grows so tall
-   that the words above it leave the screen, also when the page is zoomed to 400%. */
-#panel { --rest: 9.5rem; display: grid; grid-template-columns: auto minmax(18rem, 1fr); gap: 1rem 1.5rem; align-items: center; background: var(--deep); border-radius: 1rem; padding: 1.25rem; margin-bottom: 1.25rem; }
-#panel:has(#you[hidden]) { grid-template-columns: 1fr; }
-#status { grid-column: 1 / -1; font-size: 1.5rem; font-weight: 700; line-height: 1.25; }
-#you { position: relative; aspect-ratio: 4 / 3; width: min(26rem, 100%, (100vh - var(--rest)) * 4 / 3); background: var(--night); border-radius: .75rem; overflow: hidden; border: 5px dotted var(--line); }
-#you[data-state="ready"] { border: 5px dashed var(--sun); }
-#you[data-state="signing"] { border: 8px solid var(--sea); }
-#you[data-state="reading"] { border: 5px dotted var(--sea); }
+/* Each picture is moved so that the signer's face sits in the same place, and the burned-in captions fall outside. */
+.face { position: relative; display: block; aspect-ratio: 4 / 5; container-type: size; overflow: hidden; border-radius: 1.25rem; background: color-mix(in srgb, var(--ink) 25%, transparent); }
+.face img { position: absolute; max-width: none; height: calc(var(--tall) * 1cqh); width: calc(var(--wide) * 1cqh); left: calc(var(--left) * 1cqh); top: calc(var(--top) * 1cqh); transition: scale .35s cubic-bezier(.2, .8, .2, 1); }
+.tile, .seat { display: block; width: 100%; padding: 0; min-height: 0; border: 0; border-radius: 1.25rem; background: none; color: inherit; text-align: start; text-decoration: none; font-weight: 400; }
+.tile:hover, .seat:hover { background: none; color: inherit; }
+.tile:hover .face, .seat:hover .face { box-shadow: 0 0 0 6px var(--sun); }
+.tile:hover img, .seat:hover img { scale: 1.04; }
+.tile b, .seat b { display: block; margin-top: .6rem; font-weight: 700; line-height: 1.25; text-wrap: balance; }
+.tile small { display: block; margin-top: .15rem; font-size: 1rem; }
+.time { position: absolute; left: .5rem; bottom: .5rem; display: flex; align-items: center; gap: .35rem; padding: .1rem .65rem .1rem .5rem; border-radius: 999px; background: var(--navy); color: var(--paper); font-size: .9375rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.time svg { width: .7rem; height: .8rem; fill: var(--sun); }
+
+/* ---------- the room ---------- */
+
+#room { position: relative; padding: 0 var(--edge) 3rem; overflow: clip; }
+#floor { position: absolute; inset: 22% -20% -30%; border-radius: 50%; background: var(--floor); }
+#middle { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; }
+#intro { display: grid; justify-items: center; gap: 1.1rem; max-width: 38rem; padding: 1.5rem 0 2rem; text-align: center; }
+h1 { font-size: clamp(2.375rem, 4.6vw, 4rem); line-height: 1.04; }
+#intro p { font-size: 1.25rem; max-width: 26rem; text-wrap: balance; }
+#intro .go { font-size: 1.375rem; min-height: 4rem; padding-inline: 2rem; }
+
+#topics { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem 1rem; }
+.seat { display: flex; align-items: center; gap: .75rem; }
+.seat .face { flex: none; width: 4.25rem; border-radius: 1rem; }
+.seat b { margin: 0; }
+
+/* Your place. It never grows so tall that the words above the picture leave the screen, also at 400% zoom. */
+#panel, #read { scroll-margin-top: .75rem; background: var(--sun); color: var(--navy); border-radius: 1.75rem; padding: 1.5rem; }
+#panel { --rest: 14rem; display: grid; justify-items: center; gap: 1rem; width: min(100%, 38rem); margin: .5rem 0 2rem; }
+#panel .go, #read .go { background: var(--navy); color: var(--sun); }
+#panel .go:hover, #read .go:hover { background: var(--paper); color: var(--navy); }
+#status { width: 100%; font-size: 1.5rem; font-weight: 800; line-height: 1.2; letter-spacing: -.015em; text-wrap: balance; }
+#panel:has(#you:not([hidden])) { text-align: center; }
+#panel:has(#you:not([hidden])) .buttons { justify-content: center; }
+#you { position: relative; aspect-ratio: 4 / 3; width: min(30rem, 100%, (100vh - var(--rest)) * 4 / 3); overflow: hidden; border-radius: 1.25rem; border: 6px dotted var(--navy); background: var(--navy); }
+#you[data-state="ready"] { border: 6px dashed var(--navy); }
+#you[data-state="signing"] { border: 10px solid var(--navy); }
+#you[data-state="reading"], #you[data-state="finding"] { border: 6px double var(--navy); }
 #camera { width: 100%; height: 100%; object-fit: cover; display: block; }
 #camera.mirror { transform: scaleX(-1); }
-#who { position: absolute; left: .6rem; bottom: .6rem; background: var(--night); padding: .1rem .6rem; border-radius: .4rem; font-size: 1rem; }
-#side { display: grid; gap: 1rem; max-width: 38rem; }
-#consent { display: grid; gap: .6rem; }
+/* Below the picture, never on it: nothing may cover the hands. */
+#who { font-weight: 700; line-height: 1.2; }
+#side { width: 100%; display: grid; gap: 1rem; }
+#consent { display: grid; gap: .6rem; font-size: 1rem; }
 
-#panel, #read { scroll-margin-top: .75rem; }
-#read { display: grid; gap: .5rem; border-left: 5px solid var(--sea); padding: .25rem 0 .25rem 1.25rem; margin-bottom: 1.25rem; }
-#read h2 { font-weight: 600; }
-#read .buttons { margin-top: .5rem; }
+#read { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem 2rem; align-items: end; margin: .5rem 0 1.75rem; }
+#read h2 { font-size: clamp(1.5rem, 3vw, 2.375rem); line-height: 1.12; }
+#read h2 span { display: block; margin-bottom: .3rem; font-size: 1.125rem; font-weight: 600; letter-spacing: 0; }
+#read p { grid-row: 2; }
+#read .buttons { grid-row: 1 / 3; grid-column: 2; }
 
-#topics { position: sticky; top: 0; z-index: 2; background: var(--night); display: flex; flex-wrap: wrap; gap: .5rem; padding: .6rem 0; margin-bottom: .5rem; }
-#topics a { display: flex; align-items: center; gap: .5rem; white-space: nowrap; min-height: 3rem; padding: .4rem .9rem; border-radius: .6rem; background: var(--deep); color: var(--paper); text-decoration: none; }
-#topics a:hover { outline: 2px solid var(--sea); }
-svg { width: 1.5rem; height: 1.5rem; flex: none; fill: none; stroke: var(--sea); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+/* The closest stand in front. Each next one is a step further back. */
+#near { position: relative; display: grid; align-items: start; gap: 1.25rem 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#near .tile:first-child b { font-size: 1.375rem; }
 
-.group { padding: 1rem 0 1.25rem; scroll-margin-top: 8.5rem; }
-.group > h2 { display: flex; align-items: center; gap: .6rem; margin-bottom: .75rem; }
-.tiles { display: grid; gap: .9rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
-.tile { width: 100%; height: 100%; padding: 0; text-align: left; background: var(--deep); color: inherit; border: 3px solid transparent; border-radius: .8rem; overflow: hidden; display: flex; flex-direction: column; text-decoration: none; }
-.tile:hover { border-color: var(--sea); }
-/* The pictures come with black bars above and below. This shows only the picture. */
-.tile img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: var(--line); }
-.tile b { padding: .55rem .75rem .1rem; line-height: 1.3; }
-.tile small { padding: 0 .75rem .6rem; font-size: 1rem; color: var(--soft); margin-top: auto; }
-.tile small.old { color: var(--sun); padding-bottom: 0; }
+@media (min-width: 62rem) and (min-height: 34rem) {
+  #room { min-height: max(26rem + min(18.75vw, 16.25rem), min(47rem, 100dvh - 4.75rem)); display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; }
+  #room:has(#near[hidden]) { align-content: center; padding-top: 10.5rem; }
+  #room:has(#panel:not([hidden])):has(#near[hidden]) { padding-top: 1.5rem; }
+  #intro { max-width: min(38rem, 50vw); }
+  #floor { inset: 5.5rem 7% -5rem; }
+  #topics { position: static; display: block; }
+  /* Three on each side and one at the back. The near ones are larger. Only the middle one is hidden while you sign,
+     because your own picture needs that place. */
+  .seat { position: absolute; display: block; width: var(--w); left: calc(var(--x) - var(--w) / 2); top: var(--y); text-align: center; }
+  .seat .face { width: auto; border-radius: 1.25rem; }
+  .seat b { margin-top: .5rem; }
+  .seat:nth-child(1) { --x: 10%; --y: 21rem; --w: clamp(9.5rem, 15vw, 13rem); }
+  .seat:nth-child(2) { --x: 16.5%; --y: 3.25rem; --w: clamp(8rem, 12.5vw, 11rem); }
+  .seat:nth-child(3) { --x: 33.5%; --y: .5rem; --w: clamp(6.25rem, 9.5vw, 8.25rem); }
+  .seat:nth-child(4) { --x: 50%; --y: 0rem; --w: clamp(5.5rem, 8vw, 7rem); }
+  .seat:nth-child(5) { --x: 66.5%; --y: .5rem; --w: clamp(6.25rem, 9.5vw, 8.25rem); }
+  .seat:nth-child(6) { --x: 83.5%; --y: 3.25rem; --w: clamp(8rem, 12.5vw, 11rem); }
+  .seat:nth-child(7) { --x: 90%; --y: 21rem; --w: clamp(9.5rem, 15vw, 13rem); }
+  #room:has(#panel:not([hidden])) .seat:nth-child(n + 3):nth-child(-n + 5) { visibility: hidden; }
+  #near { display: flex; align-items: start; gap: clamp(1rem, 2vw, 2rem); }
+  #near .tile { flex: 0 1 var(--w); min-width: 0; }
+  #near .tile:nth-child(1) { --w: 16rem; }
+  #near .tile:nth-child(2) { --w: 13rem; }
+  #near .tile:nth-child(3) { --w: 11rem; }
+  #near .tile:nth-child(4) { --w: 9.5rem; }
+  #near .tile:nth-child(5) { --w: 8.25rem; }
+  #near .tile:nth-child(6) { --w: 7.25rem; }
+}
 
-#person { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
-#person li { padding: .4rem 0; }
-#person button { margin-left: .5rem; }
-footer { margin-top: 1.5rem; max-width: 48rem; }
+/* ---------- everyone ---------- */
 
-dialog { width: min(96vw, 76rem); max-height: 96vh; padding: 0; border: 0; border-radius: 1rem; background: var(--deep); color: inherit; overflow: auto; }
-dialog::backdrop { background: #04101ce6; }
-#screen { aspect-ratio: 16 / 9; max-height: 78vh; width: 100%; background: #000; }
+/* Each topic has its own floor, so you always know where one ends. */
+.group { --ink: var(--navy); --ring: var(--navy); display: grid; gap: 1.5rem 3rem; padding: 3.5rem var(--edge) 4rem; background: var(--mint); color: var(--ink); }
+.group:nth-child(3n + 2) { --ink: var(--paper); --ring: var(--sun); background: var(--navy); }
+.group:nth-child(3n) { background: var(--wall); }
+.group h2 { font-size: clamp(2rem, 3.4vw, 2.875rem); line-height: 1.05; }
+.group h2 svg { display: block; width: 3rem; height: 3rem; margin-bottom: .75rem; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.count { margin-top: .6rem; }
+.tiles { display: grid; gap: 1.75rem 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); align-items: start; }
+@media (min-width: 62rem) {
+  .group { grid-template-columns: 15rem minmax(0, 1fr); }
+  .group > div:first-child { position: sticky; top: 2rem; align-self: start; }
+}
+
+#person { display: grid; gap: 2rem 3rem; padding: 3.5rem var(--edge) 4rem; background: var(--sun); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+#person h2 { grid-column: 1 / -1; font-size: clamp(2rem, 3.4vw, 2.875rem); line-height: 1.05; }
+#person div { display: grid; gap: .4rem; align-content: start; justify-items: start; }
+#person button { margin-top: .5rem; }
+.number { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+footer { --ink: var(--paper); padding: 2rem var(--edge) 3rem; background: var(--navy); color: var(--paper); }
+footer p { max-width: 42rem; text-wrap: pretty; }
+
+dialog { --ink: var(--paper); --ring: var(--sun); width: min(96vw, 76rem); max-height: 96vh; padding: 0; border: 0; border-radius: 1.75rem; background: var(--navy); color: var(--paper); overflow: auto; }
+dialog::backdrop { background: rgb(138 219 210 / .92); }
+#screen { aspect-ratio: 16 / 9; max-height: 76vh; width: 100%; background: #000; }
 #screen iframe { width: 100%; height: 100%; border: 0; display: block; }
-.under { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .9rem 1.25rem; }
-#player-note { padding: 0 1.25rem 1rem; }
+.under { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.5rem; }
+.under h2 { font-size: 1.625rem; line-height: 1.15; }
+#player-note { padding: 0 1.5rem 1.25rem; }
 
-@media (max-width: 46rem) {
-  #panel { grid-template-columns: minmax(0, 1fr); }
-  .tiles { grid-template-columns: repeat(2, 1fr); gap: .6rem; }
-  .tile b { font-size: 1rem; }
-  header .go { width: 100%; }
-  /* One line that scrolls sideways, or the topics would cover half a phone. */
-  #topics { flex-wrap: nowrap; overflow-x: auto; }
-  .group { scroll-margin-top: 5rem; }
+@media (max-width: 40rem) {
+  #read { grid-template-columns: minmax(0, 1fr); }
+  #read .buttons { grid-row: 3; grid-column: 1; margin-top: .5rem; }
+  #panel, #read { padding: 1rem; border-radius: 1.5rem; }
 }
 @media (max-height: 30rem) {
-  #panel { --rest: 7rem; padding: .5rem; gap: .5rem 1rem; }
+  #panel { --rest: 8.5rem; padding: .6rem; gap: .5rem; margin-top: 0; }
   #status { font-size: 1.125rem; }
-  #who { left: 0; bottom: 0; padding: 0 .4rem; font-size: .75rem; }
-  #topics { position: static; }
-  .group { scroll-margin-top: 0; }
 }
-@media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
+
+/* The one big movement: people walk from where they were to where they stand now. */
+::view-transition-group(*) { animation-duration: .7s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto; }
+  * { transition: none !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}

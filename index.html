@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ask by Hand: tax videos in ASL, signed by people</title>
+<title>Ask by Hand: tax help in ASL, signed by people</title>
 <meta name="description" content="The IRS’s tax videos in American Sign Language, each signed by a real person. Browse by picture, or sign your question to bring the closest ones to the front.">
-<meta name="theme-color" content="#0b2239">
+<meta name="theme-color" content="#8adbd2">
 <link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preload" href="media/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <!-- Asked for together, or a slow phone would find them one after another. -->
 <link rel="modulepreload" href="app.js">
@@ -18,55 +19,76 @@
 </head>
 <body>
 <header>
-  <h1>Ask by Hand</h1>
-  <p>Tax videos in ASL. Every one is signed by a person.</p>
-  <button type="button" id="open" class="go">Sign your question</button>
+  <a class="brand" href="./">Ask by Hand</a>
+  <p><a href="#wall">All videos</a> <a href="#person">Talk to a person</a></p>
 </header>
 
 <!-- Says out loud what changed, for people who use a screen reader. -->
 <p id="news" class="unseen" aria-live="polite"></p>
 
-<section id="panel" hidden aria-label="Sign your question">
-  <p id="status" role="status" tabindex="-1"></p>
-  <div id="you" hidden>
-    <video id="camera" playsinline muted></video>
-    <p id="who">You</p>
-  </div>
-  <div id="side">
-    <div id="consent">
-      <p>From when you press the button until your question has been read, your camera video goes to <strong>Sign-Speak</strong>, a company whose AI turns ASL into English. This page does not save it. By starting, you agree to Sign-Speak’s
-        <a href="https://www.sign-speak.com/legal/customer" target="_blank" rel="noopener">user agreement</a> and
-        <a href="https://www.sign-speak.com/legal/privacy" target="_blank" rel="noopener">privacy policy</a>.</p>
-      <p class="note"><strong>Experimental.</strong> In our test, with a computer signer, the right video was in the first three 17 of 30 times.</p>
-    </div>
-    <div class="buttons">
-      <button type="button" id="start" class="go">I agree. Turn on my camera</button>
-      <button type="button" id="done" class="go" hidden>Done</button>
-      <button type="button" id="example" class="quiet">Watch an example</button>
-      <button type="button" id="close" class="quiet">Close</button>
-    </div>
-  </div>
-</section>
+<!-- The room. People sit in a horseshoe, so that everyone can see everyone. The open place in the middle is yours. -->
+<div id="room">
+  <div id="floor" aria-hidden="true"></div>
+  <div id="middle">
+    <section id="intro">
+      <h1>Tax help in ASL, signed by people</h1>
+      <p>Pick a person. Or take your place and sign your question.</p>
+      <button type="button" id="open" class="go">Sign your question</button>
+    </section>
 
-<section id="read" hidden aria-labelledby="read-title">
-  <h2 id="read-title" tabindex="-1">This is what I read: <q id="text"></q></h2>
-  <p class="note">If that is not what you signed, the order below is wrong too.</p>
-  <div class="buttons">
-    <button type="button" id="again" class="go">Sign again</button>
-    <button type="button" id="back" class="quiet">Back to topics</button>
-  </div>
-</section>
+    <section id="panel" hidden aria-label="Sign your question">
+      <p id="status" role="status" tabindex="-1"></p>
+      <div id="you" hidden>
+        <video id="camera" playsinline muted></video>
+      </div>
+      <p id="who" hidden>You</p>
+      <div id="side">
+        <div id="consent">
+          <p>From when you press the button until your question has been read, your camera video goes to <strong>Sign-Speak</strong>, a company whose AI turns ASL into English. This page does not save it. By starting, you agree to Sign-Speak’s
+            <a href="https://www.sign-speak.com/legal/customer" target="_blank" rel="noopener">user agreement</a> and
+            <a href="https://www.sign-speak.com/legal/privacy" target="_blank" rel="noopener">privacy policy</a>.</p>
+          <p><strong>Experimental.</strong> In our test, with a computer signer, the right video was in the first three 17 of 30 times.</p>
+        </div>
+        <div class="buttons">
+          <button type="button" id="start" class="go">I agree. Turn on my camera</button>
+          <button type="button" id="done" class="go" hidden>Done</button>
+          <button type="button" id="example" class="quiet">Watch an example</button>
+          <button type="button" id="close" class="quiet">Close</button>
+        </div>
+      </div>
+    </section>
 
-<nav id="topics" aria-label="Topics"></nav>
+    <section id="read" hidden aria-labelledby="read-title">
+      <h2 id="read-title" tabindex="-1"><span>This is what I read:</span> <q id="text"></q></h2>
+      <p>If that is not what you signed, the order below is wrong too.</p>
+      <div class="buttons">
+        <button type="button" id="again" class="go">Sign again</button>
+        <button type="button" id="back" class="quiet">Back to topics</button>
+      </div>
+    </section>
+  </div>
+  <nav id="topics" aria-label="Topics"></nav>
+  <section id="near" hidden aria-label="Closest to what I read"></section>
+</div>
+
 <main id="wall" tabindex="-1"></main>
 
 <section id="person" aria-labelledby="person-title">
   <h2 id="person-title">Talk to a person</h2>
-  <ul>
-    <li><strong>Call the IRS with your video relay service:</strong> 800-829-1040 <button type="button" class="quiet" data-play="CFoRU7NH-o0">Watch in ASL</button></li>
-    <li><strong>TTY:</strong> 800-829-4059</li>
-    <li><strong>Free help with your tax return,</strong> and you can ask for an ASL interpreter: <a href="https://www.irs.gov/vita" target="_blank" rel="noopener">irs.gov/vita</a> <button type="button" class="quiet" data-play="RYQmG46ZBtM">Watch in ASL</button></li>
-  </ul>
+  <div>
+    <p class="number">800-829-1040</p>
+    <p>Call the IRS with your video relay service.</p>
+    <button type="button" class="quiet" data-play="CFoRU7NH-o0">Watch how, in ASL</button>
+  </div>
+  <div>
+    <p class="number">800-829-4059</p>
+    <p>TTY</p>
+  </div>
+  <div>
+    <p class="number"><a href="https://www.irs.gov/vita" target="_blank" rel="noopener">irs.gov/vita</a></p>
+    <p>Free help with your tax return. You can ask for an ASL interpreter.</p>
+    <button type="button" class="quiet" data-play="RYQmG46ZBtM">Watch how, in ASL</button>
+  </div>
 </section>
 
 <footer>
@@ -77,9 +99,9 @@
   <div id="screen"></div>
   <div class="under">
     <h2 id="player-title"></h2>
-    <button type="button" id="shut" class="quiet">Close</button>
+    <button type="button" id="shut" class="go">Close</button>
   </div>
-  <p id="player-note" class="old" hidden></p>
+  <p id="player-note" hidden></p>
 </dialog>
 <script type="module" src="app.js"></script>
 </body>

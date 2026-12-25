@@ -16,9 +16,9 @@ if (!process.env.SIGN_SPEAK_API_KEY && existsSync(saved)) {
 // This server only answers this computer, so signing is on by default here. SIGNING_OPEN=0 shows the public version.
 process.env.SIGNING_OPEN ??= "1";
 
-const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".txt": "text/plain; charset=utf-8", ".bin": "application/octet-stream", ".mp4": "video/mp4", ".svg": "image/svg+xml", ".png": "image/png" };
+const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".txt": "text/plain; charset=utf-8", ".bin": "application/octet-stream", ".mp4": "video/mp4", ".svg": "image/svg+xml", ".png": "image/png", ".woff2": "font/woff2" };
 // Only what the page needs. Nothing else in the folder can be read from outside.
-const PUBLIC = /^(index\.html|style\.css|app\.js|src\/[\w-]+\.js|data\/(videos\.json|words\/[\w-]+\.(bin|txt))|media\/[\w-]+\.(mp4|png|svg|json))$/;
+const PUBLIC = /^(index\.html|style\.css|app\.js|src\/[\w-]+\.js|data\/(videos\.json|words\/[\w-]+\.(bin|txt))|media\/[\w-]+\.(mp4|png|svg|json|woff2))$/;
 
 const server = createServer(async (req, res) => {
   let file;

@@ -1,8 +1,8 @@
 # Ask by Hand
 
-**The IRS's tax videos in ASL, on one wall. Every one is signed by a real person.**
+**The IRS's tax videos in ASL, in one place. Every one is signed by a real person.**
 
-![The wall: IRS videos by topic, each picture showing the person who signs](media/wall.jpg)
+![Seven people from the IRS, sitting in a horseshoe and signing. In the middle: Tax help in ASL, signed by people](media/room.jpg)
 
 **[Open the page](https://spatel2133.github.io/ask-by-hand/)**
 
@@ -83,6 +83,21 @@ example replays a real run and says so.
 | `node tools/page.mjs new-8 wall.png` | Uses the page in Chrome with one signed question from that test, and takes a picture. `new-34` shows a miss |
 | `node tools/attack.mjs 7` | Throws odd text and random clicks at the page. The number is the seed |
 
+## Why it looks like this
+
+You walk into a room of people who all face you, and the open place in the middle is yours. That comes from
+[DeafSpace](https://pinelandsalliance.org/wp-content/uploads/2023/09/Gallaudet-University-DeafSpace-Design-Guidelines.pdf),
+Gallaudet University's guidelines for places where people sign:
+
+- **A horseshoe,** so that everyone can see every face. There is one person for each topic. When you sign, your picture
+  takes the open place. After your question, the closest person stands in front, and the largest.
+- **Turquoise,** because blue and green stand out from every skin tone and rest the eyes. It is also the colour of sign
+  language on the Deaf flag. A bright page lights your own hands for the camera, too.
+- **Yellow is always you:** your place, your button, your pick.
+- **Nothing covers anybody's hands,** and all text has a contrast of at least 7 to 1.
+
+It was built from the guidelines, not by Deaf designers, and nobody Deaf has judged it yet.
+
 ## How it works
 
 ```
@@ -122,6 +137,8 @@ Not tested: a person signing, a phone in the hand, Safari, Firefox, and a screen
 
 - Videos and scripts: Internal Revenue Service. This project is not connected to the IRS.
 - Sign language recognition, and the computer signer in the example: [Sign-Speak](https://www.sign-speak.com).
+- Typeface: [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/) by the Braille Institute (OFL), made for people
+  who see less.
 - Word meanings: [potion-base-8M](https://huggingface.co/minishlab/potion-base-8M) by Minish (MIT).
 - Test questions in `data/fresh_labels.json`: usa.gov, and Money Stack Exchange users
   ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), with links to each one.
