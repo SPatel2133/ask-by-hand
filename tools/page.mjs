@@ -1,5 +1,5 @@
 // Uses the page in a real browser the way a visitor does: open the panel, watch the example, look at the wall.
-// node tools/page.mjs new-34 [PICTURE.png]     what was read from the signed clip of that question (second test)
+// node tools/page.mjs new-34 [PICTURE.png]     what was read from the signed clip of that question (second test, or third-12)
 // node tools/page.mjs "any text" [PICTURE.png]  the same, as if that text had been read
 import { writeFileSync } from "node:fs";
 import { MODEL } from "../src/model.js";
@@ -7,7 +7,7 @@ import { withPage } from "./browser.mjs";
 import { heard } from "./load.mjs";
 
 const [input = "", picture] = process.argv.slice(2);
-const text = heard(`fresh-${MODEL}`)[input]?.heard ?? input;
+const text = heard(`fresh-${MODEL}`)[input]?.heard ?? heard(`third-${MODEL}`)[input]?.heard ?? input;
 
 const seen = await withPage(async (page) => {
   await page.wait("document.querySelectorAll('.tile').length > 0");

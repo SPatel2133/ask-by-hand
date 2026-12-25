@@ -42,6 +42,7 @@ const others = ["default-male", "v2-subject-1"].map((avatar) => {
   return Object.keys(read).length ? [avatar, count(hits(search, (x) => read[x.id]?.heard ?? "")), count(hits(titles, (x) => read[x.id]?.heard ?? ""))] : null;
 }).filter(Boolean);
 for (const [avatar, right, plain] of others) console.log(`signed by ${avatar}: ${right} of ${n}, titles only ${plain}`);
+if (others.length === 2) console.log(`all three signers: ${count(now) + others.reduce((sum, [, right]) => sum + right, 0)} of ${3 * n}`);
 if (others.length === 2) console.log(others.every(([, right]) => right >= 47) ? "HOLDS UP with both other signers" : "DOES NOT HOLD UP with both other signers");
 if (process.argv.includes("--misses")) {
   items.forEach((x, i) => {

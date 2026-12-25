@@ -1,8 +1,8 @@
 # Ask by Hand
 
-**Deaf people can find the IRS's tax answers in ASL by looking at the people who sign them, or by signing a question, instead
-of reading a table of English titles.** Every answer is a video by a real person. Asking in ASL is experimental, and still off
-on the public page.
+**Deaf people can go from a tax question to the IRS's own answer in ASL: by topic, by the person who signs it, by typing, or by
+signing the question.** Every answer is a video by a real person. The titles and buttons are still in English. Signing a
+question is experimental, and off on the public page.
 
 ![The first screen: Tax help, signed by people. Seven people from the IRS, each signing about one topic](media/first-screen.jpg)
 
@@ -51,13 +51,14 @@ The third row is our own search with less to go on. It is not a person reading t
 Luck alone would rarely make a gap to it this large (exact paired test, p = 0.0015).
 
 **How the third test was made.** The [rules](THIRD_TEST.md) were written, and the search was locked, before any question was
-collected. 1,500 questions were drawn at random, most of them from Google's auto-complete suggestions and some from forums. (It
-was 500 at first. That gave too few, so 1,000 more were drawn once, before anything was signed.) Two helpers found a video for
+collected. The commit times show that. From outside, GitHub's log confirms less: the locked search was public after the questions
+were labelled, and before the first one was signed. 1,500 questions were drawn at random, most of them from Google's auto-complete suggestions and some from forums. (It
+was 500 at first. That gave too few, so 1,000 more were drawn once, before anything was signed.) Two AI helpers found a video for
 141. With at most 6 for the same video, 61 were left, one more than the smallest number the rules allow. There won't be a
 fourth test.
 
 **With other signers it does not fully hold up.** Two more of Sign-Speak's avatars signed the same 61 questions afterwards. The
-rule, published first, was that both had to reach 47:
+rule, published first, was that both had to reach 47. One did not, so this check failed:
 
 | Signer | Right video in the first three | Only titles |
 |---|---|---|
@@ -94,10 +95,6 @@ trained on 3,769 sample questions, written by a helper who never saw a test. It 
   That is one company's system reading itself. 9 of the 61 readings are word for word what was typed, which real ASL would not
   give.
   A person's signing could go better or worse.
-- **Were the avatars easier to read than people? It doesn't look like it.** Sign-Speak
-  [reports](https://www.sign-speak.com/introducing-iris) how close this model comes with real people who sign everyday
-  sentences to a webcam: 53.8 on BLEU and 80.3 on BLEURT. On our avatar clips, the same two scores are about 43 and 66
-  (`tools/reading-quality.py`). Those are other sentences, so this is a hint and not proof.
 - **No Deaf person has tested this yet.** That is the biggest gap in the project.
 - 61 questions is still few, and some ask nearly the same thing. The true share could be anywhere from 69% to 88%, or even
   further off.
