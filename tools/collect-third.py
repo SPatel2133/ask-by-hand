@@ -2,7 +2,9 @@
 
 Two sources that no earlier test used in this way: GooAQ, questions that people typed into Google (Khashabi et al., 2021),
 and the newest US tax questions on four Stack Exchange sites. It prints counts only, so whoever runs it reads no question.
-uv run --with duckdb python tools/collect-third.py OUTPUT.json FOLDER_FOR_DOWNLOADS
+uv run --with duckdb python tools/collect-third.py OUTPUT.json FOLDER_FOR_DOWNLOADS [EARLIER.json]
+
+With EARLIER.json it goes on where that draw stopped, for 1,000 more (THIRD_TEST.md, "One extension").
 """
 import gzip
 import html
@@ -19,7 +21,8 @@ import duckdb
 HERE = pathlib.Path(__file__).parents[1] / "data"
 TAX = r"\b(tax|taxes|taxed|taxable|irs|w-?2|w-?4|1040x?|1099|refund|deduction|dependents?|withholding|audit(ed)?)\b"
 ELSEWHERE = r"\b(uk|canada|canadian|cra|india|gst|vat|australia|ireland|hmrc|council|property tax|sales tax|road tax|car tax|california|texas|florida|new york|ohio|georgia|illinois|pennsylvania|state tax)\b"
-FROM_GOOGLE, FROM_FORUMS = 400, 100
+EARLIER = json.loads(pathlib.Path(sys.argv[3]).read_text()) if len(sys.argv) > 3 else []
+FROM_GOOGLE, FROM_FORUMS = (800, 200) if EARLIER else (400, 100)
 draw = random.Random(20261225)
 
 used = {x["question"].lower().strip(" ?.") for f in ("irs_faq_labels", "irs_ita_labels", "fresh_labels") for x in json.loads((HERE / f"{f}.json").read_text())["items"]}
@@ -28,6 +31,9 @@ kept, seen = [], []
 
 def key(q):
     return frozenset(re.sub(r"s$", "", w) for w in re.findall(r"[a-z0-9-]+", q.lower()) if w not in {"the", "a", "an", "is", "do", "does", "i", "my", "you", "your", "to", "for", "of", "on", "in"})
+
+
+seen += [key(x["question"]) for x in EARLIER]
 
 
 def take(source, questions, count):
@@ -65,5 +71,5 @@ draw.shuffle(forums)
 take("Stack Exchange", forums, FROM_FORUMS)
 
 draw.shuffle(kept)
-json.dump([{"id": f"third-{n}", **x} for n, x in enumerate(kept, 1)], open(sys.argv[1], "w"), indent=1, ensure_ascii=False)
+json.dump([{"id": f"third-{n}", **x} for n, x in enumerate(kept, len(EARLIER) + 1)], open(sys.argv[1], "w"), indent=1, ensure_ascii=False)
 print(f"{len(kept)} questions in total")

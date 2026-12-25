@@ -23,3 +23,9 @@ Two tests failed, so the search was changed. This is the only test of the change
 The old search is scored on the same clips. The page ships whichever of the two does better. The result goes in the README
 next to the two failures, whatever it is, with typed questions and the two sources shown apart. All signing is by a computer
 avatar, so the result says nothing certain about a person's signing.
+
+## One extension, before anything was signed or scored
+
+The 500 questions gave 39 that both helpers matched to the same video, under the 60 this test needs. Real questions about
+taxes rarely have one of these videos as their answer. So 1,000 more are drawn in the same random order, with the same
+filters, helpers and cap. Only the counts were known when this was decided. There is no second extension.
