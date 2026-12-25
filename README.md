@@ -6,7 +6,7 @@ question is experimental, and off on the public page.
 
 ![The first screen: Tax help, signed by people. Seven people from the IRS, each signing about one topic](media/first-screen.jpg)
 
-**[Open the page](https://spatel2133.github.io/ask-by-hand/)**
+**[Open the page](https://spatel2133.github.io/ask-by-hand/)**, or run it with `npm start` (Node 22, nothing to install).
 
 The IRS has published 75 tax videos in American Sign Language. To find one on IRS.gov, you read
 [a table of English titles](https://www.irs.gov/newsroom/videos-american-sign-language-asl). That is an odd thing to ask
@@ -24,6 +24,11 @@ Ask by Hand puts them on one page:
 - **Reach a person.** The relay and TTY numbers are always on the page, with the IRS's own signed explanation.
 
 The AI never signs an answer and never gives tax advice. It only changes the order of videos made by people.
+
+**Why not just type?** You can, and in our test typing did slightly better. But ASL is a language of its own, and for many Deaf
+people English is the second one. So you can ask in either. What matters more is the answer: a person who explains it in ASL,
+where a search engine mostly gives you pages of English. Whether Deaf people want to sign their question here, we don't know. We
+haven't been able to ask one yet.
 
 ## Does the signing work?
 
