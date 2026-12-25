@@ -36,6 +36,13 @@ for (const [name, is] of [["Google", (x) => x.source === "GooAQ"], ["forums", (x
   console.log(`  ${name}: signed ${count(now.filter((_, i) => part[i]))} of ${count(part)}, typed ${count(keys.filter((_, i) => part[i]))} of ${count(part)}`);
 }
 console.log(n < 60 ? "TOO SMALL to count" : share >= 77 && p < 0.05 ? "PASSED: at least 77%, and better than titles by more than luck" : "FAILED");
+// The check with two other signers. It can only make the claim smaller.
+const others = ["default-male", "v2-subject-1"].map((avatar) => {
+  const read = heard(`third-${avatar}-${MODEL}`);
+  return Object.keys(read).length ? [avatar, count(hits(search, (x) => read[x.id]?.heard ?? "")), count(hits(titles, (x) => read[x.id]?.heard ?? ""))] : null;
+}).filter(Boolean);
+for (const [avatar, right, plain] of others) console.log(`signed by ${avatar}: ${right} of ${n}, titles only ${plain}`);
+if (others.length === 2) console.log(others.every(([, right]) => right >= 47) ? "HOLDS UP with both other signers" : "DOES NOT HOLD UP with both other signers");
 if (process.argv.includes("--misses")) {
   items.forEach((x, i) => {
     if (!now[i]) console.log(`\n${x.id}, right video at ${place(search, signed(x), x)}\n  asked: ${x.question}\n  read:  ${signed(x)}`);

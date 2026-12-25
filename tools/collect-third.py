@@ -1,6 +1,6 @@
 """Collects questions for the third test. Written, with the rules in THIRD_TEST.md, before any of them was seen.
 
-Two sources that no earlier test used in this way: GooAQ, questions that people typed into Google (Khashabi et al., 2021),
+Two sources that no earlier test used in this way: GooAQ, questions from Google's auto-complete (Khashabi et al., 2021),
 and the newest US tax questions on four Stack Exchange sites. It prints counts only, so whoever runs it reads no question.
 uv run --with duckdb python tools/collect-third.py OUTPUT.json FOLDER_FOR_DOWNLOADS [EARLIER.json]
 
