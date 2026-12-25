@@ -2,7 +2,7 @@
 :root {
   --night: #0b2239;
   --deep: #14324f;
-  --line: #3a6288;
+  --line: #7fa8cc;
   --sea: #3fd0c9;
   --sun: #ffd447;
   --paper: #f3f8fb;
@@ -35,22 +35,26 @@ button { font: inherit; cursor: pointer; border-radius: .6rem; padding: .65rem 1
 header { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.25rem; padding: 1.25rem 0; }
 header p { flex: 1; min-width: 15rem; color: var(--soft); }
 
-/* What the camera sees is shown on its own frame, where a signer is already looking. */
-#panel { display: grid; grid-template-columns: minmax(0, 26rem) 1fr; gap: 1.5rem; align-items: center; background: var(--deep); border-radius: 1rem; padding: 1.25rem; margin-bottom: 1.25rem; }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[tabindex="-1"]:focus { outline: none; }
+
+/* What the camera sees is shown on its own frame, where a signer is already looking. The picture never grows so tall
+   that the words above it leave the screen, also when the page is zoomed to 400%. */
+#panel { --rest: 9.5rem; display: grid; grid-template-columns: auto minmax(18rem, 1fr); gap: 1rem 1.5rem; align-items: center; background: var(--deep); border-radius: 1rem; padding: 1.25rem; margin-bottom: 1.25rem; }
 #panel:has(#you[hidden]) { grid-template-columns: 1fr; }
-#you { position: relative; aspect-ratio: 4 / 3; background: var(--night); border-radius: .75rem; overflow: hidden; border: 5px solid var(--line); }
-#you[data-state="ready"] { border-color: var(--sun); }
-#you[data-state="signing"] { border-color: var(--sea); }
-#you[data-state="reading"] { border-color: var(--sea); border-style: dashed; }
+#status { grid-column: 1 / -1; font-size: 1.5rem; font-weight: 700; line-height: 1.25; }
+#you { position: relative; aspect-ratio: 4 / 3; width: min(26rem, 100%, (100vh - var(--rest)) * 4 / 3); background: var(--night); border-radius: .75rem; overflow: hidden; border: 5px dotted var(--line); }
+#you[data-state="ready"] { border: 5px dashed var(--sun); }
+#you[data-state="signing"] { border: 8px solid var(--sea); }
+#you[data-state="reading"] { border: 5px dotted var(--sea); }
 #camera { width: 100%; height: 100%; object-fit: cover; display: block; }
 #camera.mirror { transform: scaleX(-1); }
 #who { position: absolute; left: .6rem; bottom: .6rem; background: var(--night); padding: .1rem .6rem; border-radius: .4rem; font-size: 1rem; }
 #side { display: grid; gap: 1rem; max-width: 38rem; }
-#status { font-size: 1.5rem; font-weight: 700; line-height: 1.25; }
 #consent { display: grid; gap: .6rem; }
 
 #read { display: grid; gap: .5rem; border-left: 5px solid var(--sea); padding: .25rem 0 .25rem 1.25rem; margin-bottom: 1.25rem; }
-#read p:first-child { font-size: 1.375rem; }
+#read h2 { font-weight: 600; }
 #read .buttons { margin-top: .5rem; }
 
 #topics { position: sticky; top: 0; z-index: 2; background: var(--night); display: flex; flex-wrap: wrap; gap: .5rem; padding: .6rem 0; margin-bottom: .5rem; }
@@ -82,12 +86,19 @@ dialog::backdrop { background: #04101ce6; }
 #player-note { padding: 0 1.25rem 1rem; }
 
 @media (max-width: 46rem) {
-  #panel { grid-template-columns: 1fr; }
+  #panel { grid-template-columns: minmax(0, 1fr); }
   .tiles { grid-template-columns: repeat(2, 1fr); gap: .6rem; }
   .tile b { font-size: 1rem; }
   header .go { width: 100%; }
   /* One line that scrolls sideways, or the topics would cover half a phone. */
   #topics { flex-wrap: nowrap; overflow-x: auto; }
   .group { scroll-margin-top: 5rem; }
+}
+@media (max-height: 30rem) {
+  #panel { --rest: 7rem; padding: .5rem; gap: .5rem 1rem; }
+  #status { font-size: 1.125rem; }
+  #who { left: 0; bottom: 0; padding: 0 .4rem; font-size: .75rem; }
+  #topics { position: static; }
+  .group { scroll-margin-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }

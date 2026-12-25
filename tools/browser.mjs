@@ -65,6 +65,8 @@ export async function withPage(use, { width = 1280, height = 860, before } = {})
       },
       picture: async () => Buffer.from((await send("Page.captureScreenshot", { format: "png" })).data, "base64"),
     };
+    // The window can't be narrower than 500 pixels, so the size of the page itself is set.
+    await send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor: 1, mobile: false });
     await before?.(page);
     await send("Page.navigate", { url });
     return await use(page);

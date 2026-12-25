@@ -23,15 +23,18 @@
   <button type="button" id="open" class="go">Sign your question</button>
 </header>
 
+<!-- Says out loud what changed, for people who use a screen reader. -->
+<p id="news" class="unseen" aria-live="polite"></p>
+
 <section id="panel" hidden aria-label="Sign your question">
+  <p id="status" role="status" tabindex="-1"></p>
   <div id="you" hidden>
     <video id="camera" playsinline muted></video>
     <p id="who">You</p>
   </div>
   <div id="side">
-    <p id="status" role="status" aria-live="polite"></p>
     <div id="consent">
-      <p>Your camera video goes to <strong>Sign-Speak</strong>, a company whose AI turns ASL into English. This page does not save it. By starting, you agree to Sign-Speak’s
+      <p>From when you press the button until your question has been read, your camera video goes to <strong>Sign-Speak</strong>, a company whose AI turns ASL into English. This page does not save it. By starting, you agree to Sign-Speak’s
         <a href="https://www.sign-speak.com/legal/customer" target="_blank" rel="noopener">user agreement</a> and
         <a href="https://www.sign-speak.com/legal/privacy" target="_blank" rel="noopener">privacy policy</a>.</p>
       <p class="note"><strong>Experimental.</strong> In our test, with a computer signer, the right video was in the first three 17 of 30 times.</p>
@@ -45,8 +48,8 @@
   </div>
 </section>
 
-<section id="read" hidden aria-label="What was read from your signing">
-  <p>This is what I read: <q id="text"></q></p>
+<section id="read" hidden aria-labelledby="read-title">
+  <h2 id="read-title" tabindex="-1">This is what I read: <q id="text"></q></h2>
   <p class="note">If that is not what you signed, the order below is wrong too.</p>
   <div class="buttons">
     <button type="button" id="again" class="go">Sign again</button>
@@ -55,7 +58,7 @@
 </section>
 
 <nav id="topics" aria-label="Topics"></nav>
-<main id="wall"></main>
+<main id="wall" tabindex="-1"></main>
 
 <section id="person" aria-labelledby="person-title">
   <h2 id="person-title">Talk to a person</h2>

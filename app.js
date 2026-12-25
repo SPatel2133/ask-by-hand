@@ -52,7 +52,7 @@ function tile(video) {
   return button;
 }
 
-const every = fetch("data/videos.json").then((r) => r.json());
+const every = fetch("data/videos.json").then((r) => { if (!r.ok) throw new Error("videos"); return r.json(); });
 const videos = every.then((all) => all.filter((v) => v.topic && !v.gone));
 
 async function byTopic() {
@@ -67,7 +67,7 @@ async function byTopic() {
 }
 
 function byDistance(results) {
-  $("wall").replaceChildren(make("section", { className: "group" }, make("h2", { textContent: "Closest first" }), make("div", { className: "tiles" }, ...results.map((r) => tile(r.video)))));
+  $("wall").replaceChildren(make("section", { className: "group" }, make("h2", { textContent: "Closest to what I read" }), make("div", { className: "tiles" }, ...results.map((r) => tile(r.video)))));
   $("topics").hidden = true;
 }
 
@@ -130,6 +130,8 @@ function show(state) {
   $("consent").hidden = $("start").hidden = state !== "asking" || !isLive;
   $("example").hidden = state !== "asking";
   $("done").hidden = state !== "signing";
+  // The button that was just pressed may be gone now. Keep the keyboard in the panel.
+  if (document.activeElement?.closest("[hidden]")) $("status").focus({ preventScroll: true });
 }
 // One attempt at a time may use the camera, a session or the wall. Whatever it opens is closed when it ends, and if
 // something arrives after the end, such as a camera that was allowed too late, it is closed on arrival.
@@ -166,14 +168,21 @@ async function open() {
   show("asking");
   say(isLive ? "Sign your tax question. The closest videos move to the front." : PROBLEMS["not-open"]);
   $("panel").scrollIntoView({ block: "start" });
+  $("status").focus({ preventScroll: true });
 }
-function close() { stop(); $("panel").hidden = true; }
+function close() {
+  stop();
+  if ($("panel").hidden) return;
+  $("panel").hidden = true;
+  $("open").focus({ preventScroll: true });
+}
 
 async function ask(a, stream, onReady) {
   const abort = new AbortController();
   a.atEnd(() => abort.abort());
   show("connecting");
   say("Connecting…");
+  $("panel").scrollIntoView({ block: "start" });
   a.limit(45, () => problem("slow"));
   let call = null;
   const finish = () => { show("reading"); say("Reading…"); a.limit(25, () => problem("slow")); };
@@ -182,7 +191,7 @@ async function ask(a, stream, onReady) {
     call = await listen(stream, {
       waiting: (n) => { if (a.on()) { say(n ? `Waiting for a free place. You are number ${n}.` : "Waiting for a free place…"); a.limit(180, () => problem("waiting_timeout")); } },
       ready: () => { if (a.on()) { show("ready"); say("Ready. Sign your question."); a.limit(45, () => problem("nothing-seen")); onReady?.(); } },
-      signing: () => { if (a.on()) { show("signing"); say("Signing seen. Lower your hands when you are done."); a.limit(60, done); } },
+      signing: () => { if (a.on()) { show("signing"); say("Signing seen. Lower your hands to finish."); a.limit(60, done); } },
       reading: () => { if (a.on() && you.dataset.state === "signing") finish(); },
       heard: ({ text }) => { if (a.on()) arrange(text); },
       failed: (reason) => { if (a.on()) problem(reason); },
@@ -208,8 +217,20 @@ async function arrange(said) {
   $("text").textContent = text;
   if (results.length) byDistance(results); else await byTopic();
   $("read").hidden = false;
+  if (!history.state?.read) history.pushState({ read: true }, "");
   $("read").scrollIntoView({ block: "start" });
+  $("read-title").focus({ preventScroll: true });
+  $("news").textContent = `This is what I read: ${text}. The closest videos: ${results.slice(0, 3).map((r) => r.video.title).join("; ") || "none"}.`;
 }
+
+// The page's own button and the browser's Back button do the same thing.
+async function toTopics() {
+  await byTopic();
+  $("wall").focus({ preventScroll: true });
+  $("wall").scrollIntoView({ block: "nearest" });
+  $("news").textContent = "All videos, by topic.";
+}
+addEventListener("popstate", () => { if (!$("read").hidden) toTopics(); });
 
 async function withCamera() {
   const a = begin();
@@ -249,6 +270,7 @@ async function withExample() {
     const at = (ms, f) => { const t = setTimeout(f, ms); a.atEnd(() => clearTimeout(t)); };
     show("ready");
     say("Recording of a real run.");
+    $("panel").scrollIntoView({ block: "start" });
     camera.play().catch(() => {});
     at(run.signing, () => { show("signing"); $("done").hidden = true; say("Signing seen."); });
     at(run.reading, () => { show("reading"); say("Reading…"); });
@@ -269,7 +291,10 @@ $("open").onclick = $("again").onclick = open;
 $("close").onclick = close;
 $("start").onclick = withCamera;
 $("example").onclick = withExample;
-$("back").onclick = byTopic;
+$("back").onclick = () => (history.state?.read ? history.back() : toTopics());
 document.querySelectorAll("[data-play]").forEach((b) => { b.onclick = async () => play((await videos).find((v) => v.id === b.dataset.play)); });
 addEventListener("pagehide", stop);
-byTopic().then(() => { if (!navigator.connection?.saveData) search().catch(() => {}); });
+byTopic().then(() => { if (!navigator.connection?.saveData) search().catch(() => {}); }, () => {
+  $("wall").replaceChildren(make("p", {}, "The videos did not load. Reload the page, or see ",
+    make("a", { href: "https://www.irs.gov/newsroom/videos-american-sign-language-asl", textContent: "the list on IRS.gov" }), "."));
+});
