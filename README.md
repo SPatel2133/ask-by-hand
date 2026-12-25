@@ -25,24 +25,37 @@ The AI never signs an answer and never gives tax advice. It only changes the ord
 
 ## Does the signing work?
 
-Not well enough to depend on. That is why the page works without it.
+About four times out of five, with a computer signing. That is not enough to depend on, so the page also works without it.
 
-Two tests were set up in advance, each with a pass mark, on questions the search had never seen. **It failed both.**
+Each test had a pass mark that was set first, and questions that the search had never seen. **It failed two and passed the
+third, after the search was rebuilt.**
 
-| Test, with signed questions | Needed | Got |
+| Test, with signed questions | Needed | Got | |
+|---|---|---|---|
+| 1. Play the right video, or rightly say there is none | 27 of 38 | 25 of 38 | failed |
+| 2. Have the right video among the first three | 23 of 30 | 17 of 30 | failed |
+| 3. The same, with a new search and new questions | 47 of 61 | **49 of 61** | **passed** |
+
+On the 61 questions of the third test:
+
+| | Signed | Typed |
 |---|---|---|
-| 1. Play the right video, or rightly say there is none | 27 of 38 | **25 of 38** |
-| 2. Have the right video among the first three | 23 of 30 | **17 of 30** |
+| This search | **49** | **52** |
+| The old search | 40 | 45 |
+| Only the titles, which is all that IRS.gov lists | 34 | |
 
-In the first test, that was 11 of 19 questions that have a video, and 14 of 19 that don't. The page no longer works that way.
+Luck alone would rarely make a gap to the titles this large (exact paired test, p = 0.0015).
 
-For comparison, on the 30 questions of the second test: typed instead of signed, the right video was in the first three
-22 times. Signed, but searching only the titles, 12 times. With 30 questions, that last gap could be luck. Always showing
-the same three popular videos would have got 11, if you picked them after seeing the answers.
+The [rules of the third test](THIRD_TEST.md) were written before any question was collected. The search was
+[locked and published](https://github.com/SPatel2133/ask-by-hand/tree/search-2) before that too. The questions are what people
+typed into Google, and a few from forums. The first 500 gave too few that have a video, so 1,000 more were drawn once, before
+anything was signed. There won't be a fourth test.
 
-After the first failure the design changed from one answer to three. After the second it changed again, to a page you can
-use without signing. The rule written before the first test said to drop the idea, and we didn't, so weigh that as you see
-fit.
+**What changed between the second and the third:** the search now compares whole sentences, not only words. Its word table was
+trained on 3,769 sample questions, written by a helper who never saw a test. It is half as big as before.
+
+**Most tax questions have no video at all.** Of 1,500 real questions, both labellers found an IRS video in ASL that answers
+141. No search can fix that. The page can't tell you when there is none, so it always shows the closest ones.
 
 **What these numbers can't tell you:**
 
@@ -50,11 +63,12 @@ fit.
   That is one company's system reading itself. The readings often match the English word for word, which real ASL would not.
   A person's signing could go better or worse.
 - **No Deaf person has tested this yet.** That is the biggest gap in the project.
-- Only questions that have a video count in the second test. Most of the 150 we collected don't, and the page still
-  shows an order for those.
+- 61 questions is still few. The true share could well be anywhere from 69% to 88%.
+- Only questions that have a video count in the second and third test.
 
-The questions come from the IRS's own FAQ, usa.gov, and people on Money Stack Exchange. In the second test, two helpers
-(AI models) labelled the questions separately, without seeing the search, and agreed on 143 of 150.
+The questions of the first two tests come from the IRS's own FAQ, usa.gov, and people on Money Stack Exchange. In the second and
+third test, two helpers (AI models) labelled the questions separately, without seeing the search. They agreed on 143 of 150
+and on 1,470 of 1,500.
 
 ## Try it
 
@@ -81,7 +95,9 @@ example replays a real run and says so.
 | `npm run speed` | Times a first visit on a slow phone connection (needs Chrome) |
 | `node tools/first-test.mjs --misses` | Scores the first test again, with every miss |
 | `node tools/second-test.mjs --misses` | Scores the second test again, with every miss |
-| `node tools/page.mjs new-8 page.png` | Uses the page in Chrome with one signed question from that test, and takes a picture. `new-34` shows a miss |
+| `node tools/third-test.mjs --misses` | Scores the third test again, with every miss |
+| `node tools/ask.mjs "I messed up on my tax return"` | Prints the three closest videos |
+| `node tools/page.mjs new-8 page.png` | Uses the page in Chrome with one signed question from that test, and takes a picture. `new-4` shows a miss |
 | `node tools/attack.mjs 7` | Throws odd text and random clicks at the page. The number is the seed |
 
 ## Why it looks like this
@@ -105,9 +121,12 @@ camera ──WebRTC──▶ Sign-Speak IRIS 5 ──text──▶ ranking in yo
   stay free. `iris.5.gaze` gives the text. Closing the panel always ends the session and turns the camera off.
 - **[api/session.js](api/session.js)** keeps the API key on the server. The page gets a secret that works once, for a minute. There is a
   limit for each visitor and one for everybody together. Behind a proxy, set `CLIENT_IP_HEADER` to the header your host sets.
-- **[src/search.js](src/search.js)** compares your question with each video's official script, its title and a list of
-  questions it answers. Close words count too, through a table of word meanings that loads in small parts, only as a
-  question needs them. It runs in the browser, with no libraries and no second AI service.
+- **[src/search.js](src/search.js)** looks in two ways and adds them up. One compares single words, so a form number counts.
+  The other compares whole sentences by meaning, so "I messed up my tax return" finds the video about correcting one. It
+  compares your question with each video's official script, its title and about 50 questions it answers.
+- **[src/meaning.js](src/meaning.js)** is the word table behind that: 4 MB, half a byte per number, loaded in small parts as a
+  question needs them. [tools/train-words.py](tools/train-words.py) trained it, with a much bigger model as the teacher. It
+  runs in the browser, with no libraries and no second AI service.
 - **[src/plain.js](src/plain.js)** knows plain ways to sign tax words. It starts from the IRS's own advice to interpreters:
   sign "refund" as "get money back from the government".
 
@@ -136,8 +155,10 @@ Not tested: a person signing, a phone in the hand, Safari, Firefox, and a screen
 - Sign language recognition, and the computer signer in the example: [Sign-Speak](https://www.sign-speak.com).
 - Typefaces: [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) and
   [Geist Mono](https://github.com/vercel/geist-font), both under the Open Font License.
-- Word meanings: [potion-base-8M](https://huggingface.co/minishlab/potion-base-8M) by Minish (MIT).
-- Test questions in `data/fresh_labels.json`: usa.gov, and Money Stack Exchange users
+- Word meanings: trained from [potion-base-8M](https://huggingface.co/minishlab/potion-base-8M) by Minish (MIT), with
+  [bge-base-en-v1.5](https://huggingface.co/BAAI/bge-base-en-v1.5) by BAAI (MIT) as the teacher.
+- Test questions in `data/fresh_labels.json` and `data/third_labels.json`: usa.gov, [GooAQ](https://github.com/allenai/gooaq)
+  (Apache 2.0), and Stack Exchange users
   ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), with links to each one.
 - Built in December 2026 for Sign-Speak's IRIS 5 Hackathon, with Claude (Anthropic) writing most of the code, tests and text.
 
