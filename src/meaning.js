@@ -1,13 +1,14 @@
 // Turns text into vectors, so "get money back" sits near "refund".
-// The model is a table with one vector per word piece (minishlab/potion-base-8M, MIT licence), shrunk to
-// one byte per number. There is nothing to run: a text's vector is the average of its pieces' vectors.
+// The model is a table with one vector per word piece. It began as minishlab/potion-base-8M (MIT licence), was trained on
+// what people ask about these videos (tools/train-words.py), and is shrunk to half a byte per number, which changed no
+// score by more than chance. There is nothing to run: a text's vector is the average of its pieces' vectors.
 // Works the same in a browser and in Node.
 //
-// The whole table is 8 MB, and one question needs very little of it. So it comes in parts: "own" holds the pieces that
+// The whole table is 4 MB, and one question needs very little of it. So it comes in parts: "own" holds the pieces that
 // the videos use, and the numbered blocks hold everything, to be fetched only when a question has a rare piece in it.
 
 export const SIZE = 256;
-export const BLOCK = 231; // pieces per block, about 60 KB
+export const BLOCK = 231; // pieces per block, about 30 KB
 
 export function createMeaning(vocabulary) {
   const ids = new Map(vocabulary.map((piece, i) => [piece, i]));
@@ -15,14 +16,18 @@ export function createMeaning(vocabulary) {
   const table = new Int8Array(vocabulary.length * SIZE);
   const have = new Uint8Array(vocabulary.length);
 
-  // A part is: how many pieces, which ones, their scales, their numbers.
+  // A part is: how many pieces, which ones, their scales, their numbers, two to a byte.
   function add(buffer) {
     const [count] = new Uint32Array(buffer, 0, 1);
-    if (buffer.byteLength !== 4 + count * (8 + SIZE)) throw new Error("This part of the word table is damaged.");
-    const which = new Uint32Array(buffer, 4, count), scale = new Float32Array(buffer, 4 + count * 4, count), rows = new Int8Array(buffer, 4 + count * 8);
+    if (buffer.byteLength !== 4 + count * (8 + SIZE / 2)) throw new Error("This part of the word table is damaged.");
+    const which = new Uint32Array(buffer, 4, count), scale = new Float32Array(buffer, 4 + count * 4, count), rows = new Uint8Array(buffer, 4 + count * 8);
     which.forEach((id, i) => {
       scales[id] = scale[i];
-      table.set(rows.subarray(i * SIZE, (i + 1) * SIZE), id * SIZE);
+      for (let j = 0; j < SIZE; j += 2) {
+        const two = rows[(i * SIZE + j) / 2];
+        table[id * SIZE + j] = (two & 15) - 8;
+        table[id * SIZE + j + 1] = (two >> 4) - 8;
+      }
       have[id] = 1;
     });
   }

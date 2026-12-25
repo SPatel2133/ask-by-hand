@@ -30,5 +30,9 @@ test("no request can stop the server or read a file the page doesn't use", async
     assert.match(await ask("/media/ask-scam.mp4", "Range: bytes=999999999-\r\n"), /^HTTP\/1\.1 416/);
     assert.match(await ask("/"), /^HTTP\/1\.1 200[\s\S]*Ask by Hand/);
     assert.match(await ask("/src/search.js"), /^HTTP\/1\.1 200/);
+    const plain = await (await fetch(`http://127.0.0.1:${port}/data/videos.json`, { headers: { "Accept-Encoding": "identity" } })).text();
+    const packed = await fetch(`http://127.0.0.1:${port}/data/videos.json`, { headers: { "Accept-Encoding": "gzip" } });
+    assert.equal(packed.headers.get("content-encoding"), "gzip");
+    assert.equal(await packed.text(), plain);
   } finally { server.kill(); }
 });

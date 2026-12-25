@@ -30,8 +30,11 @@ export function passages(video) {
   });
 }
 
+// Capitals, commas and question marks change nothing. A reading may have them or not.
+export const bare = (text) => text.toLowerCase().replace(/[^\p{L}\p{N}\p{M}'’-]+/gu, " ").trim();
+
 // Everything that has to be in the word table before a question can be compared.
-export const needs = (question) => [question, ...words(plain(question))];
+export const needs = (question) => [bare(question), ...words(plain(question))];
 
 const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s; };
 
@@ -52,7 +55,7 @@ export function createSearch(videos, meaning) {
     script: new Set(words(`${video.title} ${video.sentences.join(" ")}`)),
     asks: (video.asks ?? []).map((q) => new Set(words(plain(q)))).filter((q) => q.size),
     spots: passages(video).map((p) => new Set(words(p.text))),
-    sentences: [video.title, ...(video.asks ?? []), ...passages(video).map((p) => `${video.title}. ${p.text}`)].map(meaning.vector),
+    sentences: [video.title, ...(video.asks ?? []), ...passages(video).map((p) => `${video.title}. ${p.text}`)].map((s) => meaning.vector(bare(s))),
   }));
   const seen = new Map();
   for (const d of docs) for (const w of new Set([...d.script, ...d.asks.flatMap((q) => [...q])])) seen.set(w, (seen.get(w) ?? 0) + 1);
@@ -87,7 +90,7 @@ export function createSearch(videos, meaning) {
       const same = asks.map((ask) => { const a = share(ask), b = back(ask); return a + b ? (2 * a * b) / (a + b) : 0; }).sort((a, b) => b - a).slice(0, 2);
       return same.length ? (1 - ASKS) * text + (ASKS * same.reduce((a, b) => a + b)) / same.length : text;
     });
-    const whole = meaning.vector(question);
+    const whole = meaning.vector(bare(question));
     const byMeaning = docs.map(({ sentences }) => {
       const all = sentences.map((s) => dot(whole, s)), top = Math.max(...all);
       return top + POOL * Math.log(all.reduce((sum, x) => sum + Math.exp((x - top) / POOL), 0));

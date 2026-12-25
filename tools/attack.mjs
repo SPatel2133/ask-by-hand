@@ -30,7 +30,9 @@ for (const input of [...HOSTILE, ...many(200, text)]) {
   try {
     const { results } = search(input);
     check(results.length === 0 || (results.length === size && new Set(results.map((r) => r.video.id)).size === size), "a video is missing or doubled", input);
-    check(results.every((r, i) => Number.isFinite(r.score) && r.score >= 0 && (!i || results[i - 1].score >= r.score)), "wrong order or score", input);
+    check(results.every((r, i) => Number.isFinite(r.score) && (!i || results[i - 1].score >= r.score)), "wrong order or score", input);
+    // A score says how far a video stands above or below the average, so together they have to cancel out.
+    check(Math.abs(results.reduce((sum, r) => sum + r.score, 0)) < 1e-3, "scores do not balance", input);
   } catch (error) { check(false, `the search threw ${error.message}`, input); }
 }
 

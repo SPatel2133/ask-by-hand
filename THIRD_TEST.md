@@ -6,7 +6,8 @@ Two tests failed, so the search was changed. This is the only test of the change
    changes the order may change after that.
 2. **Collect.** Then `tools/collect-third.py` draws 500 questions: 400 that people typed into Google (GooAQ) and 100 of the
    newest from Stack Exchange. It prints counts only. The builder doesn't read them.
-3. **Label.** Two helpers, who don't see the search or each other, choose the one video that answers each question, or none.
+3. **Label.** Two helpers, who don't see the search or each other, choose the one video that answers each question, or none, from
+   the 70 that people can watch.
    Only questions where both chose the same video count. At most 6 for one video, the first ones in the file, so that one
    popular subject can't decide the result. Then at most 100, in file order. Under 60, and the test is called too small.
 4. **Sign.** Sign-Speak's avatar signs each one, and `iris.5.gaze`, the model the page uses, reads it. If a clip fails, it is

@@ -1,4 +1,4 @@
-// Shrinks the word table (30 MB) to one byte per number (under 8 MB) and cuts it into parts the page can fetch.
+// Shrinks the word table (30 MB) to half a byte per number (4 MB) and cuts it into parts the page can fetch.
 // Run it again when the videos change, because the part "own" holds the pieces their words use.
 // node tools/build-model.mjs FOLDER_OF_potion-base-8M TRAINED.f32      (the second comes from tools/train-words.py)
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -25,17 +25,17 @@ const scales = new Float32Array(rows), table = new Int8Array(rows * size);
 for (let r = 0; r < rows; r++) {
   let top = 0;
   for (let i = 0; i < size; i++) top = Math.max(top, Math.abs(numbers[r * size + i]));
-  scales[r] = top / 127;
+  scales[r] = top / 7;
   for (let i = 0; i < size; i++) table[r * size + i] = top ? Math.round(numbers[r * size + i] / scales[r]) : 0;
 }
 const at = (f) => new URL(`../data/${f}`, import.meta.url);
 function part(name, ids) {
-  const out = Buffer.alloc(4 + ids.length * (8 + size));
+  const out = Buffer.alloc(4 + ids.length * (8 + size / 2));
   out.writeUInt32LE(ids.length, 0);
   ids.forEach((id, i) => {
     out.writeUInt32LE(id, 4 + i * 4);
     out.writeFloatLE(scales[id], 4 + ids.length * 4 + i * 4);
-    Buffer.from(table.buffer, id * size, size).copy(out, 4 + ids.length * 8 + i * size);
+    for (let j = 0; j < size; j += 2) out[4 + ids.length * 8 + (i * size + j) / 2] = (table[id * size + j] + 8) | ((table[id * size + j + 1] + 8) << 4);
   });
   writeFileSync(at(`words/${name}.bin`), out);
 }

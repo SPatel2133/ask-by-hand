@@ -5,6 +5,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { extname, join, posix } from "node:path";
 import { fileURLToPath } from "node:url";
+import { gzipSync } from "node:zlib";
 import session from "./api/session.js";
 
 const root = fileURLToPath(new URL(".", import.meta.url));
@@ -31,7 +32,7 @@ const server = createServer(async (req, res) => {
   }
   if (!PUBLIC.test(file)) return res.writeHead(404).end("Not found");
   try {
-    const body = await readFile(join(root, file));
+    let body = await readFile(join(root, file));
     const type = TYPES[extname(file)] ?? "application/octet-stream";
     const range = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range ?? "");
     if (range) {
@@ -39,7 +40,9 @@ const server = createServer(async (req, res) => {
       if (from > to) return res.writeHead(416, { "Content-Range": `bytes */${body.length}` }).end();
       return res.writeHead(206, { "Content-Type": type, "Content-Range": `bytes ${from}-${to}/${body.length}`, "Content-Length": to - from + 1, "Accept-Ranges": "bytes" }).end(body.subarray(from, to + 1));
     }
-    res.writeHead(200, { "Content-Type": type, "Content-Length": body.length, "Accept-Ranges": "bytes", "Cache-Control": "no-cache" }).end(body);
+    const small = /^text|json|svg/.test(type) && /\bgzip\b/.test(req.headers["accept-encoding"] ?? "") ? { "Content-Encoding": "gzip", Vary: "Accept-Encoding" } : {};
+    if (small.Vary) body = gzipSync(body);
+    res.writeHead(200, { ...small, "Content-Type": type, "Content-Length": body.length, "Accept-Ranges": "bytes", "Cache-Control": "no-cache" }).end(body);
   } catch {
     res.writeHead(404).end("Not found");
   }

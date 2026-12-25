@@ -12,6 +12,7 @@ Nothing here reads a test question, or anything that a recogniser read.
 import json
 import math
 import pathlib
+import re
 import sys
 
 import numpy as np
@@ -37,7 +38,8 @@ start = torch.tensor(np.array(load_file(f"{folder}/model.safetensors")["embeddin
 asks = [(i, q) for i, v in enumerate(videos) for q in v["asks"]]
 facts = [(i, f"{v['title']}. {' '.join(v['sentences'][n:n + 2])}") for i, v in enumerate(videos) for n in range(len(v["sentences"]))]
 facts += [(i, v["title"]) for i, v in enumerate(videos)]
-texts, owner = [t for _, t in asks + facts], torch.tensor([i for i, _ in asks + facts])
+# As bare() in src/search.js: capitals, commas and question marks change nothing.
+texts, owner = [re.sub(r"[^\w'’-]+|_", " ", t.lower()).strip() for _, t in asks + facts], torch.tensor([i for i, _ in asks + facts])
 pieces = [split.encode(t, add_special_tokens=False).ids for t in texts]
 big = torch.tensor(SentenceTransformer("BAAI/bge-base-en-v1.5").encode(texts, normalize_embeddings=True, batch_size=64))
 
