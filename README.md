@@ -24,24 +24,32 @@ Not well enough to depend on. That is why the page works without it.
 
 Two tests were set up in advance, each with a pass mark, on questions the search had never seen. **It failed both.**
 
-| Test | Needed | Got |
+| Test, with signed questions | Needed | Got |
 |---|---|---|
-| Play the right video, or rightly say there is none (38 signed questions) | 27 | **25** |
-| Have the right video among the first three (30 signed questions) | 23 | **17** |
+| 1. Play the right video, or rightly say there is none | 27 of 38 | **25 of 38** |
+| 2. Have the right video among the first three | 23 of 30 | **17 of 30** |
 
-For comparison, on the same 30 questions: typed instead of signed, the right video was in the first three 22 times.
-Signed, but searching only the titles, 12 times. With 30 questions, that last gap could be luck.
+In the first test, that was 11 of 19 questions that have a video, and 14 of 19 that don't. The page no longer works that way.
+
+For comparison, on the 30 questions of the second test: typed instead of signed, the right video was in the first three
+22 times. Signed, but searching only the titles, 12 times. With 30 questions, that last gap could be luck. Always showing
+the same three popular videos would have got 11, if you picked them after seeing the answers.
 
 After the first failure the design changed from one answer to three. After the second it changed again, to a wall you can
 use without signing. The rule written before the first test said to drop the idea, and we didn't, so weigh that as you see
 fit.
 
-**What these numbers can't tell you:** the signer in every test was Sign-Speak's computer avatar, not a person. Some
-phrases were lost ("pay taxes in installments" was read as "pay your taxes in the store"), and we don't know how much of
-that would happen with a real signer. **No Deaf person has tested this yet.** That is the biggest gap in the project.
+**What these numbers can't tell you:**
+
+- **No person signed.** Sign-Speak's computer avatar signed each English question, and Sign-Speak's recogniser read it back.
+  That is one company's system reading itself. The readings often match the English word for word, which real ASL would not.
+  A person's signing could go better or worse.
+- **No Deaf person has tested this yet.** That is the biggest gap in the project.
+- Only questions that have a video count in the second test. Most of the 150 we collected don't, and the wall moves for
+  those too.
 
 The questions come from the IRS's own FAQ, usa.gov, and people on Money Stack Exchange. In the second test, two helpers
-(AI models) labelled 150 questions separately, without seeing the search, and agreed on 143.
+(AI models) labelled the questions separately, without seeing the search, and agreed on 143 of 150.
 
 ## Try it
 
@@ -54,8 +62,9 @@ npm start
 ```
 
 Open http://localhost:4173. Browsing works straight away. To sign live, start it with a
-[Sign-Speak API key](https://client.sign-speak.com): `SIGN_SPEAK_API_KEY=... npm start`. "Watch an example" sends a clip of
-a computer signer through the same live path as your camera, so you can try it without knowing ASL.
+[Sign-Speak API key](https://client.sign-speak.com): `SIGN_SPEAK_API_KEY=... npm start`, or keep that line in
+`~/.config/sign-speak/env`, where the local server looks for it. "Watch an example" then sends a clip of a computer signer
+through the same live path as your camera, so you can try it without knowing ASL.
 
 On the public copy, live signing is off, because Sign-Speak's API terms ask for its approval of the page first. There, the
 example replays a real run and says so.
@@ -65,9 +74,10 @@ example replays a real run and says so.
 | `npm test` | Checks the rules the page relies on |
 | `npm run check` | Asks YouTube whether every video still plays |
 | `npm run speed` | Times a first visit on a slow phone connection (needs Chrome) |
+| `node tools/first-test.mjs --misses` | Scores the first test again, with every miss |
 | `node tools/second-test.mjs --misses` | Scores the second test again, with every miss |
-| `node tools/page.mjs new-34 wall.png` | Uses the page in Chrome with one signed question from that test, and takes a picture |
-| `node tools/evaluate.mjs unseen iris.5.gaze --misses` | Scores the first test again, with every miss |
+| `node tools/page.mjs new-8 wall.png` | Uses the page in Chrome with one signed question from that test, and takes a picture. `new-34` shows a miss |
+| `node tools/attack.mjs 7` | Throws odd text and random clicks at the page. The number is the seed |
 
 ## How it works
 
@@ -76,8 +86,9 @@ camera ──WebRTC──▶ Sign-Speak IRIS 5 ──text──▶ ranking in yo
 ```
 
 - **[src/listen.js](src/listen.js)** opens a live session. Sign activity detection starts and stops the reading, so hands
-  stay free. `iris.5.gaze` gives the final text and `iris.5.glimpse` drafts it while you sign.
-- **[api/session.js](api/session.js)** keeps the API key on the server. The page gets a secret that works once, for a minute.
+  stay free. `iris.5.gaze` gives the text. Closing the panel always ends the session and turns the camera off.
+- **[api/session.js](api/session.js)** keeps the API key on the server. The page gets a secret that works once, for a minute. There is a
+  limit for each visitor and one for everybody together. Behind a proxy, set `CLIENT_IP_HEADER` to the header your host sets.
 - **[src/search.js](src/search.js)** compares your question with each video's official script, its title and a list of
   questions it answers. Close words count too, through a table of word meanings that loads in small parts, only as a
   question needs them. It runs in the browser, with no libraries and no second AI service.
@@ -87,11 +98,19 @@ camera ──WebRTC──▶ Sign-Speak IRIS 5 ──text──▶ ranking in yo
 Two of the 75 videos on the IRS's list no longer play, so the wall leaves them out. Three more teach interpreters how to
 sign tax terms. One plays only on YouTube. Three are about past tax years, and say so.
 
+## Who it still leaves out
+
+If ASL is your first language and you read little English, this page is still not good enough. The buttons, topics, titles
+and the consent text are in English, and there are no signed instructions. Those should be signed by a Deaf person, not by
+an avatar, and we don't have one yet.
+
 ## Privacy
 
-Your camera is used only after you agree, and only while you sign. The video goes straight from your browser to Sign-Speak.
-This site never receives or saves it. Videos play from the IRS's channel, through YouTube's no-cookie player. The IRS's
-videos were not copied or sent to any AI.
+- Your camera is on from when you press the button until your question has been read, or until you close the panel. That
+  includes the seconds it takes to connect. The video goes straight from your browser to Sign-Speak. This site never
+  receives or saves it.
+- Pictures and videos come from YouTube, so YouTube sees that you opened the page. Videos play in its no-cookie player.
+- The IRS's videos were not copied or sent to any AI.
 
 ## Credits
 
