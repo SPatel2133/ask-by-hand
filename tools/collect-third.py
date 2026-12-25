@@ -2,7 +2,7 @@
 
 Two sources that no earlier test used in this way: GooAQ, questions that people typed into Google (Khashabi et al., 2021),
 and the newest US tax questions on four Stack Exchange sites. It prints counts only, so whoever runs it reads no question.
-uv run --with duckdb python tools/collect-third.py OUTPUT.json
+uv run --with duckdb python tools/collect-third.py OUTPUT.json FOLDER_FOR_DOWNLOADS
 """
 import gzip
 import html
@@ -42,9 +42,12 @@ def take(source, questions, count):
     print(f"{source}: {got} questions")
 
 
-db = duckdb.connect()
-db.execute("INSTALL httpfs; LOAD httpfs")
-rows = db.execute("""SELECT DISTINCT question FROM read_parquet('hf://datasets/sentence-transformers/gooaq@~parquet/pair/train/*.parquet')
+# The two files are fetched whole: reading them in place takes so many requests that the site asks for a pause.
+folder = pathlib.Path(sys.argv[2])
+for n in range(2):
+    if not (folder / f"{n}.parquet").exists():
+        urllib.request.urlretrieve(f"https://huggingface.co/datasets/sentence-transformers/gooaq/resolve/~parquet/pair/train/{n:04}.parquet", folder / f"{n}.parquet")
+rows = duckdb.connect().execute(f"""SELECT DISTINCT question FROM read_parquet('{folder}/*.parquet')
     WHERE regexp_matches(lower(question), ?) AND NOT regexp_matches(lower(question), ?)""", [TAX, ELSEWHERE]).fetchall()
 google = sorted(q for q, in rows)
 print(f"{len(google)} US tax questions in GooAQ, {FROM_GOOGLE} drawn at random")
