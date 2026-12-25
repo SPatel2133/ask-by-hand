@@ -1,6 +1,8 @@
 # Ask by Hand
 
-**The IRS's tax videos in ASL, in one place. Every one is signed by a real person.**
+**Deaf people can find the IRS's tax answers in ASL by looking at the people who sign them, or by signing a question, instead
+of reading a table of English titles.** Every answer is a video by a real person. Asking in ASL is experimental, and still off
+on the public page.
 
 ![The first screen: Tax help, signed by people. Seven people from the IRS, each signing about one topic](media/first-screen.jpg)
 
@@ -25,7 +27,8 @@ The AI never signs an answer and never gives tax advice. It only changes the ord
 
 ## Does the signing work?
 
-About four times out of five, with a computer signing. That is not enough to depend on, so the page also works without it.
+About four times out of five, when there is a video and a computer signs. That is not enough to depend on, so the page also
+works without it.
 
 Each test had a pass mark that was set first, and questions that the search had never seen. **It failed two and passed the
 third, after the search was rebuilt.**
@@ -42,28 +45,49 @@ On the 61 questions of the third test:
 |---|---|---|
 | This search | **49** | **52** |
 | The old search | 40 | 45 |
-| Only the titles, which is all that IRS.gov lists | 34 | |
+| This search, given only the titles that IRS.gov lists | 34 | |
 
-Luck alone would rarely make a gap to the titles this large (exact paired test, p = 0.0015).
+The third row is our own search with less to go on. It is not a person reading the IRS's table, which nobody has timed.
+Luck alone would rarely make a gap to it this large (exact paired test, p = 0.0015).
 
-The [rules of the third test](THIRD_TEST.md) were written before any question was collected. The search was
-[locked and published](https://github.com/SPatel2133/ask-by-hand/tree/search-2) before that too. The questions are what people
-typed into Google, and a few from forums. The first 500 gave too few that have a video, so 1,000 more were drawn once, before
-anything was signed. There won't be a fourth test.
+**How the third test was made.** The [rules](THIRD_TEST.md) were written, and the search was locked, before any question was
+collected. 1,500 questions were drawn at random, most of them from Google's auto-complete suggestions and some from forums. (It
+was 500 at first. That gave too few, so 1,000 more were drawn once, before anything was signed.) Two helpers found a video for
+141. With at most 6 for the same video, 61 were left, one more than the smallest number the rules allow. There won't be a
+fourth test.
+
+**Harder ways to look at it** (`node tools/cheat-third.mjs`):
+
+| | This search | Only titles | Old search |
+|---|---|---|---|
+| Right video first, not only in the first three | 34 of 61 | 23 | 29 |
+| Each of the 21 videos counted once | 83% | 60% | 72% |
+| Always the same three videos, picked after seeing the answers | 18 of 61 | | |
+| Each question answered with the reading of another one | 5 of 61 | | |
+| Without the 13 questions that look most like our sample questions | 37 of 48 | | |
+
+Counted by video, it is better than titles for 12 and worse for 1. Against the old search that is 5 and 1, which could be luck.
+
+**What got worse:**
+
+- The new search misses 2 signed questions that the old one got. It gets 11 that the old one missed.
+- The page no longer says when there is no video. The first version did, and was right for 14 of 19 such questions. Now it
+  always shows the closest ones, and most tax questions don't have one: 1,359 of the 1,500.
 
 **What changed between the second and the third:** the search now compares whole sentences, not only words. Its word table was
 trained on 3,769 sample questions, written by a helper who never saw a test. It is half as big as before.
 
-**Most tax questions have no video at all.** Of 1,500 real questions, both labellers found an IRS video in ASL that answers
-141. No search can fix that. The page can't tell you when there is none, so it always shows the closest ones.
-
 **What these numbers can't tell you:**
 
 - **No person signed.** Sign-Speak's computer avatar signed each English question, and Sign-Speak's recogniser read it back.
-  That is one company's system reading itself. The readings often match the English word for word, which real ASL would not.
+  That is one company's system reading itself. 9 of the 61 readings are word for word what was typed, which real ASL would not
+  give.
   A person's signing could go better or worse.
 - **No Deaf person has tested this yet.** That is the biggest gap in the project.
-- 61 questions is still few. The true share could well be anywhere from 69% to 88%.
+- 61 questions is still few, and some ask nearly the same thing. The true share could be anywhere from 69% to 88%, or even
+  further off.
+- **Outside the tests,** the live path has run about 15 times, always with an avatar's clip in place of a camera. No person has
+  used it, and the example on the public page replays one of those runs.
 - Only questions that have a video count in the second and third test.
 
 The questions of the first two tests come from the IRS's own FAQ, usa.gov, and people on Money Stack Exchange. In the second and
@@ -96,6 +120,7 @@ example replays a real run and says so.
 | `node tools/first-test.mjs --misses` | Scores the first test again, with every miss |
 | `node tools/second-test.mjs --misses` | Scores the second test again, with every miss |
 | `node tools/third-test.mjs --misses` | Scores the third test again, with every miss |
+| `node tools/cheat-third.mjs` | Tries to pass the third test by cheating, and looks at it in stricter ways |
 | `node tools/ask.mjs "I messed up on my tax return"` | Prints the three closest videos |
 | `node tools/page.mjs new-8 page.png` | Uses the page in Chrome with one signed question from that test, and takes a picture. `new-4` shows a miss |
 | `node tools/attack.mjs 7` | Throws odd text and random clicks at the page. The number is the seed |

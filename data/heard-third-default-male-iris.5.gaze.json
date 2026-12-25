@@ -1,0 +1,98 @@
+{
+ "third-58": {
+  "asked": "what is the earliest you can get your tax refund?",
+  "heard": "What's the earliest you can get your tax refund?",
+  "confidence": 0.9580739299037824,
+  "clip": "slggen_3d9ffaf4479d4c0297b02c00dad01682"
+ },
+ "third-28": {
+  "asked": "how can you see how much you owe the irs?",
+  "heard": "How can you see how much you owe the IRS?",
+  "confidence": 0.97109491162583,
+  "clip": "slggen_af152de36ff2485496b63c760c09d193"
+ },
+ "third-44": {
+  "asked": "is social security taxed as regular income?",
+  "heard": "Tips should be taxed as regular income.",
+  "confidence": 0.9166613897204304,
+  "clip": "slggen_9d50bf546d114e3c86c8526d70c065cc"
+ },
+ "third-38": {
+  "asked": "are damages received in a lawsuit taxable?",
+  "heard": "Damages received in lawsuits are taxable.",
+  "confidence": 0.9850896867287228,
+  "clip": "slggen_d7398ef5d5c2446788e19e0ea759ef0c"
+ },
+ "third-79": {
+  "asked": "is a personal injury settlement taxable income?",
+  "heard": "Personal injury settlements and taxable income.",
+  "confidence": 0.9853245282668972,
+  "clip": "slggen_7d7cdd3853d541b8b061452fc109f105"
+ },
+ "third-67": {
+  "asked": "how long do you have to be married to claim taxes?",
+  "heard": "How long do you have to be married to file taxes?",
+  "confidence": 0.9780773473633736,
+  "clip": "slggen_2f7143a4c2514ae5a349a3e2b636d19c"
+ },
+ "third-133": {
+  "asked": "do i have to pay quarterly taxes for lyft?",
+  "heard": "Do I have to pay a tax for the lift?",
+  "confidence": 0.9272253137749557,
+  "clip": "slggen_2fabaea7cc064b438435e6041b540b7b"
+ },
+ "third-87": {
+  "asked": "on average how long does it take to get tax refund?",
+  "heard": "On average, how long does it take to get a tax refund?",
+  "confidence": 0.9618585798883312,
+  "clip": "slggen_af0b587a8d99406eb2ac9f88ca31f847"
+ },
+ "third-139": {
+  "asked": "do you have to file a new w4 every year?",
+  "heard": "You have to fill out the new form every year.",
+  "confidence": 0.9234339599986516,
+  "clip": "slggen_8793eb954fea47769d27b51305289c3f"
+ },
+ "third-163": {
+  "asked": "how long does it take to receive tax refund after filing?",
+  "heard": "How long does it take to get a tax refund after filing?",
+  "confidence": 0.968177921940882,
+  "clip": "slggen_7b15c84c4fdc465fb90e583187786849"
+ },
+ "third-152": {
+  "asked": "can you check how much you owe the irs online?",
+  "heard": "You can check how much you owe the IRS online.",
+  "confidence": 0.9927859631080744,
+  "clip": "slggen_ff810927b09242d5aea8a6b53dee4f13"
+ },
+ "third-151": {
+  "asked": "how much is left on my irs installment agreement?",
+  "heard": "How much is left on my credit card?",
+  "confidence": 0.9694020920579012,
+  "clip": "slggen_8af8e3559474476aa1242182f69a8cfb"
+ },
+ "third-172": {
+  "asked": "Can parents be taxed for giving gifts to children?",
+  "heard": "Can God give gifts to children?",
+  "confidence": 0.9208402640095412,
+  "clip": "slggen_f7cd9623fa7144509a49748f8e09dcb5"
+ },
+ "third-181": {
+  "asked": "do you have to pay taxes on money won in vegas?",
+  "heard": "Do you have to pay taxes on the money you win in Vegas?",
+  "confidence": 0.9969331094270264,
+  "clip": "slggen_9cb690b96a3f4dbf9bedf8b34e1a277f"
+ },
+ "third-236": {
+  "asked": "do you have to pay taxes on inherited land?",
+  "heard": "Do you have to pay taxes on inherited land?",
+  "confidence": 0.9968048322070072,
+  "clip": "slggen_2199ec201da946f9814f95e28dd2322e"
+ },
+ "third-212": {
+  "asked": "do you have to pay income taxes on social security disability?",
+  "heard": "Do you have to pay income taxes on Social Security Disability?",
+  "confidence": 0.993870720575637,
+  "clip": "slggen_cef109899af8452c8d0a431f63e9dbdf"
+ }
+}
