@@ -42,7 +42,7 @@ for (let i = 0; i < 1500; i++) {
   const status = pick([200, 200, 201, 400, 401, 402, 403, 429, 500, 503]);
   const body = pick(["", "{}", "null", "[]", "<html>", text(), JSON.stringify({ client_secret: { value: "once" } }), JSON.stringify({ client_secret: null }), JSON.stringify({ client_secret: {} }), JSON.stringify({ error: { message: env.SIGN_SPEAK_API_KEY } })]);
   try {
-    const r = await openSession({ who: `v${i}`, env, fetch: async () => new Response(body, { status }) });
+    const r = await openSession({ who: `v${i}`, allow: () => true, env, fetch: async () => new Response(body, { status }) });
     check(!JSON.stringify(r).includes(env.SIGN_SPEAK_API_KEY), "the key left the server", [status, body]);
     check(r.status === 200 ? typeof r.body.secret === "string" && Array.isArray(r.body.iceServers) : typeof r.body.reason === "string", "an unclear reply", [status, body, r]);
   } catch (error) { check(false, `openSession threw ${error.message}`, [status, body]); }

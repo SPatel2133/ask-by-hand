@@ -14,7 +14,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; padding: 0 clamp(1rem, 3vw, 2.5rem) 3rem; }
-h1, h2, p, ul, figure { margin: 0; padding: 0; }
+h1, h2, p, ul { margin: 0; padding: 0; }
 ul { list-style: none; }
 [hidden] { display: none !important; }
 q { overflow-wrap: anywhere; }

@@ -3,7 +3,7 @@ import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { existsSync, readFileSync } from "node:fs";
 import { homedir } from "node:os";
-import { extname, join, normalize } from "node:path";
+import { extname, join, posix } from "node:path";
 import { fileURLToPath } from "node:url";
 import session from "./api/session.js";
 
@@ -21,9 +21,14 @@ const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", "
 const PUBLIC = /^(index\.html|style\.css|app\.js|src\/[\w-]+\.js|data\/(videos\.json|words\/[\w-]+\.(bin|txt))|media\/[\w-]+\.(mp4|png|svg|json))$/;
 
 const server = createServer(async (req, res) => {
-  const path = new URL(req.url, "http://x").pathname;
-  if (path === "/api/session") return session(req, res);
-  const file = normalize(path === "/" ? "index.html" : decodeURIComponent(path.slice(1)));
+  let file;
+  try {
+    const path = req.url.split("?")[0];
+    if (path === "/api/session") return await session(req, res);
+    file = posix.normalize(path === "/" ? "index.html" : decodeURIComponent(path.slice(1)));
+  } catch {
+    return res.headersSent ? res.end() : res.writeHead(400).end("Bad request");
+  }
   if (!PUBLIC.test(file)) return res.writeHead(404).end("Not found");
   try {
     const body = await readFile(join(root, file));

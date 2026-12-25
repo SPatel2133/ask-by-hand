@@ -2,7 +2,8 @@
 // Works the same in a browser and in Node.
 import { plain } from "./plain.js";
 
-// Set on half of the labelled questions (tools/fit.mjs) and then left alone.
+// Set on half of the first test's questions and then left alone. Only the command-line tools use these two: on the wall,
+// every video stays, so there is nothing to cut off.
 export const SURE = 0.48;   // from here up, no wrong video came first
 export const MAYBE = 0.4;   // from here up, the right video is usually among the first three
 
