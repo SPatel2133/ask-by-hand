@@ -140,3 +140,11 @@ page("an empty or meaningless typed question changes nothing", "refund", async (
     assert.equal(await p.run("return document.querySelectorAll('.group').length === 7 && !document.getElementById('intro').hidden && !document.getElementById('ask').hidden"), true, text);
   }
 });
+
+page("titles of the closest videos all start at the same edge, long or short", "refund", async (p) => {
+  await p.run("document.getElementById('ask').value = 'Someone from the IRS called me on my videophone. Is it a scam?'; document.getElementById('type').requestSubmit()");
+  await p.wait("!document.getElementById('read').hidden");
+  const lefts = await p.run("return [...document.querySelectorAll('#near .tile')].map((t) => { const r = document.createRange(); r.selectNodeContents(t.querySelector('b')); return Math.round(r.getBoundingClientRect().left - t.getBoundingClientRect().left); })");
+  assert.equal(lefts.length, 6);
+  assert.equal(new Set(lefts).size, 1, `titles start at different places: ${lefts}`);
+}, { width: 1920, height: 950 });

@@ -144,11 +144,11 @@ header > div { display: flex; gap: .5rem; }
   #near .tile:nth-child(4) { --h: 20.5rem; }
   #near .tile:nth-child(5) { --h: 19rem; }
   #near .tile:nth-child(6) { --h: 17.5rem; }
-  #near .tile { display: flex; flex-direction: column; }
+  #near .tile { display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0; }
   #near .tile b { order: -1; margin: 0 0 1rem; min-height: 2.6em; }
   #near .tile small { order: -1; margin: -.9rem 0 .5rem; }
   #near .tile:first-child b { font-size: 1.5rem; letter-spacing: -.02em; line-height: 1.15; }
-  #near .face { width: min(100%, 15rem); }
+  #near .face { width: min(100%, 15rem); margin-inline: auto; }
 }
 
 /* ---------- the rest ---------- */
