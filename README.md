@@ -78,7 +78,8 @@ So the pass depended a little on who signed. Over all three it is 141 of 183. No
 | Each question answered with the reading of another one | 5 of 61 | | |
 | Without the 13 questions that look most like our sample questions | 37 of 48 | | |
 
-Counted by video, it is better than titles for 12 and worse for 1. Against the old search that is 5 and 1, which could be luck.
+Counted by video, it finds more than the titles alone for 12 videos and less for 1. Against the old search that is 5 and 1, which
+could be luck.
 
 **What got worse:**
 
