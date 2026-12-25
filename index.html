@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ask by Hand: tax help in ASL, signed by people</title>
 <meta name="description" content="The IRS’s tax videos in American Sign Language, each signed by a real person. Browse by picture, or sign your question to bring the closest ones to the front.">
-<meta name="theme-color" content="#8adbd2">
+<meta name="theme-color" content="#f4f3f1">
 <link rel="preconnect" href="https://i.ytimg.com">
-<link rel="preload" href="media/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="media/hanken.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <!-- Asked for together, or a slow phone would find them one after another. -->
 <link rel="modulepreload" href="app.js">
@@ -18,22 +18,34 @@
 <link rel="preload" href="data/videos.json" as="fetch" crossorigin>
 </head>
 <body>
-<header>
+<header class="top">
   <a class="brand" href="./">Ask by Hand</a>
-  <p><a href="#wall">All videos</a> <a href="#person">Talk to a person</a></p>
+  <nav aria-label="Page">
+    <a href="#wall">Videos</a>
+    <a href="#works">Does it work?</a>
+    <a href="#person">Talk to a person</a>
+  </nav>
+  <div>
+    <button type="button" class="go" data-sign>Sign your question</button>
+    <a class="button dark" href="#wall">See all videos</a>
+  </div>
 </header>
 
 <!-- Says out loud what changed, for people who use a screen reader. -->
 <p id="news" class="unseen" aria-live="polite"></p>
 
-<!-- The room. People sit in a horseshoe, so that everyone can see everyone. The open place in the middle is yours. -->
 <div id="room">
-  <div id="floor" aria-hidden="true"></div>
   <div id="middle">
     <section id="intro">
-      <h1>Tax help in ASL, signed by people</h1>
-      <p>Pick a person. Or take your place and sign your question.</p>
-      <button type="button" id="open" class="go">Sign your question</button>
+      <p class="label">IRS tax videos in ASL <span class="chip">70</span></p>
+      <h1>Tax help, signed by people.</h1>
+      <form id="type">
+        <label for="ask" class="unseen">Your tax question</label>
+        <input id="ask" type="search" placeholder="Type a tax question" autocomplete="off" maxlength="400">
+        <button type="submit" class="quiet" aria-label="Find videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></button>
+        <button type="button" id="open" class="go">Sign your question</button>
+      </form>
+      <p class="small" id="note" aria-live="polite">Every video is signed by a person. AI only reads your signing.</p>
     </section>
 
     <section id="panel" hidden aria-label="Sign your question">
@@ -59,8 +71,8 @@
     </section>
 
     <section id="read" hidden aria-labelledby="read-title">
-      <h2 id="read-title" tabindex="-1"><span>This is what I read:</span> <q id="text"></q></h2>
-      <p>If that is not what you signed, the order below is wrong too.</p>
+      <h2 id="read-title" tabindex="-1"><span class="label" id="read-label">This is what I read</span> <q id="text"></q></h2>
+      <p id="doubt">If that is not what you signed, the order below is wrong too.</p>
       <div class="buttons">
         <button type="button" id="again" class="go">Sign again</button>
         <button type="button" id="back" class="quiet">Back to topics</button>
@@ -68,31 +80,67 @@
     </section>
   </div>
   <nav id="topics" aria-label="Topics"></nav>
-  <section id="near" hidden aria-label="Closest to what I read"></section>
+  <section id="near" hidden aria-label="The closest videos"></section>
 </div>
+
+<ul id="facts" aria-label="This page in numbers">
+  <li>Videos that play <span class="chip">70</span></li>
+  <li>Minutes of ASL <span class="chip">203</span></li>
+  <li>Topics <span class="chip">7</span></li>
+  <li>Dead links left out <span class="chip">2</span></li>
+  <li>Videos signed by AI <span class="chip">0</span></li>
+</ul>
+
+<section id="why">
+  <h2>The IRS made 75 tax videos in ASL. To find one, you read a list in English.</h2>
+  <p class="lead">So we put the people first. Look for a face and a topic, or ask in ASL.</p>
+  <p class="buttons"><a class="button go" href="#wall">See the videos</a> <button type="button" id="demo" class="quiet">Watch an example</button></p>
+</section>
 
 <main id="wall" tabindex="-1"></main>
 
+<section id="works" aria-labelledby="works-title">
+  <p class="label">Does the signing work?</p>
+  <h2 id="works-title">Not well enough to depend on. So nothing here depends on it.</h2>
+  <p class="lead">We ran two tests, each with a pass mark set in advance, and missed both. These numbers are from the second. A computer signed every question, and no Deaf person has tried this yet.</p>
+  <dl>
+    <div><span class="haze"><img src="https://i.ytimg.com/vi/3eGvT-BvvFA/hqdefault.jpg" alt="" loading="lazy"></span><dt>Signed questions with the right video in the first three</dt><dd>17<small> of 30</small></dd></div>
+    <div><span class="haze"><img src="https://i.ytimg.com/vi/m0jA-EfaA60/hqdefault.jpg" alt="" loading="lazy"></span><dt>What we needed to pass</dt><dd>23<small> of 30</small></dd></div>
+    <div><span class="haze"><img src="https://i.ytimg.com/vi/cMYuiPjkaT0/hqdefault.jpg" alt="" loading="lazy"></span><dt>The same questions, typed</dt><dd>22<small> of 30</small></dd></div>
+  </dl>
+</section>
+
 <section id="person" aria-labelledby="person-title">
-  <h2 id="person-title">Talk to a person</h2>
-  <div>
-    <p class="number">800-829-1040</p>
-    <p>Call the IRS with your video relay service.</p>
-    <button type="button" class="quiet" data-play="CFoRU7NH-o0">Watch how, in ASL</button>
-  </div>
-  <div>
-    <p class="number">800-829-4059</p>
-    <p>TTY</p>
-  </div>
-  <div>
-    <p class="number"><a href="https://www.irs.gov/vita" target="_blank" rel="noopener">irs.gov/vita</a></p>
-    <p>Free help with your tax return. You can ask for an ASL interpreter.</p>
-    <button type="button" class="quiet" data-play="RYQmG46ZBtM">Watch how, in ASL</button>
-  </div>
+  <p class="label">Talk to a person</p>
+  <h2 id="person-title">Some questions need a conversation.</h2>
+  <ul>
+    <li>
+      <h3>800-829-1040</h3>
+      <p>Call the IRS with your video relay service.</p>
+      <button type="button" class="quiet" data-play="CFoRU7NH-o0">Watch how, in ASL</button>
+    </li>
+    <li>
+      <h3>800-829-4059</h3>
+      <p>Call the IRS with a TTY.</p>
+    </li>
+    <li>
+      <h3><a href="https://www.irs.gov/vita" target="_blank" rel="noopener">irs.gov/vita</a></h3>
+      <p>Free help with your tax return. You can ask for an ASL interpreter.</p>
+      <button type="button" class="quiet" data-play="RYQmG46ZBtM">Watch how, in ASL</button>
+    </li>
+  </ul>
 </section>
 
 <footer>
-  <p>The IRS made these videos, and they play from its own YouTube channel. This site is not the IRS and does not give tax advice.</p>
+  <div>
+    <p class="brand">Ask by Hand</p>
+    <p>The IRS made these videos, and they play from its own YouTube channel. This site is not the IRS and does not give tax advice.</p>
+  </div>
+  <ul>
+    <li><a href="https://github.com/SPatel2133/ask-by-hand">Code and tests</a></li>
+    <li><a href="https://www.irs.gov/newsroom/videos-american-sign-language-asl">The list on IRS.gov</a></li>
+    <li><a href="https://www.sign-speak.com">Signing read by Sign-Speak</a></li>
+  </ul>
 </footer>
 
 <dialog id="player" aria-labelledby="player-title">

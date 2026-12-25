@@ -9,15 +9,15 @@ const camera = $("camera"), you = $("you");
 
 /* ---------- the wall ---------- */
 
-// Each topic is held by one person from its videos. Seven topics, seven different people.
+// Seven topics, held by seven different people. The one in the middle also shows what asking looks like.
 const TOPICS = {
-  refund: ["Your refund", "LstwbSg2eaY", "M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"],
-  file: ["Filing and free help", "bVfRAUYKusg", "M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"],
-  pay: ["Paying what you owe", "AI-8QWh5WfM", "M3 6h18v12H3zM3 10h18M7 15h4"],
-  letter: ["Scams, letters and audits", "v2DyeW1-5Dg", "M3 6h18v12H3zM3 7l9 7 9-7"],
-  family: ["Family, home and school", "TxgNzyfxCzI", "M4 11l8-7 8 7M6 10v10h12V10M10 20v-6h4v6"],
-  income: ["Income and jobs", "yU501EkNmTo", "M4 8h16v11H4zM9 8V5h6v3M4 13h16"],
-  business: ["Business and charity", "_6pU04V9n0M", "M4 10v10h16V10M3 10l2-6h14l2 6zM10 20v-5h4v5"],
+  refund: ["Your refund", "LstwbSg2eaY", "When it comes, where it is now, and how not to lose it."],
+  file: ["Filing and free help", "bVfRAUYKusg", "How to file, how to fix a mistake, and who helps for free."],
+  pay: ["Paying what you owe", "AI-8QWh5WfM", "Every way to pay, and what to do when you can’t."],
+  letter: ["Scams, letters and audits", "v2DyeW1-5Dg", "How to tell a real letter from a trick, and how to answer it."],
+  family: ["Family, home and school", "TxgNzyfxCzI", "Marriage, children, college, a house, a gift."],
+  income: ["Income and jobs", "yU501EkNmTo", "What is taxed, what isn’t, and what changes with a new job."],
+  business: ["Business and charity", "_6pU04V9n0M", "Starting, running and closing one, and having employees."],
 };
 const FRONT = 6; // how many step forward after a question
 const draw = (path, box = "0 0 24 24") => {
@@ -43,6 +43,9 @@ function face(video, soon) {
   return make("span", { className: "face" }, img);
 }
 
+// The same picture again, out of focus, as the light in a panel.
+const haze = (video) => make("span", { className: "haze" }, make("img", { src: `https://i.ytimg.com/vi/${video.id}/${video.picture ?? "hqdefault"}.jpg`, alt: "" }));
+
 function tile(video, soon = false) {
   const picture = face(video, soon);
   picture.append(make("span", { className: "time" }, draw("M0 0 10 6 0 12z", "0 0 10 12"), time(video.seconds)));
@@ -59,28 +62,33 @@ function tile(video, soon = false) {
 const every = fetch("data/videos.json").then((r) => { if (!r.ok) throw new Error("videos"); return r.json(); });
 const videos = every.then((all) => all.filter((v) => v.topic && !v.gone));
 
-function group(id, title, path, list) {
-  const head = make("div", {}, make("h2", {}, ...(path ? [draw(path)] : []), title), make("p", { className: "count", textContent: `${list.length} videos` }));
+function group(id, title, about, list) {
+  const head = make("div", {}, make("div", {}, make("p", { className: "label", textContent: `${list.length} videos` }), make("h2", { textContent: title })), make("p", { className: "lead", textContent: about }));
   return make("section", { className: "group", id }, head, make("div", { className: "tiles" }, ...list.map((v) => tile(v))));
 }
 
 async function byTopic() {
   const list = await videos;
-  $("topics").replaceChildren(...Object.entries(TOPICS).map(([key, [name, who]]) =>
-    make("a", { className: "seat", href: `#${key}` }, face(list.find((v) => v.id === who), true), make("b", { textContent: name }))));
-  $("wall").replaceChildren(...Object.entries(TOPICS).map(([key, [name, , path]]) =>
-    group(key, name, path, list.filter((v) => v.topic === key).sort((a, b) => a.place - b.place))));
+  $("topics").replaceChildren(...Object.entries(TOPICS).map(([key, [name, who]]) => {
+    const video = list.find((v) => v.id === who);
+    const seat = make("a", { className: "seat", href: `#${key}` }, haze(video), make("b", { textContent: name }));
+    if (key === "letter") seat.append(make("span", { className: "said", textContent: "“Someone called me on my videophone and said they are from the IRS. Is it a scam?”" }));
+    seat.append(face(video, true));
+    return seat;
+  }));
+  $("wall").replaceChildren(...Object.entries(TOPICS).map(([key, [name, , about]]) =>
+    group(key, name, about, list.filter((v) => v.topic === key).sort((a, b) => a.place - b.place))));
   $("near").replaceChildren();
   $("near").hidden = $("read").hidden = true;
-  $("topics").hidden = false;
+  $("topics").hidden = $("facts").hidden = $("why").hidden = false;
   $("intro").hidden = !$("panel").hidden;
 }
 
 function byDistance(results) {
-  $("near").replaceChildren(...results.slice(0, FRONT).map((r) => tile(r.video, true)));
-  $("wall").replaceChildren(group("rest", "Everyone else, closest first", null, results.slice(FRONT).map((r) => r.video)));
+  $("near").replaceChildren(...results.slice(0, FRONT).map((r) => { const t = tile(r.video, true); t.prepend(haze(r.video)); return t; }));
+  $("wall").replaceChildren(group("rest", "Everyone else", "Closest first. Nobody is left out.", results.slice(FRONT).map((r) => r.video)));
   $("near").hidden = false;
-  $("topics").hidden = $("intro").hidden = true;
+  $("topics").hidden = $("intro").hidden = $("facts").hidden = $("why").hidden = true;
 }
 
 // People walk from where they were to where they stand now. Browsers that can't do that, and visitors who asked for
@@ -233,20 +241,30 @@ async function ask(a, stream, onReady) {
   }
 }
 
-async function arrange(said) {
+async function arrange(said, typed = false) {
   const a = begin(); // ends the attempt before, so the camera is off from here on
   // A question fits in 80 words. Far more than that would only be a fault, and would take seconds to compare.
   const text = String(said ?? "").trim().split(/\s+/).slice(0, 80).join(" ");
-  if (!text) return problem("empty");
-  show("finding");
-  say("Finding the closest videos…");
-  a.limit(60, () => problem("search"));
+  const nothing = () => { stop(); $("note").textContent = "I need a few more words to find a video."; };
+  if (!text) return typed ? nothing() : problem("empty");
+  if (!typed) { show("finding"); say("Finding the closest videos…"); }
+  a.limit(60, () => { if (typed) { stop(); $("note").textContent = PROBLEMS.search; } else problem("search"); });
   let results;
-  try { results = await (await search())(text); } catch { if (a.on()) problem("search"); return; }
+  try { results = await (await search())(text); } catch {
+    if (!a.on()) return;
+    if (!typed) return problem("search");
+    stop();
+    $("note").textContent = PROBLEMS.search;
+    return;
+  }
   if (!a.on()) return;
+  if (typed && !results.length) return nothing();
   await walk(results.slice(0, FRONT).map((r) => r.video.id), async () => {
     close();
     $("text").textContent = text;
+    $("read-label").textContent = typed ? "You asked" : "This is what I read";
+    $("doubt").hidden = typed;
+    $("again").textContent = typed ? "Sign a question" : "Sign again";
     if (results.length) byDistance(results); else await byTopic();
     $("read").hidden = false;
     $("intro").hidden = true;
@@ -254,7 +272,7 @@ async function arrange(said) {
   if (!history.state?.read) history.pushState({ read: true }, "");
   bring($("read"));
   $("read-title").focus({ preventScroll: true });
-  $("news").textContent = `This is what I read: ${text}. The closest videos: ${results.slice(0, 3).map((r) => r.video.title).join("; ") || "none"}.`;
+  $("news").textContent = `${typed ? "You asked" : "This is what I read"}: ${text}. The closest videos: ${results.slice(0, 3).map((r) => r.video.title).join("; ") || "none"}.`;
 }
 
 // The page's own button and the browser's Back button do the same thing.
@@ -322,6 +340,11 @@ async function withExample() {
 }
 
 $("open").onclick = $("again").onclick = open;
+document.querySelectorAll("[data-sign]").forEach((b) => { b.onclick = open; });
+// At the top the bar is part of the first screen. Further down it stands on its own.
+new IntersectionObserver(([e]) => document.querySelector("header").classList.toggle("top", e.isIntersecting), { rootMargin: "-64px 0px 0px" }).observe($("middle"));
+$("demo").onclick = async () => { await open(); withExample(); };
+$("type").onsubmit = (e) => { e.preventDefault(); arrange($("ask").value, true); };
 $("close").onclick = close;
 $("start").onclick = withCamera;
 $("example").onclick = withExample;

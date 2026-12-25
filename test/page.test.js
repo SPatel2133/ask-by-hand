@@ -100,14 +100,43 @@ page("what was read is fully on the screen after the wall moves", "Someone calle
   assert.ok(top >= 4, `the first line starts at ${top}`);
 }, { width: 1280, height: 600 });
 
-for (const [width, height] of [[1280, 600], [1024, 768], [1440, 900], [1920, 1080]]) {
-  page(`everyone in the horseshoe is whole, and nobody overlaps, at ${width}x${height}`, "refund", async (p) => {
-    const { room, boxes } = await p.run(`const box = (e) => { const r = e.getBoundingClientRect(); return { name: e.textContent.trim().slice(0, 24), l: r.left, t: r.top, r: r.right, b: r.bottom }; };
-      return { room: box(document.getElementById("room")), boxes: [...document.querySelectorAll(".seat"), ...document.querySelectorAll("#intro > *")].map(box) }`);
-    assert.equal(boxes.length, 10);
-    for (const a of boxes) {
-      assert.ok(a.l >= 0 && a.r <= width && a.b <= room.b, `${a.name} is cut off`);
-      for (const b of boxes) if (a !== b) assert.ok(a.r <= b.l || b.r <= a.l || a.b <= b.t || b.b <= a.t, `${a.name} overlaps ${b.name}`);
+for (const [width, height] of [[320, 568], [390, 844], [768, 1024], [1024, 768], [1280, 600], [1440, 900], [1920, 1080]]) {
+  page(`the first screen holds together at ${width}x${height}`, "refund", async (p) => {
+    const s = await p.run(`const box = (e) => { const r = e.getBoundingClientRect(); return { name: (e.textContent || e.id).trim().slice(0, 24), l: r.left, t: r.top, r: r.right, b: r.bottom }; };
+      const faces = [...document.querySelectorAll(".seat")].map((e) => ({ panel: box(e), face: box(e.querySelector(".face")), words: box(e.querySelector("b")) }));
+      return { intro: [...document.querySelectorAll("#intro > *")].map(box), faces, wide: document.documentElement.scrollWidth }`);
+    assert.equal(s.wide, width);
+    assert.equal(s.faces.length, 7);
+    const apart = (a, b) => a.r <= b.l + 1 || b.r <= a.l + 1 || a.b <= b.t + 1 || b.b <= a.t + 1;
+    const boxes = [...s.intro, ...s.faces.map((f) => f.panel)];
+    for (const a of boxes) for (const b of boxes) if (a !== b) assert.ok(apart(a, b), `${a.name} overlaps ${b.name}`);
+    for (const { panel, face, words } of s.faces) {
+      assert.ok(face.l >= panel.l && face.r <= panel.r && words.r <= panel.r, `${words.name} sticks out`);
+      assert.ok(apart(face, words), `${words.name} covers the picture`);
+      assert.ok(Math.min(panel.b, face.b) - face.t >= (face.b - face.t) * 0.6, `${words.name}: too little of the person is in the picture`);
     }
   }, { width, height });
 }
+
+page("a typed question brings the same people forward as a signed one", "I can't pay all my taxes. What can I do?", async (p) => {
+  const front = () => p.run("return [...document.querySelectorAll('#near .tile')].map((t) => t.dataset.id)");
+  await watchExample(p);
+  const signed = await front();
+  assert.match(await p.run("return document.getElementById('read').textContent"), /This is what I read.*order below is wrong/s);
+  await p.run("document.getElementById('back').click()");
+  await p.wait("!document.getElementById('topics').hidden && !document.getElementById('intro').hidden");
+  await p.run("document.getElementById('ask').value = 'I can\\'t pay all my taxes. What can I do?'; document.getElementById('type').requestSubmit()");
+  await p.wait("!document.getElementById('read').hidden");
+  assert.deepEqual(await front(), signed);
+  assert.equal(signed.length, 6);
+  assert.equal(await p.run("return document.querySelectorAll('.tile').length"), 70);
+  assert.equal(await p.run("return document.getElementById('doubt').hidden"), true);
+});
+
+page("an empty or meaningless typed question changes nothing", "refund", async (p) => {
+  for (const text of ["", "   ", "?!", "the and of"]) {
+    await p.run(`document.getElementById("ask").value = ${JSON.stringify(text)}; document.getElementById("type").requestSubmit()`);
+    await new Promise((r) => setTimeout(r, 500));
+    assert.equal(await p.run("return document.querySelectorAll('.group').length === 7 && !document.getElementById('intro').hidden && !document.getElementById('ask').hidden"), true, text);
+  }
+});

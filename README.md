@@ -2,7 +2,7 @@
 
 **The IRS's tax videos in ASL, in one place. Every one is signed by a real person.**
 
-![Seven people from the IRS, sitting in a horseshoe and signing. In the middle: Tax help in ASL, signed by people](media/room.jpg)
+![The first screen: Tax help, signed by people. Seven people from the IRS, each signing about one topic](media/first-screen.jpg)
 
 **[Open the page](https://spatel2133.github.io/ask-by-hand/)**
 
@@ -14,7 +14,8 @@ that these videos are not accessible, because finding one takes several steps an
 
 Ask by Hand puts them on one page:
 
-- **Browse by picture.** 70 videos in seven topics, each tile showing the person who signs. No account, camera or typing.
+- **Browse by picture.** 70 videos in seven topics, each picture showing the person who signs. No account, camera or typing.
+- **Type a question,** in English, if you prefer.
 - **Sign your question (experimental).** Sign-Speak's IRIS 5 reads your ASL, and the whole wall moves so that the closest
   videos come first. The page shows what it read, so you can see when it misread you. Nothing is hidden and nothing is
   called "the answer".
@@ -85,18 +86,14 @@ example replays a real run and says so.
 
 ## Why it looks like this
 
-You walk into a room of people who all face you, and the open place in the middle is yours. That comes from
-[DeafSpace](https://pinelandsalliance.org/wp-content/uploads/2023/09/Gallaudet-University-DeafSpace-Design-Guidelines.pdf),
-Gallaudet University's guidelines for places where people sign:
+The only loud thing on the page should be a person signing. So everything else is quiet: one typeface, warm greys, and one
+colour for what you can do next. That is turquoise, the colour of sign language on the
+[Deaf flag](https://en.wikipedia.org/wiki/Deaf_flag).
 
-- **A horseshoe,** so that everyone can see every face. There is one person for each topic. When you sign, your picture
-  takes the open place. After your question, the closest person stands in front, and the largest.
-- **Turquoise,** because blue and green stand out from every skin tone and rest the eyes. It is also the colour of sign
-  language on the Deaf flag. A bright page lights your own hands for the camera, too.
-- **Yellow is always you:** your place, your button, your pick.
-- **Nothing covers anybody's hands,** and all text has a contrast of at least 7 to 1.
-
-It was built from the guidelines, not by Deaf designers, and nobody Deaf has judged it yet.
+The restraint, the scale and the stepped panels are modelled on [ramp.com](https://ramp.com). The code, typefaces, pictures
+and words are not theirs. From [DeafSpace](https://pinelandsalliance.org/wp-content/uploads/2023/09/Gallaudet-University-DeafSpace-Design-Guidelines.pdf),
+Gallaudet University's guidelines for places where people sign, come two rules: every picture is cropped to the person, with
+all faces at the same height, and nothing ever covers anybody's hands. All text has a contrast of at least 7 to 1.
 
 ## How it works
 
@@ -137,8 +134,8 @@ Not tested: a person signing, a phone in the hand, Safari, Firefox, and a screen
 
 - Videos and scripts: Internal Revenue Service. This project is not connected to the IRS.
 - Sign language recognition, and the computer signer in the example: [Sign-Speak](https://www.sign-speak.com).
-- Typeface: [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/) by the Braille Institute (OFL), made for people
-  who see less.
+- Typefaces: [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) and
+  [Geist Mono](https://github.com/vercel/geist-font), both under the Open Font License.
 - Word meanings: [potion-base-8M](https://huggingface.co/minishlab/potion-base-8M) by Minish (MIT).
 - Test questions in `data/fresh_labels.json`: usa.gov, and Money Stack Exchange users
   ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), with links to each one.
