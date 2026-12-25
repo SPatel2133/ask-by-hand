@@ -39,8 +39,8 @@ function preview(tile, img, id) {
   tile.addEventListener("pointerleave", stop);
 }
 
-function tile(video) {
-  const img = make("img", { src: `https://i.ytimg.com/vi/${video.id}/${video.picture ?? "hqdefault"}.jpg`, alt: "", loading: "lazy", width: 480, height: 270 });
+function tile(video, soon = false) {
+  const img = make("img", { src: `https://i.ytimg.com/vi/${video.id}/${video.picture ?? "hqdefault"}.jpg`, alt: "", loading: soon ? "eager" : "lazy", width: 480, height: 270 });
   const label = [img, make("b", { textContent: video.title })];
   if (video.dated) label.push(make("small", { className: "old", textContent: `About ${video.dated}` }));
   label.push(make("small", { textContent: video.outside ? `${time(video.seconds)}, opens YouTube` : time(video.seconds) }));
@@ -60,14 +60,14 @@ async function byTopic() {
   $("topics").replaceChildren(...Object.entries(TOPICS).map(([key, [name, path]]) => make("a", { href: `#${key}` }, icon(path), name)));
   $("wall").replaceChildren(...Object.entries(TOPICS).map(([key, [name, path]]) => {
     const mine = list.filter((v) => v.topic === key).sort((a, b) => a.place - b.place);
-    return make("section", { className: "group", id: key }, make("h2", {}, icon(path), name), make("div", { className: "tiles" }, ...mine.map(tile)));
+    return make("section", { className: "group", id: key }, make("h2", {}, icon(path), name), make("div", { className: "tiles" }, ...mine.map((v) => tile(v))));
   }));
   $("topics").hidden = false;
   $("read").hidden = true;
 }
 
 function byDistance(results) {
-  $("wall").replaceChildren(make("section", { className: "group" }, make("h2", { textContent: "Closest to what I read" }), make("div", { className: "tiles" }, ...results.map((r) => tile(r.video)))));
+  $("wall").replaceChildren(make("section", { className: "group" }, make("h2", { textContent: "Closest to what I read" }), make("div", { className: "tiles" }, ...results.map((r, i) => tile(r.video, i < 8)))));
   $("topics").hidden = true;
 }
 
