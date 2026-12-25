@@ -94,5 +94,275 @@
   "heard": "Do you have to pay income taxes on Social Security Disability?",
   "confidence": 0.993870720575637,
   "clip": "slggen_cef109899af8452c8d0a431f63e9dbdf"
+ },
+ "third-252": {
+  "asked": "how long does it take to receive your refund?",
+  "heard": "How long does it take to get your refund?",
+  "confidence": 0.8707258181602553,
+  "clip": "slggen_4e5de5fab48641dd9fd5bfd73848f7d0"
+ },
+ "third-253": {
+  "asked": "are social security benefits taxable income?",
+  "heard": "Credit is taxable income.",
+  "confidence": 0.9991771519659268,
+  "clip": "slggen_ed906682b08041128710e28e8045a145"
+ },
+ "third-279": {
+  "asked": "is social security exempt from tax?",
+  "heard": "Security is exempt from tax.",
+  "confidence": 0.981812291581132,
+  "clip": "slggen_c867e5f110f341f2bf1f350d7fd10614"
+ },
+ "third-269": {
+  "asked": "do you pay taxes on social security retirement income?",
+  "heard": "Do you pay taxes on Social Security retirement income?",
+  "confidence": 0.9988313661464316,
+  "clip": "slggen_de06f406c35945f9aa4c2dd5041d2fb1"
+ },
+ "third-287": {
+  "asked": "how long does it take for your income tax to direct deposit?",
+  "heard": "How long does it take for your income tax refund direct deposit?",
+  "confidence": 0.9929861724612176,
+  "clip": "slggen_3f16de0cb07a47b787c8d5ee9bba6cdc"
+ },
+ "third-314": {
+  "asked": "what does it mean when it says your taxes is still being processed?",
+  "heard": "What does it mean when it says your taxes are still being processed?",
+  "confidence": 0.9894591149934217,
+  "clip": "slggen_87333c1facc8483caba6fdb2a65f5251"
+ },
+ "third-322": {
+  "asked": "are monetary gifts from family members taxable?",
+  "heard": "Monetary gifts from family members and their tax implications.",
+  "confidence": 0.9860530468035938,
+  "clip": "slggen_c591dc69667f4454b7528588095643ad"
+ },
+ "third-323": {
+  "asked": "how can you check to see if you owe the irs?",
+  "heard": "How can you check to see if you owe the IRS?",
+  "confidence": 0.9568699290799336,
+  "clip": "slggen_4c140bd5080e412ba3bfa02cc30ff085"
+ },
+ "third-326": {
+  "asked": "are gains in a roth ira taxable?",
+  "heard": "Increase in Roth IRA taxable.",
+  "confidence": 0.9994098749585988,
+  "clip": "slggen_ba21139e30204ca4858ec17d8e8b74f6"
+ },
+ "third-350": {
+  "asked": "are any college expenses tax deductible?",
+  "heard": "Are any college expenses tax deductible?",
+  "confidence": 0.9779011834297736,
+  "clip": "slggen_dbccff7593f64b1eb4905726d4223ed3"
+ },
+ "third-331": {
+  "asked": "is social security disability taxable married filing separately?",
+  "heard": "Socially, legally, and tax-wise, same-sex marriage is popular.",
+  "confidence": 0.6707562515292035,
+  "clip": "slggen_62fd12ed8fde4fdd9f9646e9fe32cde5"
+ },
+ "third-338": {
+  "asked": "how many years can i go back to amend my taxes?",
+  "heard": "How many years can I go back and amend my taxes?",
+  "confidence": 0.9890186052868456,
+  "clip": "slggen_75a3494b5c5044e09d79acb9db2bef01"
+ },
+ "third-454": {
+  "asked": "how do you check if you owe irs?",
+  "heard": "How do you check if you owe the IRS?",
+  "confidence": 0.9639271844705286,
+  "clip": "slggen_63720234c0e64e1c9efa9e4843afb33b"
+ },
+ "third-588": {
+  "asked": "how do you know if you owe money for taxes?",
+  "heard": "How do you know if you owe money for taxes?",
+  "confidence": 0.9841826293435214,
+  "clip": "slggen_60a296e6eb0b4e369853b3632caccb71"
+ },
+ "third-554": {
+  "asked": "do you have to pay taxes on money from a class action lawsuit?",
+  "heard": "Do you have to pay taxes on money from a class action lawsuit?",
+  "confidence": 0.9974661966073924,
+  "clip": "slggen_8be62c4ada88413185d3a8b71f55bd7f"
+ },
+ "third-568": {
+  "asked": "can you deduct home equity loan interest on your taxes?",
+  "heard": "Can you deduct home equity loan interest on your taxes?",
+  "confidence": 0.9991004815790446,
+  "clip": "slggen_c042c68a51a54bd7956cd213ab2206ea"
+ },
+ "third-609": {
+  "asked": "how do you know if you are eligible for earned income tax credit?",
+  "heard": "How do you know if you are eligible for income tax credits?",
+  "confidence": 0.95061521363964,
+  "clip": "slggen_7681e5ba8ff0464590cf32f16c8de129"
+ },
+ "third-656": {
+  "asked": "do self employed pay tax?",
+  "heard": "Are you self-employed? Yes, I am self-employed.",
+  "confidence": 0.43681599365543466,
+  "clip": "slggen_f5a15578cd2c4ac5a4ad821a3dc9a5b3"
+ },
+ "third-692": {
+  "asked": "when are quarterly taxes due 2020?",
+  "heard": "When are the quarterly taxes due?",
+  "confidence": 0.988850420329046,
+  "clip": "slggen_60c518b6c25f45a3af30de7c109cf0f7"
+ },
+ "third-708": {
+  "asked": "do i need to pay self employment tax quarterly?",
+  "heard": "I need to pay my self-employment tax for this quarter.",
+  "confidence": 0.9835289340305844,
+  "clip": "slggen_b99b1290583949a8a2c76e008d1d6228"
+ },
+ "third-639": {
+  "asked": "what expenses qualify for american opportunity tax credit?",
+  "heard": "What expenses qualify for the American Opportunity Tax Credit?",
+  "confidence": 0.9825948635263764,
+  "clip": "slggen_53078f0ed2b349a2ba2f1f41aee8266f"
+ },
+ "third-928": {
+  "asked": "are state lottery winnings taxable?",
+  "heard": "Louisiana State won the game.",
+  "confidence": 0.9682746231699388,
+  "clip": "slggen_50f6e67d0ddb43cd8c6ca816d9a911ba"
+ },
+ "third-948": {
+  "asked": "how can i change my address for irs?",
+  "heard": "How can I change my address for the IRS?",
+  "confidence": 0.959493644133625,
+  "clip": "slggen_17489b8c2af94776854ee7a89f73101e"
+ },
+ "third-954": {
+  "asked": "are gifts over $10000 taxable?",
+  "heard": "Gifts over 10,000 dollars",
+  "confidence": 0.985883997965098,
+  "clip": "slggen_ca4668b4527241a28e05a9b7f507605a"
+ },
+ "third-967": {
+  "asked": "W-4 filled out, no taxes take out of paycheck?",
+  "heard": "Fill out the form so taxes are taken out of your paycheck.",
+  "confidence": 0.942616618037983,
+  "clip": "slggen_fcc50bf27f2e4ae298058dac4fa9a144"
+ },
+ "third-977": {
+  "asked": "do i need form 1098 t to file taxes?",
+  "heard": "Do I need to file Form 8949?",
+  "confidence": 0.9378998223663252,
+  "clip": "slggen_79cf6ac1e81c411aab696e1665d12c2a"
+ },
+ "third-990": {
+  "asked": "can i file taxes married filing separately?",
+  "heard": "Can I file my taxes separately from my spouse?",
+  "confidence": 0.5349282021558164,
+  "clip": "slggen_73a08eb931be4142835af43674d0aa62"
+ },
+ "third-1034": {
+  "asked": "do you need to file a tax return if you don't owe?",
+  "heard": "Do you need to file a tax return if you don't owe any taxes?",
+  "confidence": 0.9680082890234644,
+  "clip": "slggen_b8b551091d7140ad9f13a0dd7123595a"
+ },
+ "third-1054": {
+  "asked": "when are you required to fill out a w4?",
+  "heard": "When did you fill it out?",
+  "confidence": 0.8245847648347563,
+  "clip": "slggen_fd276fcc41e04fc2937b0788a8d77cba"
+ },
+ "third-1099": {
+  "asked": "what is w 2g tax form?",
+  "heard": "What is a W-9 tax form?",
+  "confidence": 0.896841361386056,
+  "clip": "slggen_116070b2a1dd43e9bce044973c6c102a"
+ },
+ "third-1091": {
+  "asked": "how long does it take for amended tax return to come back?",
+  "heard": "How long does it take to get a refund?",
+  "confidence": 0.75822291562714,
+  "clip": "slggen_0ef60eeef7094c6fbbe237d8e8783411"
+ },
+ "third-1116": {
+  "asked": "what is tax form 1098 t used for?",
+  "heard": "What is the tax form used for?",
+  "confidence": 0.9911970391346524,
+  "clip": "slggen_5e46d4222fc94abfbadd1c9a73f23172"
+ },
+ "third-1147": {
+  "asked": "what is the maximum amount you can gift someone tax free in 2020?",
+  "heard": "What is the maximum amount you can give someone tax-free in 2020?",
+  "confidence": 0.9955085291333116,
+  "clip": "slggen_8a8c4dfba71642d9aabdb01d7f7b6324"
+ },
+ "third-1163": {
+  "asked": "what percentage of federal taxes should be withheld from my paycheck?",
+  "heard": "What percentage of federal taxes do I need to pay from my paycheck?",
+  "confidence": 0.9926018092202622,
+  "clip": "slggen_024239b61e564bfa813e47e6d831f754"
+ },
+ "third-1220": {
+  "asked": "do you have to file taxes if you are getting a refund?",
+  "heard": "You have to file taxes if you get one.",
+  "confidence": 0.9963623030936172,
+  "clip": "slggen_c5b5a5082d424bb29881dc0189a3eedf"
+ },
+ "third-1236": {
+  "asked": "do you have to file an extension for federal taxes?",
+  "heard": "You have to file an extension for federal taxes.",
+  "confidence": 0.995160405745638,
+  "clip": "slggen_0af2544790d542bea79c9461bc17cdf6"
+ },
+ "third-1255": {
+  "asked": "are child care expenses a deduction or a credit?",
+  "heard": "Child care expenses or benefits.",
+  "confidence": 0.9963672301144656,
+  "clip": "slggen_5a349e8c10bf445cbc9e5fe439e62e85"
+ },
+ "third-1302": {
+  "asked": "how much money can you give your child tax free?",
+  "heard": "How much money can you give your child tax-free?",
+  "confidence": 0.9904918122822678,
+  "clip": "slggen_c6b52cd4631f450492440797f40531be"
+ },
+ "third-1372": {
+  "asked": "are game show winnings taxable?",
+  "heard": "The game shows the winner.",
+  "confidence": 0.973563879526242,
+  "clip": "slggen_8dcfa77294fc44728aac80afabc2bbae"
+ },
+ "third-1373": {
+  "asked": "how much money can you win before you have to pay taxes?",
+  "heard": "How much money can you win before you have to pay taxes?",
+  "confidence": 0.9978407641939644,
+  "clip": "slggen_894af613831e4e4b9b9893df4fd14036"
+ },
+ "third-1421": {
+  "asked": "what is aotc for taxes?",
+  "heard": "What is ACTC for taxes?",
+  "confidence": 0.9993607043972672,
+  "clip": "slggen_a3dcc366c1434cedae4604fc34b4b097"
+ },
+ "third-1400": {
+  "asked": "Can I claim non-summer day camps as child care expenses on 2023 US taxes?",
+  "heard": "Can I work at a day camp as a childcare provider, spending my time on the U.S. stage?",
+  "confidence": 0.9588954022946647,
+  "clip": "slggen_5b674b49b11c41ffb26b203f4f173a81"
+ },
+ "third-1427": {
+  "asked": "do we have to file taxes by april 15?",
+  "heard": "Do we need to file taxes by April 15th?",
+  "confidence": 0.992382988350441,
+  "clip": "slggen_de2eabbae4fd4d40b35f2932e68a9b0f"
+ },
+ "third-1465": {
+  "asked": "is nobel prize money taxed?",
+  "heard": "Nobel Prize money is taxed.",
+  "confidence": 0.989212186577619,
+  "clip": "slggen_cebaa2e4d23247cf9229384bb7068c5d"
+ },
+ "third-1495": {
+  "asked": "are books for college tax deductible?",
+  "heard": "This book is for college tax.",
+  "confidence": 0.9932853738301464,
+  "clip": "slggen_5b8fb1b599614ff88f125c8393beaafc"
  }
 }

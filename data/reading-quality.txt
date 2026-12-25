@@ -1,0 +1,5 @@
+first test                  76 clips   BLEU 43.5   BLEURT 67.0
+second test                 30 clips   BLEU 41.0   BLEURT 69.3
+third test                  61 clips   BLEU 43.6   BLEURT 66.4
+third test, default-male    61 clips   BLEU 43.7   BLEURT 65.9
+third test, v2-subject-1    61 clips   BLEU 41.9   BLEURT 64.5

@@ -27,7 +27,7 @@ The AI never signs an answer and never gives tax advice. It only changes the ord
 
 ## Does the signing work?
 
-About four times out of five, when there is a video and a computer signs. That is not enough to depend on, so the page also
+About three times out of four, when there is a video and a computer signs. That is not enough to depend on, so the page also
 works without it.
 
 Each test had a pass mark that was set first, and questions that the search had never seen. **It failed two and passed the
@@ -56,6 +56,17 @@ was 500 at first. That gave too few, so 1,000 more were drawn once, before anyth
 141. With at most 6 for the same video, 61 were left, one more than the smallest number the rules allow. There won't be a
 fourth test.
 
+**With other signers it does not fully hold up.** Two more of Sign-Speak's avatars signed the same 61 questions afterwards. The
+rule, published first, was that both had to reach 47:
+
+| Signer | Right video in the first three | Only titles |
+|---|---|---|
+| `default-female`, the one in the test | 49 of 61 | 34 |
+| `default-male` | 48 of 61 | 33 |
+| `v2-subject-1` | **44 of 61** | 29 |
+
+So the pass depended a little on who signed. Over all three it is 141 of 183. Nothing was changed after this.
+
 **Harder ways to look at it** (`node tools/cheat-third.mjs`):
 
 | | This search | Only titles | Old search |
@@ -83,6 +94,10 @@ trained on 3,769 sample questions, written by a helper who never saw a test. It 
   That is one company's system reading itself. 9 of the 61 readings are word for word what was typed, which real ASL would not
   give.
   A person's signing could go better or worse.
+- **Were the avatars easier to read than people? It doesn't look like it.** Sign-Speak
+  [reports](https://www.sign-speak.com/introducing-iris) how close this model comes with real people who sign everyday
+  sentences to a webcam: 53.8 on BLEU and 80.3 on BLEURT. On our avatar clips, the same two scores are about 43 and 66
+  (`tools/reading-quality.py`). Those are other sentences, so this is a hint and not proof.
 - **No Deaf person has tested this yet.** That is the biggest gap in the project.
 - 61 questions is still few, and some ask nearly the same thing. The true share could be anywhere from 69% to 88%, or even
   further off.

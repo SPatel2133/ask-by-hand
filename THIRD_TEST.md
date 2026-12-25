@@ -52,3 +52,6 @@ the reader and the scoring stay the same. A clip that fails three times counts a
 Both numbers are published next to the 49, whatever they are. **The result holds up only if both reach 47.** Nothing is tuned
 afterwards. This is a check of the third test and not a fourth one: it can make the claim smaller, not larger. All of them are
 computers.
+
+**Result: it does not hold up.** `default-male` reached 48, `v2-subject-1` only 44. Both beat the titles by far (33 and 29). The
+search stays as it is, and the claim gets smaller: about three times out of four, 141 of 183 over all three signers.
