@@ -78,3 +78,10 @@ test("when the list of videos doesn't load, the page says so and links to the IR
     await p.wait("document.getElementById('wall').textContent.trim()", 5000);
     assert.equal(await p.run("return document.querySelector('#wall a')?.href"), "https://www.irs.gov/newsroom/videos-american-sign-language-asl");
   }, { before: (p) => p.send("Network.setBlockedURLs", { urls: ["*videos.json*", "*i.ytimg.com*"] }) }));
+
+page("what was read is fully on the screen after the wall moves", "Someone called me on my videophone and said they were from the IRS", async (p) => {
+  await watchExample(p);
+  await new Promise((r) => setTimeout(r, 1200));
+  const top = await p.run("return document.getElementById('read-title').getBoundingClientRect().top");
+  assert.ok(top >= 4, `the first line starts at ${top}`);
+}, { width: 1280, height: 600 });

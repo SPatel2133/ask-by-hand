@@ -53,6 +53,7 @@ header p { flex: 1; min-width: 15rem; color: var(--soft); }
 #side { display: grid; gap: 1rem; max-width: 38rem; }
 #consent { display: grid; gap: .6rem; }
 
+#panel, #read { scroll-margin-top: .75rem; }
 #read { display: grid; gap: .5rem; border-left: 5px solid var(--sea); padding: .25rem 0 .25rem 1.25rem; margin-bottom: 1.25rem; }
 #read h2 { font-weight: 600; }
 #read .buttons { margin-top: .5rem; }
