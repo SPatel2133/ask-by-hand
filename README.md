@@ -25,10 +25,15 @@ Ask by Hand puts them on one page:
 
 The AI never signs an answer and never gives tax advice. It only changes the order of videos made by people.
 
-**Why not just type?** You can, and in our test typing did slightly better. But ASL is a language of its own, and for many Deaf
-people English is the second one. So you can ask in either. What matters more is the answer: a person who explains it in ASL,
-where a search engine mostly gives you pages of English. Whether Deaf people want to sign their question here, we don't know. We
-haven't been able to ask one yet.
+**Why not just type?** You can, and in our test typing did slightly better. But ASL is a language of its own, and
+[the primary language of many deaf North Americans](https://www.nidcd.nih.gov/health/american-sign-language). For people who sign,
+written text is [often a second language](https://www.w3.org/WAI/WCAG22/Understanding/sign-language-prerecorded.html). So you can
+ask in either one, and a person answers in ASL.
+
+Studies point both ways. In [a survey of 60 Deaf signers](https://arxiv.org/abs/2008.05691), most preferred to sign, yet on social
+media they mostly wrote English, because it is quick. In [a trial with 23 deaf people](https://arxiv.org/abs/2404.14605) and a smart
+speaker, signing was liked slightly more than two kinds of touch control. We found no study about looking up tax help, and no Deaf
+person has tried this page.
 
 ## Does the signing work?
 
