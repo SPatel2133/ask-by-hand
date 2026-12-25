@@ -16,8 +16,8 @@ Ask by Hand puts them on one page:
 
 - **Browse by picture.** 70 videos in seven topics, each picture showing the person who signs. No account, camera or typing.
 - **Type a question,** in English, if you prefer.
-- **Sign your question (experimental).** Sign-Speak's IRIS 5 reads your ASL, and the whole wall moves so that the closest
-  videos come first. The page shows what it read, so you can see when it misread you. Nothing is hidden and nothing is
+- **Sign your question (experimental).** Sign-Speak's IRIS 5 reads your ASL, and the closest videos come to the
+  front. The page shows what it read, so you can see when it misread you. Nothing is hidden and nothing is
   called "the answer".
 - **Reach a person.** The relay and TTY numbers are always on the page, with the IRS's own signed explanation.
 
@@ -40,7 +40,7 @@ For comparison, on the 30 questions of the second test: typed instead of signed,
 22 times. Signed, but searching only the titles, 12 times. With 30 questions, that last gap could be luck. Always showing
 the same three popular videos would have got 11, if you picked them after seeing the answers.
 
-After the first failure the design changed from one answer to three. After the second it changed again, to a wall you can
+After the first failure the design changed from one answer to three. After the second it changed again, to a page you can
 use without signing. The rule written before the first test said to drop the idea, and we didn't, so weigh that as you see
 fit.
 
@@ -50,8 +50,8 @@ fit.
   That is one company's system reading itself. The readings often match the English word for word, which real ASL would not.
   A person's signing could go better or worse.
 - **No Deaf person has tested this yet.** That is the biggest gap in the project.
-- Only questions that have a video count in the second test. Most of the 150 we collected don't, and the wall moves for
-  those too.
+- Only questions that have a video count in the second test. Most of the 150 we collected don't, and the page still
+  shows an order for those.
 
 The questions come from the IRS's own FAQ, usa.gov, and people on Money Stack Exchange. In the second test, two helpers
 (AI models) labelled the questions separately, without seeing the search, and agreed on 143 of 150.
@@ -81,7 +81,7 @@ example replays a real run and says so.
 | `npm run speed` | Times a first visit on a slow phone connection (needs Chrome) |
 | `node tools/first-test.mjs --misses` | Scores the first test again, with every miss |
 | `node tools/second-test.mjs --misses` | Scores the second test again, with every miss |
-| `node tools/page.mjs new-8 wall.png` | Uses the page in Chrome with one signed question from that test, and takes a picture. `new-34` shows a miss |
+| `node tools/page.mjs new-8 page.png` | Uses the page in Chrome with one signed question from that test, and takes a picture. `new-34` shows a miss |
 | `node tools/attack.mjs 7` | Throws odd text and random clicks at the page. The number is the seed |
 
 ## Why it looks like this
@@ -98,7 +98,7 @@ all faces at the same height, and nothing ever covers anybody's hands. All text 
 ## How it works
 
 ```
-camera ──WebRTC──▶ Sign-Speak IRIS 5 ──text──▶ ranking in your browser ──▶ the wall, closest first
+camera ──WebRTC──▶ Sign-Speak IRIS 5 ──text──▶ ranking in your browser ──▶ all videos, closest first
 ```
 
 - **[src/listen.js](src/listen.js)** opens a live session. Sign activity detection starts and stops the reading, so hands
@@ -111,7 +111,7 @@ camera ──WebRTC──▶ Sign-Speak IRIS 5 ──text──▶ ranking in yo
 - **[src/plain.js](src/plain.js)** knows plain ways to sign tax words. It starts from the IRS's own advice to interpreters:
   sign "refund" as "get money back from the government".
 
-Two of the 75 videos on the IRS's list no longer play, so the wall leaves them out. Three more teach interpreters how to
+Two of the 75 videos on the IRS's list no longer play, so the page leaves them out. Three more teach interpreters how to
 sign tax terms. One plays only on YouTube. Three are about past tax years, and say so.
 
 ## Limits: who it still leaves out
