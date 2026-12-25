@@ -2,6 +2,10 @@
 
 **The IRS's tax videos in ASL, on one wall. Every one is signed by a real person.**
 
+![The wall: IRS videos by topic, each picture showing the person who signs](media/wall.jpg)
+
+**[Open the page](https://spatel2133.github.io/ask-by-hand/)**
+
 The IRS has published 75 tax videos in American Sign Language. To find one on IRS.gov, you read
 [a table of English titles](https://www.irs.gov/newsroom/videos-american-sign-language-asl). That is an odd thing to ask
 of someone who wants ASL. In August 2026, Janell Blazovich argued in
@@ -71,7 +75,7 @@ example replays a real run and says so.
 
 | Command | What it does |
 |---|---|
-| `npm test` | Checks the rules the page relies on |
+| `npm test` | Checks the rules the page relies on, with a mock camera and a mock Sign-Speak, so nothing is sent |
 | `npm run check` | Asks YouTube whether every video still plays |
 | `npm run speed` | Times a first visit on a slow phone connection (needs Chrome) |
 | `node tools/first-test.mjs --misses` | Scores the first test again, with every miss |
@@ -98,11 +102,13 @@ camera ──WebRTC──▶ Sign-Speak IRIS 5 ──text──▶ ranking in yo
 Two of the 75 videos on the IRS's list no longer play, so the wall leaves them out. Three more teach interpreters how to
 sign tax terms. One plays only on YouTube. Three are about past tax years, and say so.
 
-## Who it still leaves out
+## Limits: who it still leaves out
 
 If ASL is your first language and you read little English, this page is still not good enough. The buttons, topics, titles
 and the consent text are in English, and there are no signed instructions. Those should be signed by a Deaf person, not by
 an avatar, and we don't have one yet.
+
+Not tested: a person signing, a phone in the hand, Safari, Firefox, and a screen reader by ear.
 
 ## Privacy
 
