@@ -89,7 +89,7 @@ page("nothing covers the hands of whoever is signing", "refund", async (p) => {
 
 test("when the list of videos doesn't load, the page says so and links to the IRS", { skip: hasChrome ? false : "Chrome was not found" }, () =>
   withPage(async (p) => {
-    await p.wait("document.getElementById('wall').textContent.trim()", 5000);
+    await p.wait("document.getElementById('wall')?.textContent.trim()", 5000);
     assert.equal(await p.run("return document.querySelector('#wall a')?.href"), "https://www.irs.gov/newsroom/videos-american-sign-language-asl");
   }, { before: (p) => p.send("Network.setBlockedURLs", { urls: ["*videos.json*", "*i.ytimg.com*"] }) }));
 
@@ -106,6 +106,7 @@ for (const [width, height] of [[320, 568], [390, 844], [768, 1024], [1024, 768],
       const faces = [...document.querySelectorAll(".seat")].map((e) => ({ panel: box(e), face: box(e.querySelector(".face")), words: box(e.querySelector("b")) }));
       return { intro: [...document.querySelectorAll("#intro > *")].map(box), faces, wide: document.documentElement.scrollWidth }`);
     assert.equal(s.wide, width);
+    assert.ok(await p.run("return document.querySelector('header').offsetHeight") <= 72, "the bar at the top wraps");
     assert.equal(s.faces.length, 7);
     const apart = (a, b) => a.r <= b.l + 1 || b.r <= a.l + 1 || a.b <= b.t + 1 || b.b <= a.t + 1;
     const boxes = [...s.intro, ...s.faces.map((f) => f.panel)];
@@ -148,3 +149,11 @@ page("titles of the closest videos all start at the same edge, long or short", "
   assert.equal(lefts.length, 6);
   assert.equal(new Set(lefts).size, 1, `titles start at different places: ${lefts}`);
 }, { width: 1920, height: 950 });
+
+for (const width of [390, 768]) page(`the closest videos leave no holes at ${width}`, "refund", async (p) => {
+  await p.run("document.getElementById('ask').value = 'I can\\'t pay all my taxes. What can I do?'; document.getElementById('type').requestSubmit()");
+  await p.wait("!document.getElementById('read').hidden");
+  const rows = await p.run("const rows = {}; for (const t of document.querySelectorAll('#near .tile')) (rows[Math.round(t.getBoundingClientRect().bottom)] ??= []).push(Math.round(t.getBoundingClientRect().top)); return Object.values(rows)");
+  assert.equal(rows.flat().length, 6);
+  for (const tops of rows) assert.equal(new Set(tops).size, 1, `heights differ in one row: ${tops}`);
+}, { width, height: 844 });

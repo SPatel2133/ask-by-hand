@@ -38,7 +38,7 @@ h2 { font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.05; letter-spacing: -.0
 q { overflow-wrap: anywhere; }
 .unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .lead { font-size: 1.25rem; line-height: 1.35; color: var(--soft); text-wrap: pretty; max-width: 34rem; }
-.small { font-size: .875rem; color: var(--soft); }
+.small { font-size: .875rem; color: var(--soft); text-wrap: balance; }
 .label { font: 400 .8125rem/1.4 "Geist Mono", ui-monospace, monospace; letter-spacing: .02em; text-transform: uppercase; color: var(--soft); }
 .chip { display: inline-block; padding: .05rem .4rem; border-radius: .25rem; background: var(--paper); color: var(--ink); font: 500 .8125rem/1.5 "Geist Mono", ui-monospace, monospace; letter-spacing: 0; }
 
@@ -47,6 +47,9 @@ button, .button { display: inline-flex; align-items: center; justify-content: ce
 .go:hover { background: #22cdbc; }
 .quiet { background: var(--fill); }
 .quiet:hover { background: #dad7d1; }
+/* Where live signing is off, the example is the next step. */
+#start[hidden] ~ #example { background: var(--accent); }
+#start[hidden] ~ #example:hover { background: #22cdbc; }
 .dark { background: var(--black); color: var(--paper); }
 .dark:hover { background: #3a3835; }
 .buttons { display: flex; flex-wrap: wrap; gap: .5rem; }
@@ -58,6 +61,7 @@ header.top [data-sign] { visibility: hidden; } /* the first screen has this butt
 header nav { display: flex; gap: 1.75rem; font-size: .9375rem; margin-inline-end: auto; }
 header nav a { text-decoration: none; padding: .6rem 0; }
 header nav a:hover { text-decoration: underline; }
+header * { white-space: nowrap; }
 header button, header .button { min-height: 2.75rem; padding: 0 1rem; font-size: .9375rem; }
 header > div { display: flex; gap: .5rem; }
 
@@ -130,13 +134,13 @@ header > div { display: flex; gap: .5rem; }
 #read p { color: var(--soft); }
 
 /* The closest stand in front. Each next one is a step further back. */
-#near { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; }
+#near { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
 #near .tile { position: relative; isolation: isolate; overflow: hidden; background: #24211f; color: var(--paper); padding: 1.1rem 1rem 1.25rem; }
 #near .tile b { display: block; margin-top: .8rem; font-weight: 400; font-size: 1.0625rem; line-height: 1.25; text-wrap: balance; }
 #near .tile small { display: block; font-size: .875rem; }
 
 @media (min-width: 62rem) {
-  #near { grid-template-columns: 1.7fr 1.35fr 1.15fr 1fr 1fr 1fr; }
+  #near { grid-template-columns: 1.7fr 1.35fr 1.15fr 1fr 1fr 1fr; align-items: end; }
   #near .tile { height: var(--h); padding: 1.5rem 1.25rem 0; }
   #near .tile:nth-child(1) { --h: 28rem; }
   #near .tile:nth-child(2) { --h: 25rem; }
@@ -207,13 +211,15 @@ dialog::backdrop { background: rgb(12 11 10 / .7); }
 
 @media (max-width: 62rem) {
   /* On a phone the seven people are a grid you can tap, and the middle one comes first with its example. */
-  #topics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  header nav { display: none; }
+  header { justify-content: space-between; }
+  #topics, #near { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .seat, .seat:nth-child(n) { --h: 15rem; }
   .seat:nth-child(4) { --h: 23rem; grid-column: 1 / -1; grid-row: 1; }
 }
 @media (max-width: 46rem) {
-  header nav, header .dark { display: none; }
-  header { justify-content: space-between; }
+  header .dark { display: none; }
+  #topics, #near { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #type { flex-wrap: wrap; }
   #type .go { width: 100%; }
   #facts { justify-content: flex-start; padding-inline: 0; }
