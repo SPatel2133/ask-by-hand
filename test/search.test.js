@@ -3,8 +3,7 @@ import { test } from "node:test";
 import { readFileSync } from "node:fs";
 import { heard, loadSearch, questions, read, videos } from "../tools/load.mjs";
 import { createMeaning } from "../src/meaning.js";
-import { plain } from "../src/plain.js";
-import { createSearch, passages, words } from "../src/search.js";
+import { createSearch, needs, passages, words } from "../src/search.js";
 
 const search = loadSearch();
 
@@ -51,7 +50,7 @@ test("loading only the parts a question needs gives exactly the same order and s
   for (const text of said) {
     const meaning = createMeaning(pieces); // a new visitor every time
     meaning.add(part("own"));
-    const need = meaning.missing(words(plain(text)));
+    const need = meaning.missing(needs(text));
     fetched += need.length;
     need.map(part).forEach(meaning.add);
     assert.deepEqual(createSearch(videos, meaning)(text).results.map((r) => [r.video.id, r.score]), search(text).results.map((r) => [r.video.id, r.score]), text);

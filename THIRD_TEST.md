@@ -1,0 +1,24 @@
+# The third test: rules written before any question was collected
+
+Two tests failed, so the search was changed. This is the only test of the changed search. There will be no fourth.
+
+1. **Lock.** The search is finished first and tagged `search-2`. Nothing in `src/`, `data/videos.json` or `data/words/` that
+   changes the order may change after that.
+2. **Collect.** Then `tools/collect-third.py` draws 500 questions: 400 that people typed into Google (GooAQ) and 100 of the
+   newest from Stack Exchange. It prints counts only. The builder doesn't read them.
+3. **Label.** Two helpers, who don't see the search or each other, choose the one video that answers each question, or none.
+   Only questions where both chose the same video count. At most 6 for one video, the first ones in the file, so that one
+   popular subject can't decide the result. Then at most 100, in file order. Under 60, and the test is called too small.
+4. **Sign.** Sign-Speak's avatar signs each one, and `iris.5.gaze`, the model the page uses, reads it. If a clip fails, it is
+   tried twice more. A clip that never works counts as a miss.
+5. **Score once:** is the right video among the first three?
+
+**It passes if both are true for the signed questions:**
+
+- the right video is in the first three for at least 77% (the same share as the second test asked for);
+- it beats the same search when it only knows the titles, which is all that IRS.gov shows, with p < 0.05 in an exact paired
+  test.
+
+The old search is scored on the same clips. The page ships whichever of the two does better. The result goes in the README
+next to the two failures, whatever it is, with typed questions and the two sources shown apart. All signing is by a computer
+avatar, so the result says nothing certain about a person's signing.

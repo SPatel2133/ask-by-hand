@@ -1,19 +1,20 @@
-// Shrinks the published model (30 MB) to one byte per number (under 8 MB) and cuts it into parts the page can fetch.
+// Shrinks the word table (30 MB) to one byte per number (under 8 MB) and cuts it into parts the page can fetch.
 // Run it again when the videos change, because the part "own" holds the pieces their words use.
-// node tools/build-model.mjs FOLDER_WITH_model.safetensors_AND_tokenizer.json
+// node tools/build-model.mjs FOLDER_OF_potion-base-8M TRAINED.f32      (the second comes from tools/train-words.py)
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { BLOCK, SIZE, createMeaning } from "../src/meaning.js";
-import { plain } from "../src/plain.js";
-import { words } from "../src/search.js";
+import { needs, passages } from "../src/search.js";
 
-const from = process.argv[2];
+const [from, trained] = process.argv.slice(2);
 const raw = readFileSync(`${from}/model.safetensors`);
 const head = Number(raw.readBigUInt64LE(0));
 const { embeddings } = JSON.parse(raw.subarray(8, 8 + head));
 const [rows, size] = embeddings.shape;
 if (size !== SIZE || embeddings.dtype !== "F32") throw new Error(`Expected ${SIZE} numbers per piece, got ${size} ${embeddings.dtype}`);
 const start = 8 + head + embeddings.data_offsets[0];
-const numbers = new Float32Array(raw.buffer.slice(raw.byteOffset + start, raw.byteOffset + start + rows * size * 4));
+const file = trained ? readFileSync(trained) : raw.subarray(start, start + rows * size * 4);
+if (file.length !== rows * size * 4) throw new Error("The trained table has another size than the model.");
+const numbers = new Float32Array(file.buffer.slice(file.byteOffset, file.byteOffset + file.length));
 
 const { vocab } = JSON.parse(readFileSync(`${from}/tokenizer.json`)).model;
 const pieces = Object.entries(vocab).sort((a, b) => a[1] - b[1]).map(([piece]) => piece);
@@ -44,7 +45,7 @@ for (let b = 0; b * BLOCK < rows; b++) part(b, Array.from({ length: Math.min(BLO
 
 const { pieces: split } = createMeaning(pieces);
 const videos = JSON.parse(readFileSync(at("videos.json")));
-const texts = videos.flatMap((v) => [v.title, ...v.sentences, ...(v.asks ?? []).map(plain)]);
-const own = [...new Set(texts.flatMap(words).flatMap(split))].sort((a, b) => a - b);
+const texts = videos.flatMap((v) => [v.title, ...(v.asks ?? []), ...passages(v).map((p) => `${v.title}. ${p.text}`)]);
+const own = [...new Set(texts.flatMap(needs).flatMap(split))].sort((a, b) => a - b);
 part("own", own);
 console.log(`${rows} word pieces in ${Math.ceil(rows / BLOCK)} blocks, ${own.length} of them in "own"`);

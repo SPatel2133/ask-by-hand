@@ -2,7 +2,7 @@
 // Only one video counts as right for each question, chosen before the test. node tools/first-test.mjs [--misses]
 import { readFileSync } from "node:fs";
 import { MODEL } from "../src/model.js";
-import { heard, loadSearch, videos } from "./load.mjs";
+import { heard, loadSearch, videos } from "./first-search.mjs";
 
 const search = loadSearch(), said = heard(MODEL);
 const title = new Map(videos.map((v) => [v.title, v.id]));

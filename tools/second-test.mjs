@@ -1,7 +1,7 @@
 // The second test, all in one go: is the right video among the first three?
 // node tools/second-test.mjs [--misses]
 import { MODEL } from "../src/model.js";
-import { heard, loadSearch, read, videos } from "./load.mjs";
+import { heard, loadSearch, read, videos } from "./first-search.mjs";
 
 const search = loadSearch();
 const titles = loadSearch(videos.map((v) => ({ ...v, sentences: [v.title], asks: [] })));
